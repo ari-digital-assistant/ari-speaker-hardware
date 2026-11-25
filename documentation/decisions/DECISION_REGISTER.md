@@ -14,6 +14,8 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-008 | Establish a sourced cost estimate; previous allowance model withdrawn | Previous totals lacked a defensible pricing basis. Neither £250 nor the withdrawn total is demonstrated. | Open — no budget increase or spending authorized |
 | ADR-009 | No battery backup in revision A | Keep the first version mains-powered; normal button shutdown remains required | Approved 2026-11-25: creator replied “No” when asked whether the first version needs battery backup. No outage shutdown hold-up capability established |
 
+| ADR-010 | Gradually reduce deep bass near maximum volume, retaining fuller bass at normal listening levels | Compact enclosure and driver excursion trade-off; limits require measurements and tuning | Behavior approved 2026-11-25 with “Yes”; no exact DSP curve, threshold, parts or achieved bass/loudness performance approved |
+
 ## Recorded creator instruction — 25 November 2026
 
 The creator approved the proposed change from the original circular ReSpeaker XVF3800 to ReSpeaker Flex Circular-4, without XIAO, with: “Fair enough, change approved. next?” This accepts the component direction subject to the previously explained verification. It does not approve purchases, the detailed privacy circuit, other architectural choices or starting Stage 2.

@@ -11,7 +11,7 @@ The [XMOS v3.2.1 audio pipeline documentation](https://www.xmos.com/documentatio
 Proposed end-to-end path:
 
 1. Music/radio/Spotify client/Bluetooth receiver/multi-room stream/TTS/alerts enter one host render graph. Decode and resample to 48kHz as required.
-2. Downmix to mono using `(L+R)/2` for worst-case coherent stereo headroom. Apply volume, fixed EQ, subsonic/excursion protection and output limiting **before** the reference fork. A full-scale identical L/R pair must not gain 6dB at summation; EQ boosts need corresponding headroom.
+2. Downmix to mono using `(L+R)/2` for worst-case coherent stereo headroom. Apply volume, fixed EQ, volume-dependent deep-bass reduction (behavior approved 25 November 2026; thresholds/curves unvalidated), subsonic/excursion protection and output limiting **before** the reference fork. A full-scale identical L/R pair must not gain 6dB at summation; EQ boosts need corresponding headroom.
 3. Output final mono samples in the left I2S slot; mirror to right or zero right only as confirmed with both devices. CM4 generates common BCLK/LRCLK, proposed 64 BCLK/frame = 3.072MHz, 32-bit slots at 48kHz. MCLK configuration is not assumed (see gate AEC-02).
 4. Fan that same synchronous playback data to the **TAS5805M SDIN** and the **Flex XVF3800 reference input**. Verify board-pad names from a revision-specific drawing; generic XMOS chip pin numbers are not a Seeed connector pinout.
 5. TAS5805M, configured for **mono PBTL** and left-frame input, drives the output LC filter and floating driver pair. Use fixed gain/flat processing for the initial AEC experiment. This path never goes through the XVF3800 speech postprocessor, its onboard DAC or its small speaker amplifier.

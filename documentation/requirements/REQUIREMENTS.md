@@ -19,7 +19,7 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | PRI-04 | Separate software mute button | GPIO event can request capture mute; visually distinguish this from physical isolation |
 | AUD-01 | Music quality broadly comparable to full-size Echo/Nest Audio | Unresolved subjective goal; proposed measurable assessment below; DMA105-4 not signed off |
 | AUD-02 | Roughly 20–30W usable output | Provision ~25W electrical sine ceiling into nominal 4Ω; frequency-dependent acoustic limits may demand substantially less; output must be measured at stated THD |
-| AUD-03 | Volume, EQ, clipping/excursion/thermal protection | Perform main mix/volume/EQ/HPF/limiter before AEC fork; amp hardware fault/thermal handling plus independent mute during startup |
+| AUD-03 | Volume, EQ, clipping/excursion/thermal protection | Volume-dependent deep-bass reduction approved 25 November 2026; exact curve/limits require physical testing. Perform main mix/volume/EQ/HPF/limiter before AEC fork; amp hardware fault/thermal handling plus independent mute during startup |
 | CTL-01 | Rotary encoder with push, Ari activation, software mute | GPIO quadrature/debounced switches; click interpretation in software |
 | CTL-02 | CW louder, CCW quieter; 1/2/3 clicks pause/next/previous | GPIO mappings and click timeout to be set in software integration specification |
 | CTL-03 | Physical mic switch, rear power switch, factory reset | Physical cutoff proposed; rear momentary power-button behavior approved 25 November 2026; exact circuit/timing pending; recessed reset action distinct from eMMC recovery |
