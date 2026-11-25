@@ -17,6 +17,7 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-011 | Discreet rear/underside electronics vents; separate sealed acoustic chamber; aim for fanless cooling | Compact home-speaker appearance with an explicit thermal path | Vent placement direction approved 2026-11-25 with “yes”; dimensions, heatsink and fanless thermal performance remain unvalidated |
 | ADR-012 | Omit external USB accessory host port; retain internally accessible programming/recovery connection | No everyday USB accessory use identified | Approved 2026-11-25 with “yes”; supersedes original external-host requirement; connector and CM5 recovery circuit remain to verify |
 | ADR-013 | Wi-Fi-only networking; omit Ethernet socket/magnetics | Creator prefers wireless networking; Bluetooth remains required | Approved 2026-11-25 with “wifi only”; supersedes original practical-Gigabit-Ethernet preference. Module PHY remains intrinsic; unused interface handling requires manufacturer review |
+| ADR-014 | Automatically start when power returns after an outage | Restore normal operation without requiring a button press | Behavior approved 2026-11-25 with “yes”; power-controller logic, reset states and repeated-outage tests remain to design/verify; no battery backup |
 
 ## Recorded creator instruction — 25 November 2026
 

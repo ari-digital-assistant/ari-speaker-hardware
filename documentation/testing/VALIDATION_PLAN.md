@@ -45,7 +45,7 @@ Fit CM4 after disconnecting power; repeat inrush/rail checks at controlled limit
 
 ## D. Digital/connectivity/control functions
 
-- Boot logs, exact OS/eMMC identity, filesystem health, watchdog and restart behavior; repeated cold/warm boot.
+- Boot logs, exact OS/eMMC identity, filesystem health, watchdog and restart behavior; repeated cold/warm boot. Verify approved automatic startup when power returns after an outage, including repeated interruptions and distinction from normal button shutdown.
 - eMMC flashing/recovery from a host through the intended dedicated path, with boot strap asserted. Check exclusive hub disconnection, correct VBUS sense/isolation and no host/DC supply contention. Test recovery after deliberately interrupted software updates only on backed-up disposable images.
 - Wi-Fi/BT connectivity and coexistence inside the enclosure, with representative driver/heatsink placement. Ethernet is excluded by creator decision on 25 November 2026; verify manufacturer-required handling of unused module PHY pins.
 - USB enumeration, supported default current and port current limit/fault recovery. A programmable load/test device is needed for overload tests; do not use an expensive peripheral as a sacrificial short fixture.
