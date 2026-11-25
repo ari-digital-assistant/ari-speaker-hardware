@@ -1,6 +1,6 @@
 # Stage 1 — creator decision packet
 
-25 November 2026. **Research/repository setup complete for review. ReSpeaker Flex component change approved; other decisions pending. Stage 2 has not started.**
+25 November 2026. **Research/repository setup complete for review. ReSpeaker Flex component change and rear power-button behavior approved; other decisions pending. Stage 2 has not started.**
 
 The concept is technically plausible with changes, but the original suggested parts do not yet form a verified music-quality, firmware-independent-privacy design. The recommendation below is deliberately conditional on explicit interface/privacy and acoustic checks. No electrical prototype has been tested, no purchases made and no manufacturing release created.
 
@@ -13,7 +13,7 @@ The concept is technically plausible with changes, but the original suggested pa
 | Microphone and privacy | **ReSpeaker Flex circular, without XIAO, plus custom microphone isolation interposer** | Spend some board/connector effort to disconnect mic power and every signal physically, while keeping Flex core, playback reference and music powered. Stock circular-board mute is not sufficient evidence of the required guarantee |
 | Power | **Certified 19V/90W adapter**, protected input, 8A-class 5V regulator | Conservative simultaneous-load calculation is ~69.8W at 30W audio; 65W cannot provide that case with margin |
 | Acoustics | **Do not freeze the DMA105-4 as the final product driver** | Choose a simple limited-output DMA105/PR evaluation prototype, or permit higher-displacement/two-way research before freezing amp/driver topology. Matching Echo/Nest quality remains a measurement/listening goal |
-| Normal power-off | **Rear momentary soft-power switch**, hardware shutdown controller, deliberate forced-hold fallback; no outage UPS | Normal shutdown protects Linux writes. Unplugging still cuts power; ordinary capacitors cannot bridge a full shutdown |
+| Normal power-off | **Behavior approved 25 November 2026:** rear pushbutton; normal press turns on or requests a clean shutdown, long hold forces off if stuck | Detailed controller/circuit/timing still need engineering; approval does not include an outage-backup decision |
 | Board arrangement | **Four-layer integrated carrier**, controls board and privacy interposer; keep bought XVF3800 processor/array module for revision A | Daughterboards are justified by acoustics/privacy/mechanics. No enclosure/PCB dimensions frozen; six layers allowed if routing/thermal review requires them |
 | Budget | **Establish costs from sourced prices and quotes** | The previous allowance model is withdrawn; no increased budget has been accepted |
 
@@ -50,6 +50,6 @@ KiCad **10.0.8 GUI and CLI operate**. The official carrier reference exports to 
 
 ## Approval requested and next authorized stage
 
-Your brief says: **“Present significant architectural decisions and obtain my approval before committing to them.”** Please approve or amend the choices in the table, particularly microphone/privacy, acoustic direction, 90W supply, soft-power behavior and budget. These are consequential choices for the schematic, enclosure and cost, so they remain proposals.
+Your brief says: **“Present significant architectural decisions and obtain my approval before committing to them.”** Please approve or amend the choices in the table, for the remaining choices, including acoustic direction, audio output, compute platform and power supply; microphone component and rear power-button behavior are already approved. These are consequential choices for the schematic, enclosure and cost, so they remain proposals.
 
 After those decisions and the blocking interface/privacy evidence are resolved, Stage 2 can produce the actual pin-reviewed hierarchical KiCad schematic and review PDF. PCB routing, release exports, independent review and physical validation follow their own gates. No automated tooling result establishes production readiness or safety/regulatory compliance.

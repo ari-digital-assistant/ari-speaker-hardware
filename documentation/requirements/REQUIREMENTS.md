@@ -22,7 +22,7 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | AUD-03 | Volume, EQ, clipping/excursion/thermal protection | Perform main mix/volume/EQ/HPF/limiter before AEC fork; amp hardware fault/thermal handling plus independent mute during startup |
 | CTL-01 | Rotary encoder with push, Ari activation, software mute | GPIO quadrature/debounced switches; click interpretation in software |
 | CTL-02 | CW louder, CCW quieter; 1/2/3 clicks pause/next/previous | GPIO mappings and click timeout to be set in software integration specification |
-| CTL-03 | Physical mic switch, rear power switch, factory reset | Physical cutoff proposed; rear momentary shutdown switch needs approval; recessed reset action distinct from eMMC recovery |
+| CTL-03 | Physical mic switch, rear power switch, factory reset | Physical cutoff proposed; rear momentary power-button behavior approved 25 November 2026; exact circuit/timing pending; recessed reset action distinct from eMMC recovery |
 | LED-01 | Individually addressable RGB ring around dial; configurable brightness/night mode | Provisional 24 LEDs, actual count follows mechanical work; 3.3-to-5V buffer, separate current-limited supply branch and local decoupling |
 | LED-02 | Blue/listen, purple/process, green/speak, white/volume, red/mute, amber/error | Software meanings; physical red privacy indicator has separate hardware authority and stays visible in night mode |
 | PWR-01 | One certified external AC/DC adapter; no internal mains | Proposed 19V/90W; certified model/plug/UK lead to verify before purchase |
@@ -57,7 +57,7 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | OQ-03 | Is mono music acceptable in one enclosure? | Yes proposed; aligns with one driver and monophonic XVF3800 reference. Stereo pair/multi-room can remain a software function |
 | OQ-04 | Approve Flex plus privacy interposer rather than modifying an undocumented circular module? | Flex component change approved 25 November 2026; connector/clock/privacy verification remains; no bare XMOS integration |
 | OQ-05 | Is a larger or two-way acoustic system acceptable if DMA105-4 falls short? | Recommended to keep this option open; materially affects dimensions, amplifier topology and budget |
-| OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Soft-power preferred for normal shutdown; forced hold and DC unplug remain documented emergency hard-off |
+| OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Approved 25 November 2026: normal press on/clean shutdown; long hold forced off if stuck. Controller/circuit/timing pending |
 | OQ-07 | Is outage hold-up needed? | Exclude UPS in revision A; normal capacitors cannot provide Linux shutdown time |
 | OQ-08 | Accept 90W adapter and revised prototype budget? | Recommended; a 65W adapter requires enforced load limits and smaller output/USB/LED budgets |
 | OQ-09 | Preferred port orientation, maximum product envelope and ring/dial appearance? | Defer dimensions until acoustic choice and rough component placement |

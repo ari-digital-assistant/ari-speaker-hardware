@@ -1,6 +1,6 @@
 # Ari Speaker hardware
 
-**Stage 1 review in progress. ReSpeaker Flex component choice approved; other major choices remain pending.**
+**Stage 1 review in progress. ReSpeaker Flex component choice and rear power-button behavior approved; other major choices remain pending.**
 
 A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. No Ari schematic, PCB layout or manufacturing release exists yet. Independent electronics review and physical validation remain mandatory.
 
@@ -38,4 +38,4 @@ These scripts use the existing Python standard library. `scripts/extract_pdf_tex
 
 Provisionally use CM4 4GB/32GB with wireless; a dedicated 48kHz I2S music path to a TI TAS5805M in mono PBTL; a ReSpeaker Flex circular array with a custom microphone isolation interposer; and a protected 19V/90W external supply with an 8A-class 5V converter. The original DMA105-4/PR combination is a useful acoustic evaluation baseline, but is **not accepted as meeting the music-quality requirement**. The bass model predicts excursion limits well before a continuous 25W full-band signal is safe.
 
-The creator approved the ReSpeaker Flex component change on 25 November 2026, subject to the interface/privacy checks. Other architectural choices remain proposals. The previous cost model has been withdrawn because its allowances were not adequately sourced; total project cost is currently TBD. No purchase, order, upload to a manufacturer or remote Git push has been made.
+The creator approved the ReSpeaker Flex component change and rear power-button behavior on 25 November 2026. The power button will turn on or request a clean shutdown on a normal press, with a long hold for forced off if the system hangs. Component interfaces, detailed circuits and other architectural choices still require verification/approval as applicable. The previous cost model has been withdrawn because its allowances were not adequately sourced; total project cost is currently TBD. No purchase, order, upload to a manufacturer or remote Git push has been made.

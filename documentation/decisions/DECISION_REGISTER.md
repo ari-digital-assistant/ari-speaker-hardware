@@ -1,6 +1,6 @@
 # Architecture decision register
 
-Date: 25 November 2026. **ReSpeaker Flex component choice approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
+Date: 25 November 2026. **ReSpeaker Flex component choice and rear power-button behavior approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
 
 | ID | Proposed decision | Reason / alternatives | Status |
 | --- | --- | --- | --- |
@@ -9,7 +9,7 @@ Date: 25 November 2026. **ReSpeaker Flex component choice approved on 25 Novembe
 | ADR-003 | ReSpeaker Flex circular 100005504 without XIAO, custom FPC privacy interposer | Accessible mic-only boundary; separate supply/signal cutoff preserves core/reference/music; whole-module shutdown fallback loses active AEC path | Component choice approved 2026-11-25; exact connector/clock/privacy evidence still required; cutoff circuit not yet approved or validated |
 | ADR-004 | 19V/90W certified external supply, protected input and 8A-class 5V buck | Conservative maximum 69.8W at 30W audio, 83.8W with 20% margin; 65W needs enforced limitations | Proposed — creator approval and electrical/thermal sourcing checks pending |
 | ADR-005 | Do not freeze DMA105-4 for final acoustics; evaluate 2–4L net PR options and higher-displacement/two-way alternatives | Nominal 25W bass excursion exceeds Xmax even with HPF; quality cannot be inferred from 35W rating | Proposed — creator to choose simple evaluation baseline versus acoustic redesign direction |
-| ADR-006 | Rear momentary soft-power switch with hardware controller and forced-hold fallback; no outage UPS in revision A | Graceful normal shutdown without multi-farad storage; maintained hard-cut switch is simpler but interrupts Linux writes | Proposed — creator approval of user-visible behavior pending |
+| ADR-006 | Rear momentary power button: normal press turns on or requests a clean shutdown; long hold forces off if hung | Allows Linux to finish writing before normal power-off | User-visible behavior approved 2026-11-25; controller, circuit and hold duration remain to design/verify. No purchase or outage-backup decision included |
 | ADR-007 | Four-layer carrier starting point; separate controls and privacy interposer as justified; footprint/cost/stack-up reviewed before layout | Compact, serviceable and acoustically separable; move to six layers if return paths/thermal needs demand | Proposed — creator approval before detailed design |
 | ADR-008 | Establish a sourced cost estimate; previous allowance model withdrawn | Previous totals lacked a defensible pricing basis. Neither £250 nor the withdrawn total is demonstrated. | Open — no budget increase or spending authorized |
 
@@ -17,7 +17,9 @@ Date: 25 November 2026. **ReSpeaker Flex component choice approved on 25 Novembe
 
 The creator approved the proposed change from the original circular ReSpeaker XVF3800 to ReSpeaker Flex Circular-4, without XIAO, with: “Fair enough, change approved. next?” This accepts the component direction subject to the previously explained verification. It does not approve purchases, the detailed privacy circuit, other architectural choices or starting Stage 2.
 
-The creator requests plain explanations and **one decision at a time**. The next proposed discussion is rear power-switch behavior (ADR-006); it remains pending.
+The creator then replied “ok” to the explained rear power-button behavior: press once to turn on or shut down properly, hold for several seconds to force off if stuck. This approves the behavior in ADR-006, not a particular controller, detailed circuit, exact timing or outage backup.
+
+The creator requests plain explanations and **one decision at a time**. The next proposed discussion is mono versus stereo output from one Ari Speaker (the user-visible portion of ADR-002); it remains pending.
 
 ## Stage gates
 
