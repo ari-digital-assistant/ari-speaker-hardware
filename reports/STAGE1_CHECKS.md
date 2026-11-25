@@ -10,7 +10,7 @@ Date: 25 November 2026.
 | Local document links | PASS | 73 local links checked;  |
 | Architectural BOM fields | PASS | 32 rows; TBD is explicit and not a verified part |
 | BOM item IDs unique | PASS | No duplicate item IDs |
-| Cost table arithmetic | PASS | [647, 447, 399, 314] |
+| Cost status disclosed | PASS | Current totals are TBD; unverified allowance model withdrawn |
 | Power budget internally consistent | PASS | Allocated 5V loads agree with current; not a measured worst-case limit |
 | Recorded KiCad execution | PASS | Reference PDF/STEP exports exit 0; warnings retained |
 | Reference violations retained | PASS | Nonzero ERC/DRC is disclosed, not changed to a pass |
@@ -18,6 +18,6 @@ Date: 25 November 2026.
 | Stage 1 scope retained | PASS | No unapproved Ari schematic/PCB created |
 | Reference integrity | PASS | PASS: 116 reference artifacts verified; extracted CM4IO is byte-identical to archive. |
 
-Physical tests: **not performed**. Creator architectural approval: **pending**. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.
+Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks; other approvals pending. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.
 
 Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.

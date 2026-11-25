@@ -1,6 +1,6 @@
 # Stage 1 — creator decision packet
 
-25 November 2026. **Research/repository setup complete for review. Architecture approval pending; Stage 2 has not started.**
+25 November 2026. **Research/repository setup complete for review. ReSpeaker Flex component change approved; other decisions pending. Stage 2 has not started.**
 
 The concept is technically plausible with changes, but the original suggested parts do not yet form a verified music-quality, firmware-independent-privacy design. The recommendation below is deliberately conditional on explicit interface/privacy and acoustic checks. No electrical prototype has been tested, no purchases made and no manufacturing release created.
 
@@ -15,7 +15,7 @@ The concept is technically plausible with changes, but the original suggested pa
 | Acoustics | **Do not freeze the DMA105-4 as the final product driver** | Choose a simple limited-output DMA105/PR evaluation prototype, or permit higher-displacement/two-way research before freezing amp/driver topology. Matching Echo/Nest quality remains a measurement/listening goal |
 | Normal power-off | **Rear momentary soft-power switch**, hardware shutdown controller, deliberate forced-hold fallback; no outage UPS | Normal shutdown protects Linux writes. Unplugging still cuts power; ordinary capacitors cannot bridge a full shutdown |
 | Board arrangement | **Four-layer integrated carrier**, controls board and privacy interposer; keep bought XVF3800 processor/array module for revision A | Daughterboards are justified by acoustics/privacy/mechanics. No enclosure/PCB dimensions frozen; six layers allowed if routing/thermal review requires them |
-| Budget | **Accept a higher development-prototype allowance while obtaining real quotes later** | The prior ~£250 estimate is not demonstrated for this custom design. Approval of research/design direction is separate from authorization to spend |
+| Budget | **Establish costs from sourced prices and quotes** | The previous allowance model is withdrawn; no increased budget has been accepted |
 
 Record decisions against [ADR-001–008](../decisions/DECISION_REGISTER.md). Approving the architecture does not close the technical evidence gaps or authorize purchases.
 
@@ -25,18 +25,11 @@ Record decisions against [ADR-001–008](../decisions/DECISION_REGISTER.md). App
 
 **Music:** a 35W driver thermal rating does not make 25W bass safe. The DMA105-4 has 2.5mm linear excursion. The preliminary model predicts >4mm with a 60Hz high-pass in the candidate boxes at 10Vrms (nominal 25W/4Ω). A PR improves tuning but does not remove this excursion limit. Keep bass output limited or choose a more capable acoustic system. No calculated curve establishes Echo/Nest equivalence. See [calculations](../calculations/POWER_AUDIO_ACOUSTICS.md).
 
-## Estimated costs
+## Cost status — previous estimate withdrawn
 
-GBP per usable unit, gross planning allowances; **no verified quotations**. Includes PCB fabrication/assembly/components, CM4, Flex, evaluation driver + one PR, enclosure, adapter, antenna/thermal/harness allowance and allocated shipping. Labour/review/instruments, certification, revisions and a potential two-way redesign are excluded.
+Total project cost is **TBD**. The previous £647/£447/£399/£314 totals and their contingency figures came from insufficiently sourced allowances and have been withdrawn. They must not be used for budget approval or purchase decisions. See the [current cost status](../calculations/COST_ESTIMATE.md).
 
-| Quantity | Unit estimate | Unit budget with 25% reserve |
-| ---: | ---: | ---: |
-| 1 | **£647** | **£809** |
-| 5 | **£447** | **£559** |
-| 10 | **£399** | **£499** |
-| 100 | **£314** | **£393** |
-
-One usable prototype absorbs small-batch PCB/assembly/setup minimums. Prices/discounts are assumptions and uncertainty is at least ±35%; the reserve is not a guaranteed ceiling. [Full category breakdown and exclusions](../calculations/COST_ESTIMATE.md); [32-row architectural BOM](../architecture/PRELIMINARY_BOM.csv). No cost saving below £250 is claimed.
+The microphone modules were checked like-for-like: Seeed advertised both the original bare circular XVF3800 and Flex Circular-4 without XIAO at US$54.90 each on 25 November 2026. This establishes no module-price premium, but not a UK delivered price or the cost of the cutoff circuit.
 
 ## Technical blockers before detailed circuit commitment
 

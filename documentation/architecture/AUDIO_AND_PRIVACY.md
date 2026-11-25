@@ -1,6 +1,6 @@
 # Audio path and physical microphone privacy
 
-Status: **proposed architecture, not an electrically validated implementation**. Manufacturer interface evidence is available; exact module connector/MCLK details and the isolation circuit remain blocking verification work.
+Status: **ReSpeaker Flex component choice approved 25 November 2026; proposed circuit architecture is not an electrically validated implementation**. Manufacturer interface evidence is available; exact module connector/MCLK details and the isolation circuit remain blocking verification work.
 
 ## Music and AEC signal path
 

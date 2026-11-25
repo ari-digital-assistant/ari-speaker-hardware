@@ -1,86 +1,33 @@
 {
   "date": "2026-11-25",
-  "currency": "GBP",
-  "status": "estimate_not_quote",
+  "status": "total_cost_not_established",
   "quantities": [
     1,
     5,
     10,
     100
   ],
-  "per_unit_categories": {
-    "PCB fabrication, carrier/control/privacy boards": [
-      85,
-      18,
-      12,
-      4
-    ],
-    "Assembly, setup, stencil and hand operations": [
-      110,
-      32,
-      20,
-      7
-    ],
-    "Electronic components including controls/connectors": [
-      116,
-      85,
-      72,
-      48
-    ],
-    "Compute Module CM4104032": [
-      120,
-      118,
-      115,
-      108
-    ],
-    "ReSpeaker Flex circular subsystem": [
-      65,
-      62,
-      60,
-      54
-    ],
-    "DMA105-4 driver, evaluation baseline": [
-      26,
-      25,
-      24,
-      20
-    ],
-    "One DMA105-PR, evaluation baseline": [
-      17,
-      16,
-      15,
-      12
-    ],
-    "19V/90W supply and UK mains lead": [
-      42,
-      40,
-      38,
-      30
-    ],
-    "PETG enclosure, grille, seals and damping": [
-      30,
-      27,
-      24,
-      18
-    ],
-    "Antenna, heatsink, cables and fixings": [
-      16,
-      14,
-      12,
-      9
-    ],
-    "Allocated shipping/import handling": [
-      20,
-      10,
-      7,
-      4
-    ]
-  },
   "per_unit_totals": [
-    647,
-    447,
-    399,
-    314
+    null,
+    null,
+    null,
+    null
   ],
-  "contingency_fraction": 0.25
+  "verified_advertised_module_prices": [
+    {
+      "part": "Original ReSpeaker XVF3800, no XIAO",
+      "sku": "101991441",
+      "currency": "USD",
+      "advertised_unit_price": 54.9,
+      "source": "https://www.seeedstudio.com/ReSpeaker-XVF3800-USB-Mic-Array-p-6488.html?__vid=B_261105"
+    },
+    {
+      "part": "ReSpeaker Flex Circular-4, no XIAO",
+      "sku": "100005504",
+      "currency": "USD",
+      "advertised_unit_price": 54.9,
+      "source": "https://www.seeedstudio.com/reSpeaker-Flex-XVF3800-Circular-4-p-6737.html?___store=retailer"
+    }
+  ],
+  "limits": "Advertised module prices only; no UK delivered price, stock, cutoff-circuit cost, volume break or full-project quote established."
 }

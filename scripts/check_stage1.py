@@ -44,8 +44,9 @@ def main():
           f'{len(rows)} rows; TBD is explicit and not a verified part')
     check('BOM item IDs unique', len({r['item_id'] for r in rows}) == len(rows), 'No duplicate item IDs')
     cost = json.loads((ROOT / 'reports/costs/cost-results.json').read_text())
-    calculated = [sum(v[i] for v in cost['per_unit_categories'].values()) for i in range(4)]
-    check('Cost table arithmetic', calculated == cost['per_unit_totals'] and cost['status'] == 'estimate_not_quote', str(calculated))
+    check('Cost status disclosed', cost['status'] == 'total_cost_not_established' and
+          cost['per_unit_totals'] == [None] * 4,
+          'Current totals are TBD; unverified allowance model withdrawn')
     c = json.loads((ROOT / 'reports/calculations/engineering-results.json').read_text())
     check('Power budget internally consistent', abs(sum(c['assumed_5v_loads_w'].values()) / 5 - c['five_v_current_a']) < 1e-9,
           'Allocated 5V loads agree with current; not a measured worst-case limit')
@@ -67,7 +68,7 @@ def main():
              '| Check | Result | Evidence / limit |', '| --- | --- | --- |']
     for name, success, detail in results:
         lines.append(f'| {name} | {"PASS" if success else "FAIL"} | {detail} |')
-    lines += ['', 'Physical tests: **not performed**. Creator architectural approval: **pending**. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
+    lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks; other approvals pending. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
               'Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.']
     (ROOT / 'reports/STAGE1_CHECKS.md').write_text('\n'.join(lines) + '\n')
     for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail)

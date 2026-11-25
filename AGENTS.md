@@ -11,6 +11,7 @@
 
 - Use Git and commit coherent engineering milestones. Do not push, order hardware, incur costs, or install dependencies without explicit authorization.
 - Keep changes within this repository. Do not alter global KiCad libraries, operating-system security settings, or other projects.
+- Explain choices in plain language and discuss **one creator decision at a time**. Do not bundle approval questions or ask the creator to resolve routine engineering details.
 - Make reversible research and documentation decisions autonomously. Present major architectural choices as proposals until approved; never record silence as approval.
 - Do not integrate a bare XMOS processor without confirmed firmware, licensing, reference designs and practical integration evidence.
 - Retain every genuine ERC/DRC result; fix violations or document each precise engineering justification. Never suppress legitimate warnings to obtain a clean report.

@@ -34,7 +34,7 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Separate vented electronics chamber and sealed acoustic chamber; no arbitrary PCB/enclosure dimensions fixed |
 | MEC-02 | Accurate drawings and STEP exports for subsequent enclosure design | Manufacturer reference STEP/DXF downloaded; Ari exports belong to Stage 3 after placement |
 | MFG-01 | Documented footprints, assembly-supported parts, sourcing/alternatives and cost | Preliminary architectural BOM only; no full assembly eligibility/stock claim; all final MPN/footprint checks in Stage 2 |
-| MFG-02 | Cost estimates at 1/5/10/100, target below prior £250 where practical | Estimates provided, target currently not demonstrated; costs need actual CAD and assembly quote |
+| MFG-02 | Cost estimates at 1/5/10/100, target below prior £250 where practical | Previous totals withdrawn; costs TBD pending sourced parts/CAD/assembly quote |
 | REV-01 | Editable design and independent professional review before manufacture | Stage gates in decision register; no manufacturing files released in Stage 1 |
 | ENG-01 | Primary sources, Git, honest ERC/DRC, no unapproved installation/spend | Initial milestone committed; raw reference diagnostics retained including violations |
 
@@ -55,7 +55,7 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | OQ-01 | Which physical Echo/Nest model and listening loudness are the benchmark? | Keep acoustic acceptance open; do not buy drivers on an equivalence claim |
 | OQ-02 | Must STT/TTS run entirely on the speaker without a LAN server, and at what latency? | Local wake/control plus LAN STT/LLM permitted by brief; benchmark a small on-device option before accepting that requirement |
 | OQ-03 | Is mono music acceptable in one enclosure? | Yes proposed; aligns with one driver and monophonic XVF3800 reference. Stereo pair/multi-room can remain a software function |
-| OQ-04 | Approve Flex plus privacy interposer rather than modifying an undocumented circular module? | Recommended conditional on connector/clock evidence; no bare XMOS integration |
+| OQ-04 | Approve Flex plus privacy interposer rather than modifying an undocumented circular module? | Flex component change approved 25 November 2026; connector/clock/privacy verification remains; no bare XMOS integration |
 | OQ-05 | Is a larger or two-way acoustic system acceptable if DMA105-4 falls short? | Recommended to keep this option open; materially affects dimensions, amplifier topology and budget |
 | OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Soft-power preferred for normal shutdown; forced hold and DC unplug remain documented emergency hard-off |
 | OQ-07 | Is outage hold-up needed? | Exclude UPS in revision A; normal capacitors cannot provide Linux shutdown time |
