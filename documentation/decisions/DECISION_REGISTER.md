@@ -1,11 +1,11 @@
 # Architecture decision register
 
-Date: 25 November 2026. **ReSpeaker Flex component choice and rear power-button behavior approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
+Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button behavior and mono output approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
 
 | ID | Proposed decision | Reason / alternatives | Status |
 | --- | --- | --- | --- |
 | ADR-001 | CM4104032 CM4 wireless / 4GB / 32GB | Mature official carrier reference, current interface needs; CM5 for extra local STT headroom/lifecycle, with carrier review | Proposed — creator approval and workload/sourcing checks pending |
-| ADR-002 | Mono 48kHz I2S music, TAS5805M in PBTL, final render data also feeds AEC | Music bypasses speech DAC/pipeline; shared clock/reference; analogue DAC+amp or USB reference duplication add other risks | Proposed — creator approval; MCLK/Linux/firmware gates open |
+| ADR-002 | Mono 48kHz I2S music, TAS5805M in PBTL, final render data also feeds AEC | Music bypasses speech DAC/pipeline; shared clock/reference; analogue DAC+amp or USB reference duplication add other risks | Mono output approved 2026-11-25; amplifier, driver arrangement and detailed signal path remain proposed; MCLK/Linux/firmware gates open |
 | ADR-003 | ReSpeaker Flex circular 100005504 without XIAO, custom FPC privacy interposer | Accessible mic-only boundary; separate supply/signal cutoff preserves core/reference/music; whole-module shutdown fallback loses active AEC path | Component choice approved 2026-11-25; exact connector/clock/privacy evidence still required; cutoff circuit not yet approved or validated |
 | ADR-004 | 19V/90W certified external supply, protected input and 8A-class 5V buck | Conservative maximum 69.8W at 30W audio, 83.8W with 20% margin; 65W needs enforced limitations | Proposed — creator approval and electrical/thermal sourcing checks pending |
 | ADR-005 | Do not freeze DMA105-4 for final acoustics; evaluate 2–4L net PR options and higher-displacement/two-way alternatives | Nominal 25W bass excursion exceeds Xmax even with HPF; quality cannot be inferred from 35W rating | Proposed — creator to choose simple evaluation baseline versus acoustic redesign direction |
@@ -19,7 +19,9 @@ The creator approved the proposed change from the original circular ReSpeaker XV
 
 The creator then replied “ok” to the explained rear power-button behavior: press once to turn on or shut down properly, hold for several seconds to force off if stuck. This approves the behavior in ADR-006, not a particular controller, detailed circuit, exact timing or outage backup.
 
-The creator requests plain explanations and **one decision at a time**. The next proposed discussion is mono versus stereo output from one Ari Speaker (the user-visible portion of ADR-002); it remains pending.
+The creator replied “yes” to mono output from a single Ari Speaker. This accepts mixing left and right channels into one output, not the proposed amplifier, driver count/topology, exact interface or a performance claim.
+
+The creator requests plain explanations and **one decision at a time**. Compute Module selection (ADR-001) remains pending; compare actual like-for-like prices and capability before seeking a choice.
 
 ## Stage gates
 

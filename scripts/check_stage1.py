@@ -68,7 +68,7 @@ def main():
              '| Check | Result | Evidence / limit |', '| --- | --- | --- |']
     for name, success, detail in results:
         lines.append(f'| {name} | {"PASS" if success else "FAIL"} | {detail} |')
-    lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
+    lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
               'Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.']
     (ROOT / 'reports/STAGE1_CHECKS.md').write_text('\n'.join(lines) + '\n')
     for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail)

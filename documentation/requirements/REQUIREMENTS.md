@@ -54,7 +54,7 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | --- | --- | --- |
 | OQ-01 | Which physical Echo/Nest model and listening loudness are the benchmark? | Keep acoustic acceptance open; do not buy drivers on an equivalence claim |
 | OQ-02 | Must STT/TTS run entirely on the speaker without a LAN server, and at what latency? | Local wake/control plus LAN STT/LLM permitted by brief; benchmark a small on-device option before accepting that requirement |
-| OQ-03 | Is mono music acceptable in one enclosure? | Yes proposed; aligns with one driver and monophonic XVF3800 reference. Stereo pair/multi-room can remain a software function |
+| OQ-03 | Is mono music acceptable in one enclosure? | Approved 25 November 2026: mono output in a single enclosure. Driver count, amplifier and detailed audio path remain undecided |
 | OQ-04 | Approve Flex plus privacy interposer rather than modifying an undocumented circular module? | Flex component change approved 25 November 2026; connector/clock/privacy verification remains; no bare XMOS integration |
 | OQ-05 | Is a larger or two-way acoustic system acceptable if DMA105-4 falls short? | Recommended to keep this option open; materially affects dimensions, amplifier topology and budget |
 | OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Approved 25 November 2026: normal press on/clean shutdown; long hold forced off if stuck. Controller/circuit/timing pending |
