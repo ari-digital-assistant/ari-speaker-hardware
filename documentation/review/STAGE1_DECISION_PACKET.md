@@ -15,7 +15,7 @@ The concept is technically plausible with changes, but the original suggested pa
 | Acoustics | **Conditionally approved: bass/midrange driver plus tweeter in a compact home speaker** | Must avoid monitor-speaker size; overall envelope and sourced cost need checking before exact parts are settled. No numeric dimensions or acoustic performance accepted |
 | Normal power-off | **Behavior approved 25 November 2026:** rear pushbutton; normal press turns on or requests a clean shutdown, long hold forces off if stuck | Detailed controller/circuit/timing still need engineering; approval does not include an outage-backup decision |
 | Board arrangement | **Four-layer integrated carrier**, controls board and privacy interposer; keep bought XVF3800 processor/array module for revision A | Daughterboards are justified by acoustics/privacy/mechanics. No enclosure/PCB dimensions frozen; six layers allowed if routing/thermal review requires them |
-| Budget | **Establish costs from sourced prices and quotes** | The previous allowance model is withdrawn; no increased budget has been accepted |
+| Budget | **Select coherent provisional parts, then present the complete sourced prototype cost** | Creator will consider adjustments after seeing that cost. No hard ceiling or increased budget accepted; previous allowance model withdrawn |
 
 Record decisions against [ADR-001–008](../decisions/DECISION_REGISTER.md). Approving the architecture does not close the technical evidence gaps or authorize purchases.
 

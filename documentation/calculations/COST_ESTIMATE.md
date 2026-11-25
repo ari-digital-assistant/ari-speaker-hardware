@@ -1,5 +1,7 @@
 # Cost status — 25 November 2026
 
+**Creator costing instruction — 25 November 2026:** settle a coherent provisional component/chip selection first, then present the complete prototype cost and make adjustments if necessary. £250 remains the original indicative reference, not an agreed hard ceiling. Do not ask for an arbitrary replacement budget before presenting sourced costs. Routine technical selection proceeds within the agreed product constraints; no spending is authorized.
+
 **Total project cost is TBD. The previous allowance model is withdrawn.**
 
 The previous £647/£447/£399/£314 totals, assumed discounts and contingency figures lacked a defensible pricing basis. They must not be used as the project budget. The original figures remain only for provenance in [withdrawn allowances](../../reports/costs/WITHDRAWN_ALLOWANCES.json) and Git history.

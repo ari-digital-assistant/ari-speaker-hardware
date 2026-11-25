@@ -49,3 +49,5 @@ Networking is Wi-Fi only by creator decision on 25 November 2026; Bluetooth rema
 Preferred overall enclosure maximum: **200mm high × 150mm wide × 150mm deep**, accepted 25 November 2026; aim smaller and discuss any necessary exceedance. Exact fit, cooling and acoustics remain to verify.
 
 Sound should ideally cover listeners all around the speaker (creator preference, 25 November 2026). Driver count and radial/waveguide arrangement remain to evaluate within the size and cost constraints.
+
+Costing approach agreed 25 November 2026: settle the coherent provisional parts/chip selection, present the complete prototype cost, then consider adjustments with the creator. Routine component research proceeds within the accepted product constraints. No hard £250 ceiling or spending approval is established.
