@@ -12,12 +12,12 @@ The concept is technically plausible with changes, but the original suggested pa
 | Main audio path | **Mono output approved 25 November 2026.** 48kHz I2S → TAS5805M PBTL and the initial electrical ceiling remain proposals, subject to speaker limits | All sound sources share one final mix/EQ/volume/protection path and synchronous AEC reference. Music bypasses the microphone module's DAC/speech pipeline |
 | Microphone and privacy | **ReSpeaker Flex circular, without XIAO, plus custom microphone isolation interposer** | Spend some board/connector effort to disconnect mic power and every signal physically, while keeping Flex core, playback reference and music powered. Stock circular-board mute is not sufficient evidence of the required guarantee |
 | Power | **Certified 19V/90W adapter**, protected input, 8A-class 5V regulator | Earlier CM4 allocation gave ~69.8W at 30W audio; CM5 and final driver/amp selection require recalculation before sizing approval |
-| Acoustics | **Conditionally approved: bass/midrange driver plus tweeter in a compact home speaker** | Must avoid monitor-speaker size; overall envelope and sourced cost need checking before exact parts are settled. No numeric dimensions or acoustic performance accepted |
+| Acoustics | **Conditionally approved: bass/midrange driver plus tweeter in a compact home speaker** | Must avoid monitor-speaker size; overall envelope and sourced cost need checking before exact parts are settled. Preferred overall maximum 200H × 150W × 150D mm, aim smaller; broad all-around coverage preferred. Actual fit and acoustic performance unvalidated |
 | Normal power-off | **Behavior approved 25 November 2026:** rear pushbutton; normal press turns on or requests a clean shutdown, long hold forces off if stuck | Detailed controller/circuit/timing still need engineering; approval does not include an outage-backup decision |
 | Board arrangement | **Four-layer integrated carrier**, controls board and privacy interposer; keep bought XVF3800 processor/array module for revision A | Daughterboards are justified by acoustics/privacy/mechanics. No enclosure/PCB dimensions frozen; six layers allowed if routing/thermal review requires them |
 | Budget | **Select coherent provisional parts, then present the complete sourced prototype cost** | Creator will consider adjustments after seeing that cost. No hard ceiling or increased budget accepted; previous allowance model withdrawn |
 
-Record decisions against [ADR-001–008](../decisions/DECISION_REGISTER.md). Approving the architecture does not close the technical evidence gaps or authorize purchases.
+Record decisions against [ADR-001–016](../decisions/DECISION_REGISTER.md). Approving the architecture does not close the technical evidence gaps or authorize purchases.
 
 ## The two major findings
 
