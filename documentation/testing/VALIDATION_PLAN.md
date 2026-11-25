@@ -27,6 +27,8 @@ Do not earth-ground either BTL speaker output with a conventional oscilloscope c
 
 Hardware procurement/loan arrangements require creator action or explicit spending authorization; none are assumed complete.
 
+Power selection follow-up: the [component study](../calculations/POWER_COMPONENT_STUDY.md) provides starting values, not passed bench results. Check converter regulation including noise at the module pins, actual L/C bias and temperature, load-step stability and short-circuit saturation. For the input stage, test DC UVLO/OVP separately from fast-transient let-through with the final adapter/cable and protected fixture; record the peak voltage seen by both amplifier and buck. Check both blocking/pulldown FET timing, inrush, pulse current, repeated brownouts and downstream discharge. Native button-off must also disable auxiliary loads without signal backfeed. No surge or wrong-adapter immunity is established by the divider arithmetic.
+
 ## B. Assembly and unpowered inspection
 
 Inspect revision markings, solder joints/bridges, polarity, exposed-pad solder, connector orientation and mechanical stand-offs against reviewed assembly drawings. Inspect module sockets with magnification before fitting a Compute Module. Confirm no screw/insert can touch copper or the antenna keepout.

@@ -33,6 +33,22 @@
       "bytes": 95962,
       "sha256": "5b4d118f675a8ee37c6458b15b923767a85911a0134c2d6cb08aabe6bc8c91cd"
     },
+    "datasheets/coilcraft-xal7070.pdf": {
+      "bytes": 340033,
+      "sha256": "9bb7b523fa75218340ed3f1fa1dd34674de3d991fa90295d25b8bb2dbfe1e0c7"
+    },
+    "datasheets/coilcraft-xal7070.txt": {
+      "bytes": 6303,
+      "sha256": "7eb9729075bcd714ac58d470b1caa3631361bfe5f37763aa789ea81022c3b044"
+    },
+    "datasheets/csd19537q3.pdf": {
+      "bytes": 979540,
+      "sha256": "d74d65b7815d46d642a11c89834ee71245ae6d3541595df2b4fcfa21dfbd4903"
+    },
+    "datasheets/csd19537q3.txt": {
+      "bytes": 19181,
+      "sha256": "299f4b53ce44569353b66d64ccede2a6516c4f3be580a19839a85f10f711181d"
+    },
     "datasheets/dma105-4.pdf": {
       "bytes": 221789,
       "sha256": "b68589137793dc46780504f13c25961e1810cdaeff9964538096b9d09cfa9c0e"
@@ -80,6 +96,14 @@
     "datasheets/nd20fa-6.txt": {
       "bytes": 757,
       "sha256": "e9df31dceefea191b95c86da4615ff7b97d703712fb9be71b2cde2d5d53f914c"
+    },
+    "datasheets/onsemi-bss138lt1.pdf": {
+      "bytes": 272362,
+      "sha256": "e4d8395e0fc2d73356860767710b11d56e970499ca5cb70ab00867d44ac6cac5"
+    },
+    "datasheets/onsemi-bss138lt1.txt": {
+      "bytes": 14343,
+      "sha256": "2914f3f1b43db84eb7c93f94d22b0cf726d5d2e54ccff88099bf510e91a9d522"
     },
     "datasheets/respeaker-original-mechanical.pdf": {
       "bytes": 113987,
@@ -542,8 +566,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 12885,
-      "sha256": "f4b945d6e14fd08b670c2b1962c6bcb8aa3805102b5b759341862141f5b0ea14"
+      "bytes": 13688,
+      "sha256": "423f54238c16b9f42138f4700423af1db100df01fbe582b5d56b1ca65126dd73"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,

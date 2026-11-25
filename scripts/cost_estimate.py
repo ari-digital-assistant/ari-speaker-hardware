@@ -54,6 +54,8 @@ def main():
             first = item['prices'][0]
             lines.append(f"| [{item['mpn']}]({item['url']}) | ${first['unit_price']:.4f} at {first['minimum_quantity']}+ | {item['advertised_stock']} | {'Reference-only; out of stock' if item['reference_only'] else 'Check required purchase quantity and assembly source'} |")
         lines += ['', 'No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part. The original PWR/DBVR logic listings are out of stock; stocked DR/DBVT alternatives are separately recorded, with DBVT MOQ/multiple 5. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.', '']
+    lines += ['', '## Power support selection', '',
+              'The [power support candidate list](../architecture/POWER_COMPONENT_CANDIDATES.csv) expands the existing BUCKSUP/REVERSE/EFUSE architectural bundles. Do not add the bundle and its child items twice. Exact inductor, output capacitors and two protection-transistor candidates now have manufacturer evidence; remaining support parts, current delivered prices and assembly costs are unresolved. Cached supplier leads in that list are explicitly older crawls and are separate from the live UI ledger. They are not quotations or a complete subtotal.', '']
     (ROOT / 'documentation/calculations/COST_ESTIMATE.md').write_text('\n'.join(lines).rstrip() + '\n')
     print('Cost status: TBD at quantities 1/5/10/100; old allowance model withdrawn.')
 

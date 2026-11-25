@@ -17,6 +17,8 @@ Installed KiCad 10.0.8 exported the upstream schematic PDF successfully: [comman
 - Retain **TPS56838RPAR** 8A-class buck as the working 5V converter candidate; current/thermal/layout and support passives remain to design. The 8A device rating is not permission to draw 8A through the module contacts.
 - Retain **TPS26631PWPR** protected input/eFuse candidate and external reverse FET concept; no reverse FET, TVS, threshold or fault SOA is approved by this selection. Live LCSC stock is only one part; a usable assembly-batch source remains unresolved.
 
+The subsequent [power-component study](../calculations/POWER_COMPONENT_STUDY.md) adds working **XAL7070-472MEC**, **2× GRM32ER71E226KE15L**, **CSD19537Q3** and **BSS138LT1G** candidates. It calculates feedback/current/threshold corners and distinguishes DC cutoff from unresolved fast-transient protection. The [support candidate list](POWER_COMPONENT_CANDIDATES.csv) expands the architectural bundles without counting them twice. Exact input protection, auxiliary-rail gating and remaining support parts are still open; no detailed circuit is approved.
+
 ## Updated allocation calculation
 
 [Reproducible result](../../reports/calculations/cm5-power-budget.json): run `scripts/cm5_power_budget.py`. CM5 Appendix B.3 calls for a design accommodating 5V at up to 2.5A. Allocate 12.5W to the module, 3W to Flex, 7.2W to the comparison 24-LED ring and 2W to carrier/3V3/controls. The latter three remain unmeasured allocations; exact ring choice is not frozen. Removed external USB host allocation is zero. No independent Ethernet power saving is invented.

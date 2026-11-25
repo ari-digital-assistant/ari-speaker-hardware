@@ -30,4 +30,6 @@ Date: 25 November 2026. Ratings are qualitative engineering judgments, not calcu
 
 No risk is closed by this register. Detailed schematic/PCB work must turn each applicable item into traceable evidence, an accepted residual limitation or a design change.
 
+Power continuation: [support-component study](../calculations/POWER_COMPONENT_STUDY.md) narrows candidates for R06/R07. DC divider windows accept the adapter tolerance; the eFuse's specified up-to-14µs OVP turnoff delay leaves fast overvoltage coordination open. Both reverse-protection support transistors are now explicit. Neither risk is closed by the calculation. Inductor fault saturation, effective capacitance, module-connector qualification and rail sequencing remain gates.
+
 CM5 source update: official CM5IO revision 2 uses Amphenol 10164227-1001A1RLF instead of the historical Hirose candidate. Its catalogue still gives 0.3A/contact; CM5 documents higher-current connector testing and 2.5A design capacity. Qualify the exact pair and profile; the current-limit gate is not closed merely by changing the part name. Native CM5 PWR_BUT replaces a separate LTC2954 in the working BOM, subject to OS and auxiliary-gating tests.

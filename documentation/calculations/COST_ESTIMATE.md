@@ -46,3 +46,8 @@ Supplier UI prices were read on 25 November 2026 and transcribed in [the sourcin
 | [SN74LVC1G17DBVT](https://www.lcsc.com/product-detail/C2862344.html) | $0.3188 at 5+ | 215 | Check required purchase quantity and assembly source |
 
 No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part. The original PWR/DBVR logic listings are out of stock; stocked DR/DBVT alternatives are separately recorded, with DBVT MOQ/multiple 5. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.
+
+
+## Power support selection
+
+The [power support candidate list](../architecture/POWER_COMPONENT_CANDIDATES.csv) expands the existing BUCKSUP/REVERSE/EFUSE architectural bundles. Do not add the bundle and its child items twice. Exact inductor, output capacitors and two protection-transistor candidates now have manufacturer evidence; remaining support parts, current delivered prices and assembly costs are unresolved. Cached supplier leads in that list are explicitly older crawls and are separate from the live UI ledger. They are not quotations or a complete subtotal.

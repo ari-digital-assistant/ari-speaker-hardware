@@ -313,5 +313,26 @@
     "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
     "retrieved_date": "2026-11-25",
     "purpose": "Privacy one-way sense buffer candidate; powered-off behavior and ordering variants"
+  },
+  {
+    "path": "datasheets/csd19537q3.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/csd19537q3.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "eFuse reference blocking-FET candidate"
+  },
+  {
+    "path": "datasheets/coilcraft-xal7070.pdf",
+    "publisher": "Coilcraft",
+    "url": "https://www.coilcraft.com/getmedia/1ba55433-bcc8-4838-9b21-382f497e12e0/xal7070.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Buck 4.7uH working candidate specifications and derating"
+  },
+  {
+    "path": "datasheets/onsemi-bss138lt1.pdf",
+    "publisher": "onsemi",
+    "url": "https://www.onsemi.com/pdf/datasheet/bss138lt1-d.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Rev15 September2026; exact BSS138LT1G gate-pulldown candidate"
   }
 ]

@@ -1,0 +1,261 @@
+{
+  "date": "2026-11-25",
+  "status": "proposal_arithmetic_not_validated",
+  "sources": {
+    "buck": "SLVSGM3B January2024 sections5.5,7.2/Table7-2",
+    "efuse": "SLVSE94G June2024 sections6.5,9.2.2",
+    "inductor": "Coilcraft XAL7070 Document856 revised2026-02-25; archived original",
+    "adapter": "MEAN WELL GST90A; 19V +/-4%"
+  },
+  "assumptions": {
+    "resistor_tolerance_fraction": 0.001,
+    "resistor_tcr_and_pcb_leakage": "not yet included",
+    "buck_fb_current_error": "not bounded in retrieved table; excluded",
+    "dc_bias_capacitance": "TI example 35uF at5V; not guaranteed at5.052V",
+    "extra_inductance_reduction_fraction": 0.3,
+    "frequency_stress_fraction": 0.2
+  },
+  "buck_feedback": {
+    "nominal_v": 5.052,
+    "minimum_v": 4.967458321678323,
+    "maximum_v": 5.136826606606607
+  },
+  "five_v_current_with_margin_a": 5.927999999999999,
+  "ripple_cases": [
+    {
+      "vin_v": 18.24,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 1.5381391752939855,
+      "peak_a": 6.6970695876469915,
+      "valley_a": 5.158930412353007,
+      "rms_a": 5.944605959204907,
+      "copper_loss_at_25c_max_dcr_w": 0.5053382621460671
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 1.922673969117482,
+      "peak_a": 6.88933698455874,
+      "valley_a": 4.966663015441258,
+      "rms_a": 5.953926457889797,
+      "copper_loss_at_25c_max_dcr_w": 0.5069241358032301
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 2.7466770987392595,
+      "peak_a": 7.301338549369628,
+      "valley_a": 4.55466145063037,
+      "rms_a": 5.980791775096467,
+      "copper_loss_at_25c_max_dcr_w": 0.5115091446759802
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 3.433346373424075,
+      "peak_a": 7.644673186712037,
+      "valley_a": 4.211326813287961,
+      "rms_a": 6.010283377400659,
+      "copper_loss_at_25c_max_dcr_w": 0.5165661397562191
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 1.5702857810321704,
+      "peak_a": 6.713142890516084,
+      "valley_a": 5.142857109483914,
+      "rms_a": 5.945306309981792,
+      "copper_loss_at_25c_max_dcr_w": 0.5054573398089831
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 1.9628572262902133,
+      "peak_a": 6.9094286131451055,
+      "valley_a": 4.946571386854893,
+      "rms_a": 5.955019007042152,
+      "copper_loss_at_25c_max_dcr_w": 0.5071101946515362
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 2.8040817518431616,
+      "peak_a": 7.33004087592158,
+      "valley_a": 4.525959124078418,
+      "rms_a": 5.983011243450211,
+      "copper_loss_at_25c_max_dcr_w": 0.5118888566112985
+    },
+    {
+      "vin_v": 18.24,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 3.505102189803952,
+      "peak_a": 7.6805510949019755,
+      "valley_a": 4.175448905098023,
+      "rms_a": 6.01373392993743,
+      "copper_loss_at_25c_max_dcr_w": 0.5171594396551539
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 1.5824217042542947,
+      "peak_a": 6.719210852127146,
+      "valley_a": 5.136789147872852,
+      "rms_a": 5.945574449748983,
+      "copper_loss_at_25c_max_dcr_w": 0.5055029341863633
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 1.9780271303178687,
+      "peak_a": 6.917013565158934,
+      "valley_a": 4.938986434841064,
+      "rms_a": 5.955437286829248,
+      "copper_loss_at_25c_max_dcr_w": 0.5071814358661925
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 2.8257530433112406,
+      "peak_a": 7.34087652165562,
+      "valley_a": 4.515123478344378,
+      "rms_a": 5.983860851363598,
+      "copper_loss_at_25c_max_dcr_w": 0.5120342468452911
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 4.967458321678323,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 3.532191304139051,
+      "peak_a": 7.6940956520695245,
+      "valley_a": 4.161904347930474,
+      "rms_a": 6.015054609124754,
+      "copper_loss_at_25c_max_dcr_w": 0.5173866118957672
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 1.6176394642132181,
+      "peak_a": 6.736819732106608,
+      "valley_a": 5.11918026789339,
+      "rms_a": 5.946364193327016,
+      "copper_loss_at_25c_max_dcr_w": 0.5056372338114475
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 4.7e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 2.022049330266523,
+      "peak_a": 6.93902466513326,
+      "valley_a": 4.916975334866738,
+      "rms_a": 5.956669171987193,
+      "copper_loss_at_25c_max_dcr_w": 0.507391279030387
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 500000.0,
+      "ripple_peak_to_peak_a": 2.8886419003807466,
+      "peak_a": 7.372320950190373,
+      "valley_a": 4.483679049809625,
+      "rms_a": 5.986362696639722,
+      "copper_loss_at_25c_max_dcr_w": 0.5124624982007904
+    },
+    {
+      "vin_v": 19.76,
+      "vout_v": 5.136826606606607,
+      "inductance_h": 2.632e-06,
+      "frequency_hz": 400000.0,
+      "ripple_peak_to_peak_a": 3.610802375475934,
+      "peak_a": 7.733401187737966,
+      "valley_a": 4.122598812262032,
+      "rms_a": 6.0189430259441625,
+      "copper_loss_at_25c_max_dcr_w": 0.5180557546387348
+    }
+  ],
+  "maximum_peak_a": 7.733401187737966,
+  "maximum_rms_a": 6.0189430259441625,
+  "maximum_valley_a": 5.158930412353007,
+  "ilim1_minimum_valley_threshold_a": 6,
+  "uvlo_rising": {
+    "nominal_v": 17.16,
+    "minimum_v": 16.765619600349652,
+    "maximum_v": 17.555760940990986
+  },
+  "ovp_rising": {
+    "nominal_v": 22.08,
+    "minimum_v": 21.571442183916083,
+    "maximum_v": 22.590363937837832
+  },
+  "efuse_current_limit": {
+    "rilim_ohm": 4020,
+    "manufacturer_table_minimum_a": 4.185,
+    "manufacturer_table_typical_a": 4.5,
+    "manufacturer_table_maximum_a": 4.815,
+    "resistor_tolerance_screen_minimum_a": 4.180819180819181,
+    "resistor_tolerance_screen_maximum_a": 4.81981981981982,
+    "note": "Inverse-resistor tolerance adjustment is a calculated screen, not an additional TI guarantee; TPS26631 permits temporary pulse current above this limit"
+  },
+  "input_load_screen": {
+    "input_at_adapter_minimum_a": 3.4013157894736845,
+    "with_chosen_20pct_margin_a": 4.081578947368421,
+    "note": "Uses previous rounded62.04W allocation; excludes new actual loss/inrush characterization"
+  },
+  "illustrative_connector": {
+    "equal_share_loop_ohm": 0.03,
+    "drop_at_2p5a_v": 0.075,
+    "low_voltage_after_connector_v": 4.892458321678323,
+    "remaining_drop_to_4p75_v": 0.14245832167832262,
+    "note": "Illustrative90mOhm/contact only; not mated-pair current/imbalance/temperature qualification"
+  },
+  "protection_gate": {
+    "ovp_switch_turnoff_delay_maximum_us": 14,
+    "delay_test_condition": "OVP pin20mV above threshold; does not bound every surge",
+    "amplifier_operating_maximum_v": 26.4,
+    "buck_operating_maximum_v": 28,
+    "outcome": "DC thresholds can be below downstream limits; fast-transient protection NOT established"
+  },
+  "limitations": [
+    "No schematic, switching simulation, stability proof or bench test",
+    "Inductor Isat15.2A is typical30% reduction at25C, not a hard fault-current rating",
+    "17.25A maximum high-side current-limit corner still requires short-circuit/inductor review",
+    "Capacitance bias/aging, resistor TCR, losses, rail transients and thermal derating remain open",
+    "Final input TVS, damping, connector and auxiliary rail gating remain unselected"
+  ],
+  "arithmetic_checks": {
+    "divider_nominal": true,
+    "buck_dc_range_inside_cm5": true,
+    "high_threshold_below_amp_dc_limit": true,
+    "adapter_high_below_low_ovp": true,
+    "adapter_low_above_high_uvlo": true,
+    "allocated_valley_below_min_limit": true,
+    "rms_at_least_dc": true,
+    "ripple_identity": true
+  }
+}

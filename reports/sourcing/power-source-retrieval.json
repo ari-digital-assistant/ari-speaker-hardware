@@ -1,0 +1,22 @@
+[
+  {
+    "path": "datasheets/csd19537q3.pdf",
+    "result": "downloaded_original",
+    "sha256": "d74d65b7815d46d642a11c89834ee71245ae6d3541595df2b4fcfa21dfbd4903"
+  },
+  {
+    "path": "datasheets/coilcraft-xal7070.pdf",
+    "result": "downloaded_original",
+    "sha256": "9bb7b523fa75218340ed3f1fa1dd34674de3d991fa90295d25b8bb2dbfe1e0c7"
+  },
+  {
+    "path": "datasheets/onsemi-bss138lt1.pdf",
+    "result": "downloaded_original",
+    "sha256": "e4d8395e0fc2d73356860767710b11d56e970499ca5cb70ab00867d44ac6cac5"
+  },
+  {
+    "path": "datasheets/murata-grm32er71e226ke15.pdf",
+    "result": "failed",
+    "error": "Response is not PDF"
+  }
+]
