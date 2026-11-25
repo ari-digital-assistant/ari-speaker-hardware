@@ -35,6 +35,8 @@ The creator conditionally accepted the two-driver direction: “Ok, as long as i
 
 The creator clarified the costing sequence: “Once you settle the parts, chips etc that you're gonna use, tell me how much this thing is gonna cost, and we'll make adjustments from there if necessary”. Continue Stage 1 technical selection and sourcing autonomously within agreed product constraints. Present a coherent provisional design and sourced complete-prototype cost before seeking cost-driven changes; do not convert an unspecified budget into a ceiling or treat this instruction as spending/manufacturing approval. Routine chip/value research does not require repeated creator questions. Unresolved significant architectural trade-offs still require a concrete proposal before detailed schematic commitment.
 
+The creator approved sending the prepared Seeed technical inquiry with “yes fine”. The official Technical Support form confirmed submission on 25 November 2026. This authorization covers that inquiry only, not purchases or unrelated communications; interface evidence remains pending the manufacturer’s reply. See [submitted inquiry](../sourcing/SEEED_FLEX_TECHNICAL_INQUIRY.md).
+
 ## Stage gates
 
 - **Stage 1 → Stage 2:** record explicit creator decisions above; close exact microphone interface/MCLK and privacy-boundary evidence gaps, or record an agreed alternative. Check exact BOM availability and acoustic topology. Research/review may continue without implying approval to commit an unresolved interface.

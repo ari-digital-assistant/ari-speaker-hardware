@@ -1,0 +1,24 @@
+{
+  "status": "submitted_website_confirmation_observed",
+  "confirmed_at_utc": "2026-11-25T22:40:03Z",
+  "creator_authorization": "yes fine",
+  "official_form_url": "https://www.seeedstudio.com/contacts",
+  "confirmation_url": "https://support.sensecapmx.com/support/WebToCase",
+  "confirmation_text": "Thank you! Your form was successfully submitted.",
+  "category": "Technical Support",
+  "subject": "Hardware and 48kHz I2S integration details for reSpeaker Flex Circular-4, SKU 100005504",
+  "sender_name": "Keith Vassallo",
+  "reply_email": "keith@vassallo.cloud",
+  "country": "United Kingdom",
+  "phone": null,
+  "order_number": null,
+  "attachments": [],
+  "ticket_number": null,
+  "technical_reply_received": false,
+  "notes": [
+    "First click occurred while control was disabled; no submission confirmation then",
+    "Retyping the reply address through UI keyboard events enabled the submit control",
+    "A subsequent enabled-control click produced the observed success page",
+    "Do not resubmit or claim technical questions are resolved without further evidence"
+  ]
+}

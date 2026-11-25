@@ -1,6 +1,6 @@
-# Draft technical inquiry to Seeed — not sent
+# Technical inquiry to Seeed — submitted
 
-Prepared 25 November 2026. Outbound contact is not authorized yet. Intended recipient: Seeed Studio technical support through its official support channel. No Ari proprietary files, personal contact details or repository attachments are needed in the technical question itself. Do not send this draft or enter personal details on a website without creator authorization.
+Prepared and submitted 25 November 2026, following the creator’s explicit approval “yes fine”. Submitted through Seeed’s official Contact Us form, category Technical Support, using the project-configured name Keith Vassallo and reply address keith@vassallo.cloud. Country: United Kingdom; optional phone/order fields left blank. No files were attached. The form redirected to the support service and displayed “Thank you! Your form was successfully submitted.” Confirmation recorded at 22:40 UTC (Europe/London); no ticket number was displayed. This confirms website submission, not a technical reply or guaranteed email delivery. See the submission record in reports/sourcing/seeed-flex-inquiry-submission.json.
 
 Subject: Hardware and 48kHz I2S integration details for reSpeaker Flex Circular-4, SKU 100005504
 
