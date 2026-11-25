@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.lck
+*.kicad_prl
+*-backups/
+~*.lck
+reports/tooling/work/
+references/.download-tmp/
