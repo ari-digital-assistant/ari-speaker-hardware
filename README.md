@@ -47,3 +47,5 @@ The external USB accessory port is omitted by creator approval on 25 November 20
 Networking is Wi-Fi only by creator decision on 25 November 2026; Bluetooth remains required. No Ethernet socket or magnetics are included in the carrier baseline.
 
 Preferred overall enclosure maximum: **200mm high × 150mm wide × 150mm deep**, accepted 25 November 2026; aim smaller and discuss any necessary exceedance. Exact fit, cooling and acoustics remain to verify.
+
+Sound should ideally cover listeners all around the speaker (creator preference, 25 November 2026). Driver count and radial/waveguide arrangement remain to evaluate within the size and cost constraints.

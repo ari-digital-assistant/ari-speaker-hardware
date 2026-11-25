@@ -19,6 +19,7 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-013 | Wi-Fi-only networking; omit Ethernet socket/magnetics | Creator prefers wireless networking; Bluetooth remains required | Approved 2026-11-25 with “wifi only”; supersedes original practical-Gigabit-Ethernet preference. Module PHY remains intrinsic; unused interface handling requires manufacturer review |
 | ADR-014 | Automatically start when power returns after an outage | Restore normal operation without requiring a button press | Behavior approved 2026-11-25 with “yes”; power-controller logic, reset states and repeated-outage tests remain to design/verify; no battery backup |
 | ADR-015 | Preferred overall maximum 200mm high × 150mm wide × 150mm deep; aim smaller | Creator wants a compact home speaker and says “Try not to exceed those dimensions” | Accepted 2026-11-25 as a preferred size ceiling; actual shape, placement, PCB outline, fit, cooling and acoustic performance remain to verify. Discuss any required exceedance before changing the target |
+| ADR-016 | Prefer broad 360-degree horizontal listening coverage | Creator says “Ideally omni-directional (just like the microphone array)” | Preferred acoustic target recorded 2026-11-25; not a measured result or requirement for perfect uniformity at every frequency. Exact driver count, radial/waveguide arrangement, amplifier channels and cost remain open; retain compact-size constraint |
 
 ## Recorded creator instruction — 25 November 2026
 

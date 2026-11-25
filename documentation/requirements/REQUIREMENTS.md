@@ -17,7 +17,7 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | PRI-02 | Prefer cutoff without loss of playback, amplifier or AEC reference | Flex core remains powered and reference remains connected; no new capture exists while microphones are off |
 | PRI-03 | Hardware mute indicator cannot be overridden by software | Separate fixed red indicator powered through physical switch, upstream of software LED power control; sense is read-only through a buffer |
 | PRI-04 | Separate software mute button | GPIO event can request capture mute; visually distinguish this from physical isolation |
-| AUD-01 | Music quality broadly comparable to full-size Echo/Nest Audio | Unresolved subjective goal; proposed measurable assessment below; DMA105-4 not signed off |
+| AUD-01 | Music quality broadly comparable to full-size Echo/Nest Audio | Prefer broad 360-degree horizontal coverage, creator instruction 25 November 2026; output coverage must be designed separately from microphone pickup. Quality and off-axis targets remain to measure; DMA105-4 not signed off |
 | AUD-02 | Roughly 20–30W usable output | Provision ~25W electrical sine ceiling into nominal 4Ω; frequency-dependent acoustic limits may demand substantially less; output must be measured at stated THD |
 | AUD-03 | Volume, EQ, clipping/excursion/thermal protection | Volume-dependent deep-bass reduction approved 25 November 2026; exact curve/limits require physical testing. Perform main mix/volume/EQ/HPF/limiter before AEC fork; amp hardware fault/thermal handling plus independent mute during startup |
 | CTL-01 | Rotary encoder with push, Ari activation, software mute | GPIO quadrature/debounced switches; click interpretation in software |
