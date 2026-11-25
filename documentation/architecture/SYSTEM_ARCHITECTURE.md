@@ -1,0 +1,98 @@
+# Proposed system architecture
+
+Date: 25 November 2026. Status: **proposal, creator approval pending**. See [audio/privacy detail](AUDIO_AND_PRIVACY.md), [calculations](../calculations/POWER_AUDIO_ACOUSTICS.md), [risks](../review/RISK_REGISTER.md) and [source index](../../references/README.md).
+
+## Feasibility conclusion
+
+The overall platform is plausible. The original suggestions cannot yet be combined into a verified design: the stock circular ReSpeaker's host-controllable mute is insufficient evidence for physical privacy; a 16kHz playback path is inadequate for music; a single 65W supply lacks margin in the conservative simultaneous-load case; and the DMA105-4's thermal wattage rating does not establish its bass output capability.
+
+The recommendation addresses these separately: CM4 carrier based on official CM4IO, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and 19V/90W power. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
+
+## Block diagram
+
+```mermaid
+flowchart LR
+    PSU[Certified external 19V / 90W adapter] --> PROT[Input fuse / TVS / eFuse / reverse FET]
+    PROT --> PWR[Soft power and sequencing]
+    PWR --> AMP[Integrated TAS5805M PBTL + LC filter]
+    PWR --> BUCK[8A-class 5V buck]
+    BUCK --> CM[CM4 wireless 4GB / 32GB eMMC]
+    BUCK --> FLEX[ReSpeaker Flex core]
+    BUCK --> LED[Filtered LED rail + 5V data buffer]
+    CM --> MIX[All sources: mono mix / EQ / volume / protection]
+    MIX --> I2S[48kHz common-clock I2S]
+    I2S --> AMP
+    I2S -->|Same final samples / left channel| FLEX
+    FLEX -->|Processed speech on I2S capture| CM
+    AMP -->|Floating two-wire speaker output| DRV[Driver + tuned enclosure / PR]
+    MIC[Four microphones / circular array] --> ISO[Custom FPC privacy interposer]
+    ISO --> FLEX
+    SWITCH[Physical privacy switch] --> ISO
+    SWITCH --> RED[Independent red indicator]
+    CM --- ETH[Gigabit magnetics / RJ45]
+    CM --- USB[USB2 hub + host port]
+    CM --- REC[Recovery connector / exclusive USB selection]
+    CM --- UI[Encoder / buttons / UART / test points]
+    LED --> RING[Dial RGB ring]
+```
+
+Audio arrows show functional flow; I2S has separate playback/capture data wires and shared clock wires. Privacy isolation is between microphones and Flex core, not in the playback/reference link. Power switching and rail details require a schematic.
+
+## Compute Module comparison
+
+Evidence: Raspberry Pi [CM4 product page](https://www.raspberrypi.com/products/compute-module-4/), [CM4 datasheet](../../references/datasheets/cm4.pdf), [CM5 product page](https://www.raspberrypi.com/products/compute-module-5/) and [CM5 datasheet](../../references/datasheets/cm5.pdf). Availability and lifecycle statements checked 25 November 2026; exact UK SKU stock/price not established.
+
+| Topic | CM4 proposal | CM5 alternative | Consequence |
+| --- | --- | --- | --- |
+| Exact configuration | CM4104032: wireless, 4GB, 32GB eMMC | CM5104032 / SC1595 listing: wireless, 4GB, 32GB eMMC | Verify order code against actual supplier before purchase |
+| CPU | Four Cortex-A72 at 1.5GHz | Four Cortex-A76 at 2.4GHz | CM5 offers more compute headroom; no workload-specific performance factor measured |
+| Network | 802.11ac, Bluetooth 5, Gigabit PHY | 802.11ac, Bluetooth 5, Gigabit PHY | Both support proposed network role |
+| USB | One USB2 controller, hub for multiple host ports | USB2 plus two USB3 interfaces | USB3 unnecessary for the current audio/control use case |
+| Lifecycle minimum | January 2034 | January 2036 | CM5 offers two extra published years; neither date means guaranteed stock |
+| Power design reservation | 15W reserved for module; not a manufacturer maximum | Rebudget if selected; allow higher compute load and thermal headroom, do not compare unlike typical-load numbers | Existing datasheets' typical current figures are workload-dependent and not directly comparable |
+| Reference material | Full official CM4IO KiCad schematic, PCB, libraries, Gerbers and models downloaded | Current CM5 documentation available; reference carrier would need separate adaptation | CM4 gives a practical, inspectable starting point |
+| Carrier compatibility | CM4-specific design proposed | Pin/control/mechanical differences must be audited | Do not advertise a CM4/CM5 universal carrier without design work |
+
+**Recommend CM4 for revision A**, subject to the workload test and exact-SKU sourcing. Local wake processing is offloaded to XVF3800; music decoding, network services and GPIO are reasonable target workloads, but concurrent on-device STT latency is not proven. Choose CM5 before Stage 2 if wholly local STT performance or the longer lifecycle outweighs the additional design/thermal work. No measured claim of CM4 adequacy or CM5 power consumption is made here.
+
+## Official carrier starting point
+
+The official [CM4IO KiCad archive](https://datasheets.raspberrypi.com/cm4io/CM4IO-KiCAD.zip) is retained at `references/reference-designs/cm4io.zip`; the original unpacked project is in `cm4io-upstream/`. Its files are named CM4IOv5 and the README says KiCad 6; the current product page says KiCad 8 or newer. Installed KiCad 10.0.8 can parse/export it. This is a version/documentation discrepancy to preserve, not a reason to edit the source archive.
+
+Use these sections as an inspected circuit starting point after approval:
+
+| Upstream sheet / feature | Proposed reuse | Required re-engineering |
+| --- | --- | --- |
+| CM4_GPIO / module symbol and footprint | Connector arrangement, rails, GPIO_VREF, activity and boot signals | Exact socket suffix/stack height, signal budget, sequencing and independent power domains |
+| CM4_HighSpeed | USB pair and recovery, integrated GbE PHY magnetics interface | Port selection, ESD, connector placement, return paths and cable/shield termination |
+| USB2-HUB | USB2514B family, crystal, straps, reset and USB topology | Downstream power limits, unused ports, exclusive recovery path, no VBUS backfeed |
+| PSUs | Reference for enable/control concepts only | Replace 12V-derived architecture with protected 19V/90W input and appropriate converters |
+| RTC / PCIe / HDMI / cameras / HAT / SD | Read for pin context | Omit unneeded features, do not blindly copy their pins/pull-ups or board area |
+
+The reference has many ERC/DRC findings under current rules, fully retained in [the tooling report](../../reports/tooling/TOOLCHAIN.md). They are **not accepted exceptions for Ari**. Reused nets, symbols, footprints and layout must be checked against current manufacturer documents and current stack-up. In particular, the proposed Hirose socket's per-contact current and maximum reflow profile need qualification against CM4 load and the chosen assembler; the reference design's use of a socket does not approve a new current budget or process. See the connector gate in the power calculations.
+
+## Carrier interfaces
+
+- **I2S:** CM4 master for BCLK/LRCLK, Flex and TAS5805M slaves proposed. 48kHz × two 32-bit slots = 3.072MHz BCLK. Exact MCLK requirement, pad mapping, firmware channel routing and Linux multi-codec configuration are Stage 2 entry blockers. Use a short, ground-referenced connection to Flex; buffer/series termination follows measured edge behavior, not arbitrary long wiring.
+- **I2C:** host control of amplifier and XVF3800 on a supported bus. Verify addresses/straps against the exact boards. Do not connect two actively driven codec-control masters together. Use dedicated open-drain reset/control isolation where power domains differ.
+- **GPIO:** reserve PCM GPIO18–21 for audio and standard UART GPIO14/15 for debug, as documented in the CM4 datasheet. Reserve SPI for ring output if that driver path is chosen; no PWM/DMA contention with audio. Assign all other GPIO only after a pin-function/resource table is reviewed. The requirements do not yet constitute a connector pinout.
+- **Ethernet:** CM4 already contains the Gigabit PHY. Use the appropriate four-pair magnetics/RJ45 interface from the official design and current PHY/magnetics guidance. Do not add an unnecessary Ethernet controller. PoE is out of scope. Check centre taps, ESD/chassis return and magnetics exact MPN before copying TRJG0926HENL from reference material.
+- **USB:** one external USB-A host plus an internal service/header path through an integrated USB2514B-family hub. Conservatively reserve 0.9A total external host power, but a USB2 connector alone does not authorize an attached device to draw 0.9A; advertise/limit current correctly, with 0.5A default unless a supported charging/current negotiation scheme is designed. Every exposed port needs current limit and ESD protection.
+- **Flashing/recovery:** eMMC module, no microSD slot needed. A service USB device connector connects directly to CM4 through an exclusive hardware route that disables/disconnects the hub. A boot strap uses the exact nRPI_BOOT/nRPIBOOT signal from the datasheet; the hub must not sit between a flashing host and the device-only port. Service VBUS is sensed/isolated and cannot power the 5V rail in parallel with the buck. The unit normally uses its DC adapter during recovery.
+- **Debug/test:** labelled 3.3V UART, ground, main/5V/3V3 rails, PG/enable/fault, I2S clocks/data, privacy supply/enable/sense, amplifier outputs **marked floating**, and USB/GbE inspection points chosen without adding long high-speed stubs. No RS-232 voltages on GPIO.
+- **Controls:** rotary A/B/push, assistant, software mute, recessed factory reset and power request. RC/input protection and software debounce; factory reset requires deliberate hold/confirmation behavior. Audio output starts muted while booting, shutting down or clocks/configuration are invalid.
+- **Lighting:** provisional 24 individually addressable 5V RGB devices; exact revision/current and ring diameter not fixed. Use an AHCT-class buffer at 5V with TTL-compatible inputs, local ceramic decoupling, ring bulk capacitor, current-limited supply, and data held safe when LED rail is off. No GPIO powers LEDs directly. Hardware red privacy indication is outside this chain.
+
+## PCB and mechanical direction
+
+Start with a four-layer carrier: outer component/routing layers, a continuous ground reference close to high-speed routes, and a power/distribution layer with carefully controlled return paths. Do not split ground under USB/GbE/I2S. Put switching-current loops and output filters compactly near their ICs; isolate by placement and return-current control. If a four-layer arrangement cannot give both outer signal layers an adequate reference, use six layers instead of routing over discontinuities.
+
+USB2 target 90Ω differential, with ideal intra-pair length difference below 0.15mm per CM4 §2.4; Ethernet routing follows CM4 §2.2, 100Ω differential and magnetics guidance. Fabricator-selected dielectric/copper thickness determines track width/gap; do not copy reference widths onto a different stack-up. Avoid routing unused PCIe/video nets. Use ENIG where justified for the 0.4mm module connector pitch; confirm assembly process and land pattern rather than using fabrication minimums as default design rules.
+
+Prefer the official external antenna kit, away from the Class-D wiring, heatsink and driver magnet. The CM4 internal antenna alternative requires no metal/ground below it, minimum 6.5 × 11mm ground-plane cutout (ideally 8 × 15mm), and suggested 10mm nearby metal clearance per the datasheet. Include all boards, fasteners, fabric hardware and thermal metal in that review. Final RF performance needs measurement.
+
+No Ari PCB outline, mounting pattern or acoustic enclosure geometry is frozen. Reference-board geometry is not the product envelope. A sealed acoustic volume, vibration-isolated microphone board, vented electronics volume, electrical clearances, passive-radiator travel and thermal spreader must be reconciled before detailed mechanical CAD.
+
+## Software capability boundary
+
+Hardware supports standard Linux audio/network/GPIO paths; it does not establish Spotify authorization/certification, Bluetooth profile behavior, multi-room synchronization, latency or API implementation. All network/Bluetooth/assistant sources must enter one final software render graph. Multi-room clocks may need rate correction in software before this graph. Prevent applications from opening an alternate physical audio route that bypasses the AEC reference. Basic operation must survive loss of WAN without relying on a mandatory vendor cloud.

@@ -1,0 +1,66 @@
+# Requirements baseline — 25 November 2026
+
+Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brief; `Proposed` records engineering interpretation awaiting acceptance. No row below represents a completed hardware test.
+
+| ID | Requirement | Verification / Stage 1 disposition |
+| --- | --- | --- |
+| SYS-01 | Standalone network smart speaker; no mandatory cloud for base operation | Local boot, controls, playback, wake word and locally configured speech service with WAN disconnected; model/latency still to define |
+| SYS-02 | Concurrent music, speech processing, network services and hardware control | Workload benchmark on exact OS/module; CM4 recommended conditionally, no benchmark run |
+| SYS-03 | Cloud/LAN inference allowed; powerful local LLM not required | No accelerator/PCIe LLM device in proposal |
+| SYS-04 | Ari Android/Desktop, browser control, REST/WebSocket, optional HA | Standard Linux networking/GPIO/audio; API implementation belongs to separate software project |
+| SYS-05 | Music, radio, Spotify Connect, Bluetooth and multi-room | Every local audible source must use the same final mono mix/AEC reference. Optional service/account/SDK requirements are separate from base cloud independence |
+| CMP-01 | Prefer CM4 4GB RAM, 32GB eMMC, Wi-Fi/BT; evaluate CM5 | CM4104032 proposal; CM5104032 compared, no drop-in interchangeability promised |
+| PCB-01 | Custom integrated carrier with protected power, regulators, amplifier, ports and recovery | Four layers proposed; official CM4IO v5 downloaded as reference, not an Ari design |
+| MIC-01 | Four microphones, room coverage, beamforming, AEC, NS, VAD, Linux and duplex audio | ReSpeaker Flex circular is an equivalent XVF3800 candidate; manufacturer claims are not in-enclosure results |
+| MIC-02 | Receive correct playback reference for every audible source | One 48kHz I2S clock domain with final mono data fanned to amp and XVF3800; verify physical clocks, framing and channel routing |
+| PRI-01 | Genuine physical cutoff independent of application and mic firmware | Proposed interposer disconnects microphone VDD and all non-ground signals; electrical review and measurement required |
+| PRI-02 | Prefer cutoff without loss of playback, amplifier or AEC reference | Flex core remains powered and reference remains connected; no new capture exists while microphones are off |
+| PRI-03 | Hardware mute indicator cannot be overridden by software | Separate fixed red indicator powered through physical switch, upstream of software LED power control; sense is read-only through a buffer |
+| PRI-04 | Separate software mute button | GPIO event can request capture mute; visually distinguish this from physical isolation |
+| AUD-01 | Music quality broadly comparable to full-size Echo/Nest Audio | Unresolved subjective goal; proposed measurable assessment below; DMA105-4 not signed off |
+| AUD-02 | Roughly 20–30W usable output | Provision ~25W electrical sine ceiling into nominal 4Ω; frequency-dependent acoustic limits may demand substantially less; output must be measured at stated THD |
+| AUD-03 | Volume, EQ, clipping/excursion/thermal protection | Perform main mix/volume/EQ/HPF/limiter before AEC fork; amp hardware fault/thermal handling plus independent mute during startup |
+| CTL-01 | Rotary encoder with push, Ari activation, software mute | GPIO quadrature/debounced switches; click interpretation in software |
+| CTL-02 | CW louder, CCW quieter; 1/2/3 clicks pause/next/previous | GPIO mappings and click timeout to be set in software integration specification |
+| CTL-03 | Physical mic switch, rear power switch, factory reset | Physical cutoff proposed; rear momentary shutdown switch needs approval; recessed reset action distinct from eMMC recovery |
+| LED-01 | Individually addressable RGB ring around dial; configurable brightness/night mode | Provisional 24 LEDs, actual count follows mechanical work; 3.3-to-5V buffer, separate current-limited supply branch and local decoupling |
+| LED-02 | Blue/listen, purple/process, green/speak, white/volume, red/mute, amber/error | Software meanings; physical red privacy indicator has separate hardware authority and stays visible in night mode |
+| PWR-01 | One certified external AC/DC adapter; no internal mains | Proposed 19V/90W; certified model/plug/UK lead to verify before purchase |
+| PWR-02 | Reverse, overcurrent, transient, inrush, filtering, brownout, thermal and sequencing protection | eFuse + external reverse FET; downstream OVP coordinated with amplifier; values not yet designed |
+| PWR-03 | Maximum simultaneous CPU/audio/LED/USB budget; prefer fanless | ~69.8W conservative scenario at 30W audio; 90W adapter recommended, thermal performance unproven |
+| PWR-04 | Graceful Linux shutdown | Hardware soft-power controller plus Linux acknowledgement; unplug/outage remains abrupt unless UPS explicitly added |
+| NET-01 | Wi-Fi/BT, preferably GbE, ≥1 external USB host, DC, recovery, debug | CM4 PHY + magnetics; USB2 hub/recovery selection; UART test header; no unnecessary display ports |
+| RF-01 | Manufacturer antenna clearance and enclosure rules | External official antenna kit preferred; retain internal antenna no-metal region per CM4 datasheet if it remains selectable |
+| MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Separate vented electronics chamber and sealed acoustic chamber; no arbitrary PCB/enclosure dimensions fixed |
+| MEC-02 | Accurate drawings and STEP exports for subsequent enclosure design | Manufacturer reference STEP/DXF downloaded; Ari exports belong to Stage 3 after placement |
+| MFG-01 | Documented footprints, assembly-supported parts, sourcing/alternatives and cost | Preliminary architectural BOM only; no full assembly eligibility/stock claim; all final MPN/footprint checks in Stage 2 |
+| MFG-02 | Cost estimates at 1/5/10/100, target below prior £250 where practical | Estimates provided, target currently not demonstrated; costs need actual CAD and assembly quote |
+| REV-01 | Editable design and independent professional review before manufacture | Stage gates in decision register; no manufacturing files released in Stage 1 |
+| ENG-01 | Primary sources, Git, honest ERC/DRC, no unapproved installation/spend | Initial milestone committed; raw reference diagnostics retained including violations |
+
+## Proposed acceptance conditions requiring confirmation
+
+These are test proposals, not achieved specifications. A meaningful listening comparison should use the creator's chosen Echo/Nest generation, matched perceived loudness, identical placement and source material. Record bass reach, tonal balance, speech intelligibility, noise, distortion and off-axis response. Do not derive equivalence from amplifier wattage or a driver catalogue frequency range.
+
+- Voice: assess 1m/3m/5m, four azimuths, quiet and music at 60/70/80dBA at 1m; record wake/recognition success and false activations over repeated phrases. Provisional goal ≥90% wake success at 3m with music at 70dBA; sample size and room conditions to agree.
+- Music: first measure 50Hz–20kHz on/off axis, distortion at multiple SPLs and excursion-limited output. Agree bass target and maximum loudness **after** the first measurements; low-frequency extension must be specified together with SPL/THD.
+- Electrical output: report 1kHz power into a non-inductive nominal 4Ω load at 0.1%, 1% and clipping, without equating any of them to full-band loudspeaker capability.
+- Thermal: proposed 35°C external ambient, 24h normal mixed workload and bounded maximum-load tests, no thermal throttling under agreed normal workload; component junction/connector/plastic limits come from the final parts and measured thermal paths.
+- Privacy: all four microphones electrically unable to capture in cutoff state, including alternate service power and hostile software attempts. Red indication must function with Linux halted and ring powered off. Target microphone rail <0.1V is a bench criterion pending the exact microphones' datasheet.
+
+## Open questions
+
+| ID | Question | Default proposal / effect |
+| --- | --- | --- |
+| OQ-01 | Which physical Echo/Nest model and listening loudness are the benchmark? | Keep acoustic acceptance open; do not buy drivers on an equivalence claim |
+| OQ-02 | Must STT/TTS run entirely on the speaker without a LAN server, and at what latency? | Local wake/control plus LAN STT/LLM permitted by brief; benchmark a small on-device option before accepting that requirement |
+| OQ-03 | Is mono music acceptable in one enclosure? | Yes proposed; aligns with one driver and monophonic XVF3800 reference. Stereo pair/multi-room can remain a software function |
+| OQ-04 | Approve Flex plus privacy interposer rather than modifying an undocumented circular module? | Recommended conditional on connector/clock evidence; no bare XMOS integration |
+| OQ-05 | Is a larger or two-way acoustic system acceptable if DMA105-4 falls short? | Recommended to keep this option open; materially affects dimensions, amplifier topology and budget |
+| OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Soft-power preferred for normal shutdown; forced hold and DC unplug remain documented emergency hard-off |
+| OQ-07 | Is outage hold-up needed? | Exclude UPS in revision A; normal capacitors cannot provide Linux shutdown time |
+| OQ-08 | Accept 90W adapter and revised prototype budget? | Recommended; a 65W adapter requires enforced load limits and smaller output/USB/LED budgets |
+| OQ-09 | Preferred port orientation, maximum product envelope and ring/dial appearance? | Defer dimensions until acoustic choice and rough component placement |
+| OQ-10 | Exact microphone hardware revision, schematic and MCLK requirements? | Technical blocker: obtain evidence or verify a sample before committing the carrier interface |
+
+Questions are recorded together for review after completing the Stage 1 work; no purchases or supplier messages are authorized by this document.

@@ -1,0 +1,41 @@
+# Ari Speaker hardware
+
+**Stage 1 research complete for creator review — architecture proposed, not approved.**
+
+A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. No Ari schematic, PCB layout or manufacturing release exists yet. Independent electronics review and physical validation remain mandatory.
+
+Start with the [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md). It gives the recommendation, budget, technical blockers and the decisions needed before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
+
+## Engineering documents
+
+| Document | Contents |
+| --- | --- |
+| [Requirements](documentation/requirements/REQUIREMENTS.md) | Traceable requirements, proposed acceptance criteria and open questions |
+| [System architecture](documentation/architecture/SYSTEM_ARCHITECTURE.md) | Carrier, Compute Module comparison, interfaces and reference design reuse |
+| [Audio and privacy](documentation/architecture/AUDIO_AND_PRIVACY.md) | Complete proposed music/AEC path, clocking, electrical privacy alternatives and blockers |
+| [Power and acoustics](documentation/calculations/POWER_AUDIO_ACOUSTICS.md) | Reproducible estimates, excursion warning, enclosure study and thermal limits |
+| [Preliminary BOM](documentation/architecture/PRELIMINARY_BOM.csv) | Candidate MPNs, specifications, sources, packages, costs and sourcing limitations |
+| [Cost model](documentation/calculations/COST_ESTIMATE.md) | Quantity 1/5/10/100 estimates, assumptions and exclusions |
+| [Decision register](documentation/decisions/DECISION_REGISTER.md) | Proposed choices and approval status |
+| [Risk register](documentation/review/RISK_REGISTER.md) | Engineering risks, owners, mitigations and release gates |
+| [Validation plan](documentation/testing/VALIDATION_PLAN.md) | Bench feasibility work and later bring-up, including equipment needs |
+| [Mechanical constraints](mechanical/README.md) | Available manufacturer CAD, acoustic volumes and enclosure constraints |
+| [Toolchain report](reports/tooling/TOOLCHAIN.md) | Actual KiCad 10.0.8 GUI/CLI observations, warnings and reference-only ERC/DRC results |
+| [Reference index](references/README.md) | Primary sources, local copies, immutable firmware references and integrity checks |
+
+## Reproduce the research calculations
+
+```sh
+/usr/bin/python3 scripts/engineering_calculations.py
+/usr/bin/python3 scripts/cost_estimate.py
+/usr/bin/python3 scripts/reference_inventory.py
+/usr/bin/python3 scripts/check_stage1.py
+```
+
+These scripts use the existing Python standard library. `scripts/extract_pdf_text.swift` uses installed macOS PDFKit. No additional dependencies were installed. To repeat the **reference-only** KiCad diagnostics, run `/usr/bin/python3 scripts/check_toolchain.py`; its outputs belong in `reports/tooling`, never `manufacturing/`.
+
+## Current recommendation
+
+Provisionally use CM4 4GB/32GB with wireless; a dedicated 48kHz I2S music path to a TI TAS5805M in mono PBTL; a ReSpeaker Flex circular array with a custom microphone isolation interposer; and a protected 19V/90W external supply with an 8A-class 5V converter. The original DMA105-4/PR combination is a useful acoustic evaluation baseline, but is **not accepted as meeting the music-quality requirement**. The bass model predicts excursion limits well before a continuous 25W full-band signal is safe.
+
+All of these are proposals. The Flex connector/clock details, privacy implementation, acoustic choice, supply sourcing and Linux multi-codec integration need the checks in the decision packet. Prices are estimates; no quotation, purchase, order, upload to a manufacturer or remote Git push has been made.
