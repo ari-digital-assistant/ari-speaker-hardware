@@ -60,7 +60,7 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Approved 25 November 2026: normal press on/clean shutdown; long hold forced off if stuck. Controller/circuit/timing pending |
 | OQ-07 | Is outage hold-up needed? | Approved 25 November 2026: no battery backup in revision A. Power loss stops operation; normal power-button shutdown remains required. No shutdown hold-up capability established |
 | OQ-08 | Accept 90W adapter and revised prototype budget? | Pending revised CM5/no-external-USB power budget and sourced cost; no budget increase approved |
-| OQ-09 | Preferred port orientation, maximum product envelope and ring/dial appearance? | Defer dimensions until acoustic choice and rough component placement |
+| OQ-09 | Preferred port orientation, maximum product envelope and ring/dial appearance? | Preferred overall maximum accepted 25 November 2026: 200H × 150W × 150D mm; aim smaller, discuss any required exceedance. Exact shape, fit and ring/dial appearance remain open |
 | OQ-10 | Exact microphone hardware revision, schematic and MCLK requirements? | Technical blocker: obtain evidence or verify a sample before committing the carrier interface |
 
 Questions are recorded together for review after completing the Stage 1 work; no purchases or supplier messages are authorized by this document.

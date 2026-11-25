@@ -45,3 +45,5 @@ Battery backup is excluded from revision A by creator decision on 25 November 20
 The external USB accessory port is omitted by creator approval on 25 November 2026. Programming/recovery remains accessible inside the enclosure; no USB hub is included without an identified internal host need.
 
 Networking is Wi-Fi only by creator decision on 25 November 2026; Bluetooth remains required. No Ethernet socket or magnetics are included in the carrier baseline.
+
+Preferred overall enclosure maximum: **200mm high × 150mm wide × 150mm deep**, accepted 25 November 2026; aim smaller and discuss any necessary exceedance. Exact fit, cooling and acoustics remain to verify.
