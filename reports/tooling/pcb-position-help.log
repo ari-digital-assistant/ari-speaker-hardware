@@ -1,0 +1,13 @@
+{
+  "check": "pcb-position-help",
+  "command": [
+    "/opt/homebrew/bin/kicad-cli",
+    "pcb",
+    "export",
+    "pos",
+    "--help"
+  ],
+  "exit_code": 0,
+  "stdout": "Usage: export pos [--help] [--output OUTPUT_FILE] [--side VAR] [--format FORMAT] [--units UNITS] [--bottom-negate-x] [--use-drill-file-origin] [--smd-only] [--exclude-fp-th] [--exclude-dnp] [--gerber-board-edge] [--variant VAR]... INPUT_FILE\n\nGenerate Position File\n\nPositional arguments:\n  INPUT_FILE               Input file \n\nOptional arguments:\n  -h, --help               Shows help message and exits \n  -o, --output             Output file [nargs=0..1] [default: \"\"]\n  --side                   Valid options: front, back, both. Gerber format only supports \"front\" or \"back\". [nargs=0..1] [default: \"both\"]\n  --format                 Valid options: ascii, csv, gerber [nargs=0..1] [default: \"ascii\"]\n  --units                  Output units; ascii or csv format only; valid options: in, mm [nargs=0..1] [default: \"in\"]\n  --bottom-negate-x        Use negative X coordinates for footprints on bottom layer (ascii or csv formats only) \n  --use-drill-file-origin  Use drill/place file origin (ascii or csv only) \n  --smd-only               Include only SMD footprints (ascii or csv only) \n  --exclude-fp-th          Exclude all footprints with through-hole pads (ascii or csv only) \n  --exclude-dnp            Exclude all footprints with the Do Not Populate flag set \n  --gerber-board-edge      Include board edge layer (Gerber only) \n  --variant                The variant name(s) to output, can be used multiple times to specify multiple variants.\n                           When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.\n                           When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]\n",
+  "stderr": ""
+}

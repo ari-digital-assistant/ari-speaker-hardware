@@ -1,0 +1,303 @@
+[
+  {
+    "path": "datasheets/cm4.pdf",
+    "publisher": "Raspberry Pi",
+    "url": "https://datasheets.raspberrypi.com/cm4/cm4-datasheet.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "CM4 interfaces, rails, pins, RF, mechanics"
+  },
+  {
+    "path": "datasheets/cm4io.pdf",
+    "publisher": "Raspberry Pi",
+    "url": "https://datasheets.raspberrypi.com/cm4io/cm4io-datasheet.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Official reference carrier schematic and operation"
+  },
+  {
+    "path": "datasheets/cm5.pdf",
+    "publisher": "Raspberry Pi",
+    "url": "https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "CM5 alternative and compatibility"
+  },
+  {
+    "path": "datasheets/tas5805m.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tas5805m.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Digital amplifier PBTL, electrical limits, filter, gain, layout"
+  },
+  {
+    "path": "datasheets/tps56837.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps56837.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "TPS56836/37/38 family including selected candidate TPS56838"
+  },
+  {
+    "path": "datasheets/tps2663.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps2663.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "eFuse, OVP, external reverse FET"
+  },
+  {
+    "path": "datasheets/tmux1574.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tmux1574.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Privacy signal switch candidate and off-state behavior"
+  },
+  {
+    "path": "datasheets/tps22919.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps22919.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Low-voltage load switch comparison; not selected"
+  },
+  {
+    "path": "datasheets/sn74ahct125.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74ahct125.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "LED logic-level buffer"
+  },
+  {
+    "path": "datasheets/usb2514b.pdf",
+    "publisher": "Microchip",
+    "url": "https://ww1.microchip.com/downloads/aemDocuments/documents/UNG/ProductDocuments/DataSheets/USB251xB-xBi-Data-Sheet-DS00001692.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Hub family reference"
+  },
+  {
+    "path": "datasheets/meanwell-gst90a.pdf",
+    "publisher": "MEAN WELL",
+    "url": "https://www.meanwell.com/Upload/PDF/GST90A/GST90A-SPEC.PDF",
+    "retrieved_date": "2026-11-25",
+    "purpose": "19V/90W external adapter ratings/tolerance/plug"
+  },
+  {
+    "path": "datasheets/dma105-4.pdf",
+    "publisher": "Dayton Audio",
+    "url": "https://daytonaudio.vortxhosting.com/images/resources/295-590--dayton-audio-dma105-4-specification-sheet.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Full-range driver nominal T/S and response"
+  },
+  {
+    "path": "datasheets/dma105-pr.pdf",
+    "publisher": "Dayton Audio",
+    "url": "https://daytonaudio.vortxhosting.com/images/resources/295-597--dayton-audio-dma105-pr-specification-sheet.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Passive radiator nominal T/S"
+  },
+  {
+    "path": "datasheets/nd105-4.pdf",
+    "publisher": "Dayton Audio",
+    "url": "https://daytonaudio.vortxhosting.com/images/resources/290-212-dayton-audio-nd105-4-specifications.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Alternative driver screening"
+  },
+  {
+    "path": "datasheets/nd140-4.pdf",
+    "publisher": "Dayton Audio",
+    "url": "https://daytonaudio.vortxhosting.com/images/resources/290-216-dayton-audio-nd140-4-specifications.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Alternative driver screening; Bl conflicts with product page"
+  },
+  {
+    "path": "datasheets/nd20fa-6.pdf",
+    "publisher": "Dayton Audio",
+    "url": "https://daytonaudio.vortxhosting.com/images/resources/275-030-dayton-audio-nd20fa-6-specifications-46118.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Tweeter alternative screening"
+  },
+  {
+    "path": "datasheets/bourns-pec11r.pdf",
+    "publisher": "Bourns",
+    "url": "https://www.bourns.com/docs/product-datasheets/pec11r.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Encoder ordering/mechanics/electrical characteristics"
+  },
+  {
+    "path": "datasheets/ws2812b-v5w.pdf",
+    "publisher": "Worldsemi",
+    "url": "https://www.world-semi.com/web/userfiles/productfile/WS2812B_V5WDatasheet_V6.1_EN.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Legacy LED comparison; final revision not selected"
+  },
+  {
+    "path": "datasheets/respeaker-original-mechanical.pdf",
+    "publisher": "Seeed Studio",
+    "url": "https://files.seeedstudio.com/wiki/respeaker_xvf3800_usb/respeaker_xvf3800_2d_mechanical_drawing.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Original array mechanical comparison"
+  },
+  {
+    "path": "reference-designs/cm4io.zip",
+    "publisher": "Raspberry Pi",
+    "url": "https://datasheets.raspberrypi.com/cm4io/CM4IO-KiCAD.zip",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Official complete KiCad carrier starting-point archive"
+  },
+  {
+    "path": "reference-designs/cm4-step.zip",
+    "publisher": "Raspberry Pi",
+    "url": "https://datasheets.raspberrypi.com/cm4/CM4-step.zip",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Compute Module manufacturer STEP models"
+  },
+  {
+    "path": "reference-designs/tas5805m-evm-guide.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/pdf/slou510",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Amplifier manufacturer evaluation/reference circuit/layout"
+  },
+  {
+    "path": "reference-designs/respeaker-original.step",
+    "publisher": "Seeed Studio",
+    "url": "https://files.seeedstudio.com/wiki/respeaker_xvf3800_usb/3d/respeaker_mic_array_xvf3800_1_with-xiao-0820.stp",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Original board model; includes XIAO-labelled variant"
+  },
+  {
+    "path": "reference-designs/flex-core.step",
+    "publisher": "Seeed Studio",
+    "url": "https://files.seeedstudio.com/wiki/reSpeaker_flex/reSpeaker_xvf3800_flex_Separate.step",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Flex core reference geometry"
+  },
+  {
+    "path": "reference-designs/flex-circular.step",
+    "publisher": "Seeed Studio",
+    "url": "https://files.seeedstudio.com/wiki/reSpeaker_flex/reSpeaker_xvf3800_flex_circular_260210.step",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Flex circular array reference geometry"
+  },
+  {
+    "path": "reference-designs/flex-core.dxf",
+    "publisher": "Seeed Studio",
+    "url": "https://files.seeedstudio.com/wiki/reSpeaker_flex/reSpeaker_xvf3800_flex_Separate_2d.dxf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Flex core manufacturer mechanical drawing"
+  },
+  {
+    "path": "reference-designs/flex-circular.dxf",
+    "publisher": "Seeed Studio",
+    "url": "https://files.seeedstudio.com/wiki/reSpeaker_flex/reSpeaker_xvf3800_flex_circular_2d.dxf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Flex array manufacturer mechanical drawing"
+  },
+  {
+    "path": "web/respeaker-original.html",
+    "publisher": "Seeed Studio",
+    "url": "https://wiki.seeedstudio.com/respeaker_xvf3800_introduction/",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Original board advertised functions, GPIO and firmware; repository newer"
+  },
+  {
+    "path": "web/respeaker-flex.html",
+    "publisher": "Seeed Studio",
+    "url": "https://wiki.seeedstudio.com/respeaker_flex_introduction/",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Flex board interface/FPC research; conflicting firmware naming noted"
+  },
+  {
+    "path": "web/xmos-pipeline.html",
+    "publisher": "XMOS",
+    "url": "https://www.xmos.com/documentation/XM-014888-PC/html/modules/fwk_xvf/doc/datasheet/03_audio_pipeline.html",
+    "retrieved_date": "2026-11-25",
+    "purpose": "v3.2.1 rates, full duplex and mono left AEC reference"
+  },
+  {
+    "path": "web/jlcpcb-bom.html",
+    "publisher": "JLCPCB",
+    "url": "https://jlcpcb.com/help/article/bill-of-materials-for-pcb-assembly",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Current BOM format research"
+  },
+  {
+    "path": "web/jlcpcb-cpl.html",
+    "publisher": "JLCPCB",
+    "url": "https://jlcpcb.com/help/article/pick-place-file-for-pcb-assembly",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Current CPL format research"
+  },
+  {
+    "path": "web/jlcpcb-capabilities.html",
+    "publisher": "JLCPCB",
+    "url": "https://jlcpcb.com/capabilities/pcb-assembly-capabilities",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Current manufacturing/assembly capability research"
+  },
+  {
+    "path": "web/ti-tps56838.html",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/product/TPS56838/part-details/TPS56838RPAR",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Exact candidate order code; dynamic stock not established"
+  },
+  {
+    "path": "reference-designs/seeed-tree.json",
+    "publisher": "Seeed/respeaker",
+    "url": "https://api.github.com/repos/respeaker/reSpeaker_XVF3800_USB_4MIC_ARRAY/git/trees/master?recursive=1",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Snapshot tree c410f94ba366ebb7eab0db27d8f309b072d8a203"
+  },
+  {
+    "path": "reference-designs/flex-tree.json",
+    "publisher": "Seeed/respeaker",
+    "url": "https://api.github.com/repos/respeaker/reSpeaker_Flex/git/trees/main?recursive=1",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Snapshot tree 99a5047129c158beb655daf5f38b325ebef0974a"
+  },
+  {
+    "path": "reference-designs/seeed-usb-readme.md",
+    "publisher": "Seeed/respeaker",
+    "url": "https://raw.githubusercontent.com/respeaker/reSpeaker_XVF3800_USB_4MIC_ARRAY/c410f94ba366ebb7eab0db27d8f309b072d8a203/xmos_firmwares/usb/readme.md",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Pinned original board firmware/control evidence"
+  },
+  {
+    "path": "reference-designs/seeed-i2s-readme.md",
+    "publisher": "Seeed/respeaker",
+    "url": "https://raw.githubusercontent.com/respeaker/reSpeaker_XVF3800_USB_4MIC_ARRAY/c410f94ba366ebb7eab0db27d8f309b072d8a203/xmos_firmwares/i2s/readme.md",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Pinned original board firmware/control evidence"
+  },
+  {
+    "path": "reference-designs/seeed-host-readme.md",
+    "publisher": "Seeed/respeaker",
+    "url": "https://raw.githubusercontent.com/respeaker/reSpeaker_XVF3800_USB_4MIC_ARRAY/c410f94ba366ebb7eab0db27d8f309b072d8a203/host_control/README.md",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Pinned original board firmware/control evidence"
+  },
+  {
+    "path": "reference-designs/flex-readme.md",
+    "publisher": "Seeed/respeaker",
+    "url": "https://raw.githubusercontent.com/respeaker/reSpeaker_Flex/99a5047129c158beb655daf5f38b325ebef0974a/README.md",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Pinned Flex firmware/control evidence"
+  },
+  {
+    "path": "reference-designs/flex-firmware-readme.md",
+    "publisher": "Seeed/respeaker",
+    "url": "https://raw.githubusercontent.com/respeaker/reSpeaker_Flex/99a5047129c158beb655daf5f38b325ebef0974a/xmos_firmwares/README.md",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Pinned Flex firmware/control evidence"
+  },
+  {
+    "path": "reference-designs/flex-python-readme.md",
+    "publisher": "Seeed/respeaker",
+    "url": "https://raw.githubusercontent.com/respeaker/reSpeaker_Flex/99a5047129c158beb655daf5f38b325ebef0974a/python_control/README.md",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Pinned Flex firmware/control evidence"
+  },
+  {
+    "path": "reference-designs/linux-tas5805m.c",
+    "publisher": "Linux upstream",
+    "url": "https://raw.githubusercontent.com/torvalds/linux/4dd10fbbeb9c33709edc89916e19c03c780a0751/sound/soc/codecs/tas5805m.c",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Driver source evidence; not compiled/executed"
+  }
+]

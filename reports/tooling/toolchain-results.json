@@ -1,0 +1,151 @@
+{
+  "date": "2026-11-25",
+  "scope": "Official CM4IO reference; NOT Ari design validation",
+  "checks": [
+    {
+      "check": "version",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "version",
+        "--format",
+        "about"
+      ],
+      "exit_code": 0,
+      "stdout": "Application: kicad-cli arm64 on arm64\n\nVersion: 10.0.8, release build\n\nLibraries:\n\twxWidgets 3.2.8 \n\tFreeType 2.14.3\n\tHarfBuzz 14.1.0\n\tFontConfig 2.17.1\n\tlibcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.69.0\n\nPlatform: macOS Version 27.2.1 (Build 26B131), 64 bit, Little endian, wxBase\n\nBuild Info:\n\tDate: Oct 29 2026 12:31:04\n\twxWidgets: 3.2.8 (wchar_t,wx containers)\n\tBoost: 1.90.0\n\tOCC: 7.9.3\n\tCurl: 8.7.1\n\tngspice: 45.2\n\tCompiler: Clang 16.0.0 with C++ ABI 1002\n\tKICAD_IPC_API=ON\n\tKICAD_USE_PCH=OFF\n\n",
+      "stderr": ""
+    },
+    {
+      "check": "schematic-pdf-help",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "sch",
+        "export",
+        "pdf",
+        "--help"
+      ],
+      "exit_code": 0,
+      "stdout": "Usage: export pdf [--help] [--output OUTPUT_FILE] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--variant VAR]... [--theme THEME_NAME] [--black-and-white] [--exclude-drawing-sheet] [--default-font VAR] [--draw-hop-over] [--exclude-pdf-property-popups] [--exclude-pdf-hierarchical-links] [--exclude-pdf-metadata] [--no-background-color] [--pages PAGE_LIST] INPUT_FILE\n\nExport PDF\n\nPositional arguments:\n  INPUT_FILE                        Input file \n\nOptional arguments:\n  -h, --help                        Shows help message and exits \n  -o, --output                      Output file [nargs=0..1] [default: \"\"]\n  --drawing-sheet                   Path to drawing sheet, this overrides any existing project defined sheet when used [nargs=0..1] [default: \"\"]\n  -D, --define-var                  Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                                    Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]\n  --variant                         The variant name(s) to output, can be used multiple times to specify multiple variants.\n                                    When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.\n                                    When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]\n  -t, --theme                       Color theme to use (will default to schematic settings) [nargs=0..1] [default: \"\"]\n  -b, --black-and-white             Black and white only \n  -e, --exclude-drawing-sheet       No drawing sheet \n  --default-font                    Default font name [nargs=0..1] [default: \"\"]\n  --draw-hop-over                   Draw hop over at wire crossings \n  --exclude-pdf-property-popups     Do not generate property popups in PDF \n  --exclude-pdf-hierarchical-links  Do not generate clickable links for hierarchical elements in PDF \n  --exclude-pdf-metadata            Do not generate PDF metadata from AUTHOR and SUBJECT variables \n  -n, --no-background-color         Avoid setting a background color (regardless of theme) \n  --pages                           List of page numbers separated by comma to print, blank or unspecified is equivalent to all pages [nargs=0..1] [default: \"\"]\n",
+      "stderr": ""
+    },
+    {
+      "check": "pcb-step-help",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "pcb",
+        "export",
+        "step",
+        "--help"
+      ],
+      "exit_code": 0,
+      "stdout": "Usage: export step [--help] [--output OUTPUT_FILE] [--define-var KEY=VALUE]... [--force] [--no-unspecified] [--no-dnp] [--variant VAR]... [--grid-origin] [--drill-origin] [--subst-models] [--board-only] [--cut-vias-in-body] [--no-board-body] [--no-components] [--component-filter VAR] [--include-tracks] [--include-pads] [--include-zones] [--include-inner-copper] [--include-silkscreen] [--include-soldermask] [--fuse-shapes] [--fill-all-vias] [--no-extra-pad-thickness] [--min-distance MIN_DIST] [--net-filter VAR] [--no-optimize-step] [--user-origin VAR] INPUT_FILE\n\nExport STEP\n\nPositional arguments:\n  INPUT_FILE                Input file \n\nOptional arguments:\n  -h, --help                Shows help message and exits \n  -o, --output              Output file [nargs=0..1] [default: \"\"]\n  -D, --define-var          Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                            Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]\n  -f, --force               Overwrite output file \n  --no-unspecified          Exclude 3D models for components with 'Unspecified' footprint type \n  --no-dnp                  Exclude 3D models for components with 'Do not populate' attribute \n  --variant                 The variant name(s) to output, can be used multiple times to specify multiple variants.\n                            When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.\n                            When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]\n  --grid-origin             Use Grid Origin for output origin \n  --drill-origin            Use Drill Origin for output origin \n  --subst-models            Substitute STEP or IGS models with the same name in place of VRML models \n  --board-only              Only generate a board with no components \n  --cut-vias-in-body        Cut via holes in board body even if conductor layers are not exported. \n  --no-board-body           Exclude board body \n  --no-components           Exclude 3D models for components \n  --component-filter        Only include component 3D models matching this list of reference designators (comma-separated, wildcards supported) [nargs=0..1] [default: \"\"]\n  --include-tracks          Export tracks and vias \n  --include-pads            Export pads \n  --include-zones           Export zones \n  --include-inner-copper    Export elements on inner copper layers \n  --include-silkscreen      Export silkscreen graphics as a set of flat faces \n  --include-soldermask      Export soldermask layers as a set of flat faces \n  --fuse-shapes             Fuse overlapping geometry together \n  --fill-all-vias           Don't cut via holes in conductor layers. \n  --no-extra-pad-thickness  Disable extra pad thickness (pads will have normal thickness) \n  --min-distance            Minimum distance between points to treat them as separate ones [nargs=0..1] [default: \"0.01mm\"]\n  --net-filter              Only include copper items belonging to nets matching this wildcard [nargs=0..1] [default: \"\"]\n  --no-optimize-step        Do not optimize STEP file (enables writing parametric curves) \n  --user-origin             User-specified output origin ex. 1x1in, 1x1inch, 25.4x25.4mm (default unit mm) [nargs=0..1] [default: \"\"]\n",
+      "stderr": ""
+    },
+    {
+      "check": "pcb-gerber-help",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "pcb",
+        "export",
+        "gerbers",
+        "--help"
+      ],
+      "exit_code": 0,
+      "stdout": "Usage: export gerbers [--help] [--output OUTPUT_DIR] [--layers LAYER_LIST] [--common-layers COMMON_LAYER_LIST] [--drawing-sheet SHEET_PATH] [--define-var KEY=VALUE]... [--exclude-refdes] [--exclude-value] [--include-border-title] [--sketch-pads-on-fab-layers] [--hide-DNP-footprints-on-fab-layers] [--sketch-DNP-footprints-on-fab-layers] [--crossout-DNP-footprints-on-fab-layers] [--no-x2] [--no-netlist] [--subtract-soldermask] [--disable-aperture-macros] [--use-drill-file-origin] [--precision PRECISION] [--no-protel-ext] [--check-zones] [--variant VAR]... [--board-plot-params] INPUT_FILE\n\nPlot multiple Gerbers for a PCB, including the ability to use stored board plot settings\n\nPositional arguments:\n  INPUT_FILE                                       Input file \n\nOptional arguments:\n  -h, --help                                       Shows help message and exits \n  -o, --output                                     Output directory [nargs=0..1] [default: \"\"]\n  -l, --layers                                     Comma separated list of untranslated layer names to include such as F.Cu,B.Cu [nargs=0..1] [default: \"\"]\n  --cl, --common-layers                            Layers to include on each plot, comma separated list of untranslated layer names to include such as F.Cu,B.Cu [nargs=0..1] [default: \"\"]\n  --drawing-sheet                                  Path to drawing sheet, this overrides any existing project defined sheet when used [nargs=0..1] [default: \"\"]\n  -D, --define-var                                 Overrides or adds project variables, can be used multiple times to declare multiple variables.\n                                                   Use in the format of '--define-var key=value' or '-D key=value' [nargs=0..1] [default: {}] [may be repeated]\n  --erd, --exclude-refdes                          Exclude the reference designator text \n  --ev, --exclude-value                            Exclude the value text \n  --ibt, --include-border-title                    Include the border and title block \n  --sp, --sketch-pads-on-fab-layers                Draw pad outlines and their numbers on front and back fab layers \n  --hdnp, --hide-DNP-footprints-on-fab-layers      Don't plot text & graphics of DNP footprints on fab layers \n  --sdnp, --sketch-DNP-footprints-on-fab-layers    Plot graphics of DNP footprints in sketch mode on fab layers \n  --cdnp, --crossout-DNP-footprints-on-fab-layers  Plot an 'X' over the courtyard of DNP footprints on fab layers, and strikeout their reference designators \n  --no-x2                                          Do not use the extended X2 format \n  --no-netlist                                     Do not generate netlist attributes \n  --subtract-soldermask                            Subtract soldermask from silkscreen \n  --disable-aperture-macros                        Disable aperture macros \n  --use-drill-file-origin                          Use drill/place file origin \n  --precision                                      Precision of Gerber coordinates, valid options: 5 or 6 [nargs=0..1] [default: 6]\n  --no-protel-ext                                  Use KiCad Gerber file extension \n  --check-zones                                    Check and refill zones if required \n  --variant                                        The variant name(s) to output, can be used multiple times to specify multiple variants.\n                                                   When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.\n                                                   When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]\n  --board-plot-params                              Use the Gerber plot settings already configured in the board file \n",
+      "stderr": ""
+    },
+    {
+      "check": "pcb-drill-help",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "pcb",
+        "export",
+        "drill",
+        "--help"
+      ],
+      "exit_code": 0,
+      "stdout": "Usage: export drill [--help] [--output OUTPUT_DIR] [--format FORMAT] [--drill-origin DRILL_ORIGIN] [--excellon-zeros-format ZEROS_FORMAT] [--excellon-oval-format OVAL_FORMAT] [--excellon-units UNITS] [--excellon-mirror-y] [--excellon-min-header] [--excellon-separate-th] [--generate-map] [--generate-report] [--report-path REPORT_FILE] [--generate-tenting] [--map-format MAP_FORMAT] [--gerber-precision VAR] INPUT_FILE\n\nGenerate Drill Files\n\nPositional arguments:\n  INPUT_FILE               Input file \n\nOptional arguments:\n  -h, --help               Shows help message and exits \n  -o, --output             Output directory [nargs=0..1] [default: \"\"]\n  --format                 Valid options excellon, gerber. [nargs=0..1] [default: \"excellon\"]\n  --drill-origin           Valid options are: absolute, plot [nargs=0..1] [default: \"absolute\"]\n  --excellon-zeros-format  Valid options are: decimal, suppressleading, suppresstrailing, keep. [nargs=0..1] [default: \"decimal\"]\n  --excellon-oval-format   Valid options are: route, alternate. [nargs=0..1] [default: \"alternate\"]\n  -u, --excellon-units     Output units, valid options: in, mm [nargs=0..1] [default: \"mm\"]\n  --excellon-mirror-y      Mirror Y axis \n  --excellon-min-header    Minimal header \n  --excellon-separate-th   Generate independent files for NPTH and PTH holes \n  --generate-map           Generate map / summary of drill hits \n  --generate-report        Generate report of drill hits \n  --report-path            Report output file path [nargs=0..1] [default: \"\"]\n  --generate-tenting       Generate a file specifically for tenting \n  --map-format             Valid options: pdf, gerberx2, ps, dxf, svg [nargs=0..1] [default: \"pdf\"]\n  --gerber-precision       Precision of Gerber coordinates (5 or 6) [nargs=0..1] [default: 6]\n",
+      "stderr": ""
+    },
+    {
+      "check": "pcb-position-help",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "pcb",
+        "export",
+        "pos",
+        "--help"
+      ],
+      "exit_code": 0,
+      "stdout": "Usage: export pos [--help] [--output OUTPUT_FILE] [--side VAR] [--format FORMAT] [--units UNITS] [--bottom-negate-x] [--use-drill-file-origin] [--smd-only] [--exclude-fp-th] [--exclude-dnp] [--gerber-board-edge] [--variant VAR]... INPUT_FILE\n\nGenerate Position File\n\nPositional arguments:\n  INPUT_FILE               Input file \n\nOptional arguments:\n  -h, --help               Shows help message and exits \n  -o, --output             Output file [nargs=0..1] [default: \"\"]\n  --side                   Valid options: front, back, both. Gerber format only supports \"front\" or \"back\". [nargs=0..1] [default: \"both\"]\n  --format                 Valid options: ascii, csv, gerber [nargs=0..1] [default: \"ascii\"]\n  --units                  Output units; ascii or csv format only; valid options: in, mm [nargs=0..1] [default: \"in\"]\n  --bottom-negate-x        Use negative X coordinates for footprints on bottom layer (ascii or csv formats only) \n  --use-drill-file-origin  Use drill/place file origin (ascii or csv only) \n  --smd-only               Include only SMD footprints (ascii or csv only) \n  --exclude-fp-th          Exclude all footprints with through-hole pads (ascii or csv only) \n  --exclude-dnp            Exclude all footprints with the Do Not Populate flag set \n  --gerber-board-edge      Include board edge layer (Gerber only) \n  --variant                The variant name(s) to output, can be used multiple times to specify multiple variants.\n                           When specifying multiple variants, use ${VARIANT} in the output path to generate separate files for each variant.\n                           When no --variant argument is provided, the default variant is output. [nargs=0..1] [default: {}] [may be repeated]\n",
+      "stderr": ""
+    },
+    {
+      "check": "schematic-pdf",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "sch",
+        "export",
+        "pdf",
+        "-o",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-schematic.pdf",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/work/cm4io/CM4IOv5.kicad_sch"
+      ],
+      "exit_code": 0,
+      "stdout": "Plotted to '/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-schematic.pdf'.\nDone.\n",
+      "stderr": "Fontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 19: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 20: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 23: invalid constant used : monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 42: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 43: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 46: invalid constant used : sans-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 68: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 69: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 72: invalid constant used : serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 88: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 89: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 92: invalid constant used : emoji\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 108: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 109: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 112: invalid constant used : math\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 120: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 121: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 124: invalid constant used : system-ui\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 132: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 133: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 136: invalid constant used : cursive\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 144: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 145: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 148: invalid constant used : fantasy\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 156: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 157: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 160: invalid constant used : ui-sans-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 168: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 169: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 172: invalid constant used : ui-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 180: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 181: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 184: invalid constant used : ui-monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 192: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 193: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 196: invalid constant used : ui-rounded\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 204: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 205: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 208: invalid constant used : fangsong\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-spacing.conf\", line 14: invalid constant used : monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 10: invalid constant used : serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 18: invalid constant used : sans-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 26: invalid constant used : monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 34: invalid constant used : emoji\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 42: invalid constant used : math\n"
+    },
+    {
+      "check": "reference-erc",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "sch",
+        "erc",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-erc.json",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/work/cm4io/CM4IOv5.kicad_sch"
+      ],
+      "exit_code": 5,
+      "stdout": "Found 791 violations\nSaved ERC Report to /Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-erc.json\n",
+      "stderr": "Fontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 19: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 20: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 23: invalid constant used : monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 42: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 43: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 46: invalid constant used : sans-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 68: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 69: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 72: invalid constant used : serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 88: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 89: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 92: invalid constant used : emoji\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 108: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 109: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 112: invalid constant used : math\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 120: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 121: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 124: invalid constant used : system-ui\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 132: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 133: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 136: invalid constant used : cursive\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 144: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 145: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 148: invalid constant used : fantasy\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 156: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 157: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 160: invalid constant used : ui-sans-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 168: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 169: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 172: invalid constant used : ui-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 180: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 181: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 184: invalid constant used : ui-monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 192: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 193: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 196: invalid constant used : ui-rounded\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 204: invalid attribute 'xsi:nil'\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 205: invalid constant used : \nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-guessfamily.conf\", line 208: invalid constant used : fangsong\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/48-spacing.conf\", line 14: invalid constant used : monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 10: invalid constant used : serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 18: invalid constant used : sans-serif\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 26: invalid constant used : monospace\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 34: invalid constant used : emoji\nFontconfig warning: \"/opt/homebrew/etc/fonts/conf.d/49-sansserif.conf\", line 42: invalid constant used : math\n"
+    },
+    {
+      "check": "reference-drc",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "pcb",
+        "drc",
+        "--format",
+        "json",
+        "--severity-all",
+        "--exit-code-violations",
+        "-o",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-drc.json",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/work/cm4io/CM4IOv5.kicad_pcb"
+      ],
+      "exit_code": 5,
+      "stdout": "Found 712 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-drc.json\n",
+      "stderr": "01:45:44\u202fPM: Warning: Legacy zone fill strategy is not supported anymore.\nZone fills will be converted on best-effort basis.\n"
+    },
+    {
+      "check": "reference-board-step",
+      "command": [
+        "/opt/homebrew/bin/kicad-cli",
+        "pcb",
+        "export",
+        "step",
+        "--board-only",
+        "--force",
+        "-o",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step",
+        "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/work/cm4io/CM4IOv5.kicad_pcb"
+      ],
+      "exit_code": 0,
+      "stdout": "STEP file '/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step' created.\n\nExport time 0.596 s\n",
+      "stderr": "01:45:49\u202fPM: Warning: Legacy zone fill strategy is not supported anymore.\nZone fills will be converted on best-effort basis.\n2026-11-25 13:45:50.673 kicad-cli[81213:6170593] Error retrieving source file attributes: Error Domain=NSCocoaErrorDomain Code=260 \"The file \u201creference-cm4io-board-only.step\u201d couldn\u2019t be opened because there is no such file.\" UserInfo={NSFilePath=/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step, NSURL=file:///Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step, NSUnderlyingError=0x763d014240 {Error Domain=NSPOSIXErrorDomain Code=2 \"No such file or directory\"}}\n"
+    }
+  ]
+}

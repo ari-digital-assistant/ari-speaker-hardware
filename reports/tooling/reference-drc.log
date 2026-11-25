@@ -1,0 +1,18 @@
+{
+  "check": "reference-drc",
+  "command": [
+    "/opt/homebrew/bin/kicad-cli",
+    "pcb",
+    "drc",
+    "--format",
+    "json",
+    "--severity-all",
+    "--exit-code-violations",
+    "-o",
+    "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-drc.json",
+    "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/work/cm4io/CM4IOv5.kicad_pcb"
+  ],
+  "exit_code": 5,
+  "stdout": "Found 712 violations\nFound 0 unconnected items\nSaved DRC Report to /Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-drc.json\n",
+  "stderr": "01:45:44\u202fPM: Warning: Legacy zone fill strategy is not supported anymore.\nZone fills will be converted on best-effort basis.\n"
+}

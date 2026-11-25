@@ -3,6 +3,8 @@ __pycache__/
 *.pyc
 *.lck
 *.kicad_prl
+# Retain this unmodified file only because it is part of the published archive.
+!references/reference-designs/cm4io-upstream/CM4IOv5.kicad_prl
 *-backups/
 ~*.lck
 reports/tooling/work/

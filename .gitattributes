@@ -1,0 +1,18 @@
+# Preserve original manufacturer downloads byte-for-byte.
+references/** -text
+*.pdf binary
+*.zip binary
+*.png binary
+*.step -text -diff
+*.stp -text -diff
+*.STEP -text -diff
+*.STP -text -diff
+*.dxf -text -diff
+
+# Authored source/data use predictable line endings.
+*.py text eol=lf
+*.swift text eol=lf
+*.md text eol=lf
+*.csv text eol=lf
+# Manufacturer Markdown snapshots also remain unmodified.
+references/** -text

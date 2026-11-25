@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+"""Check research-package integrity and scope; never claim hardware validation."""
+import csv
+import hashlib
+import json
+from pathlib import Path
+import re
+import subprocess
+import sys
+
+ROOT = Path(__file__).resolve().parents[1]
+
+def main():
+    results = []
+    failures = []
+    def check(name, condition, detail):
+        results.append((name, bool(condition), detail))
+        if not condition: failures.append(name + ': ' + detail)
+    required = ['AGENTS.md', 'README.md', 'documentation/requirements/ORIGINAL_BRIEF.md',
+                'documentation/requirements/REQUIREMENTS.md', 'documentation/architecture/SYSTEM_ARCHITECTURE.md',
+                'documentation/architecture/AUDIO_AND_PRIVACY.md', 'documentation/architecture/PRELIMINARY_BOM.csv',
+                'documentation/calculations/POWER_AUDIO_ACOUSTICS.md', 'documentation/calculations/COST_ESTIMATE.md',
+                'documentation/decisions/DECISION_REGISTER.md', 'documentation/review/STAGE1_DECISION_PACKET.md',
+                'documentation/review/RISK_REGISTER.md', 'documentation/testing/VALIDATION_PLAN.md',
+                'reports/tooling/TOOLCHAIN.md', 'references/README.md', 'mechanical/README.md', 'manufacturing/README.md']
+    check('Required research documents', all((ROOT / f).is_file() for f in required), f'{len(required)} required files')
+    files = [ROOT / 'README.md', ROOT / 'AGENTS.md', ROOT / 'references/README.md']
+    for directory in ['documentation', 'hardware', 'mechanical', 'manufacturing', 'reports']:
+        files.extend(p for p in (ROOT / directory).rglob('*.md') if 'work' not in p.parts)
+    missing = []
+    link_count = 0
+    for p in files:
+        for match in re.finditer(r'\[[^\]]*\]\(([^)]+)\)', p.read_text()):
+            target = match.group(1).split('#')[0]
+            if not target or re.match(r'[a-zA-Z]+:', target): continue
+            link_count += 1
+            if not (p.parent / target).exists(): missing.append(str(p.relative_to(ROOT)) + ' -> ' + target)
+    check('Local document links', not missing, f'{link_count} local links checked; ' + '; '.join(missing))
+    with (ROOT / 'documentation/architecture/PRELIMINARY_BOM.csv').open(newline='') as f:
+        rows = list(csv.DictReader(f))
+    fields = ['item_id', 'manufacturer', 'mpn', 'selection_status', 'electrical_specification', 'package',
+              'datasheet_or_primary_source', 'estimated_GBP_unit_inc_VAT', 'availability_and_assembly_status']
+    check('Architectural BOM fields', len(rows) == 32 and all(all(r.get(k) for k in fields) for r in rows),
+          f'{len(rows)} rows; TBD is explicit and not a verified part')
+    check('BOM item IDs unique', len({r['item_id'] for r in rows}) == len(rows), 'No duplicate item IDs')
+    cost = json.loads((ROOT / 'reports/costs/cost-results.json').read_text())
+    calculated = [sum(v[i] for v in cost['per_unit_categories'].values()) for i in range(4)]
+    check('Cost table arithmetic', calculated == cost['per_unit_totals'] and cost['status'] == 'estimate_not_quote', str(calculated))
+    c = json.loads((ROOT / 'reports/calculations/engineering-results.json').read_text())
+    check('Power budget internally consistent', abs(sum(c['assumed_5v_loads_w'].values()) / 5 - c['five_v_current_a']) < 1e-9,
+          'Allocated 5V loads agree with current; not a measured worst-case limit')
+    tool = json.loads((ROOT / 'reports/tooling/toolchain-results.json').read_text())
+    by_name = {x['check']: x for x in tool['checks']}
+    check('Recorded KiCad execution', all(by_name[x]['exit_code'] == 0 for x in ['version', 'schematic-pdf', 'reference-board-step']),
+          'Reference PDF/STEP exports exit 0; warnings retained')
+    check('Reference violations retained', by_name['reference-erc']['exit_code'] == 5 and by_name['reference-drc']['exit_code'] == 5,
+          'Nonzero ERC/DRC is disclosed, not changed to a pass')
+    check('PDF/STEP file signatures', (ROOT / 'reports/tooling/reference-cm4io-schematic.pdf').read_bytes().startswith(b'%PDF-') and
+          (ROOT / 'reports/tooling/reference-cm4io-board-only.step').read_bytes().startswith(b'ISO-10303-21;'),
+          'Basic file identity only; no claim of geometric/electrical correctness')
+    check('Stage 1 scope retained', not list((ROOT / 'hardware').rglob('*.kicad_sch')) and not list((ROOT / 'hardware').rglob('*.kicad_pcb')),
+          'No unapproved Ari schematic/PCB created')
+    proc = subprocess.run([sys.executable, str(ROOT / 'scripts/reference_inventory.py')], cwd=ROOT, text=True, capture_output=True)
+    check('Reference integrity', proc.returncode == 0, (proc.stdout + proc.stderr).strip())
+    lines = ['# Stage 1 research-package checks', '', 'Date: 25 November 2026.', '',
+             '**These checks assess files, arithmetic and recorded tool behavior. They are not electrical, privacy, acoustic, safety or manufacturing validation.**', '',
+             '| Check | Result | Evidence / limit |', '| --- | --- | --- |']
+    for name, success, detail in results:
+        lines.append(f'| {name} | {"PASS" if success else "FAIL"} | {detail} |')
+    lines += ['', 'Physical tests: **not performed**. Creator architectural approval: **pending**. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
+              'Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.']
+    (ROOT / 'reports/STAGE1_CHECKS.md').write_text('\n'.join(lines) + '\n')
+    for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail)
+    if failures: raise SystemExit(1)
+
+if __name__ == '__main__':
+    main()

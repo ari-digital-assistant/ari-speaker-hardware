@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-25",
+  "currency": "GBP",
+  "status": "estimate_not_quote",
+  "quantities": [
+    1,
+    5,
+    10,
+    100
+  ],
+  "per_unit_categories": {
+    "PCB fabrication, carrier/control/privacy boards": [
+      85,
+      18,
+      12,
+      4
+    ],
+    "Assembly, setup, stencil and hand operations": [
+      110,
+      32,
+      20,
+      7
+    ],
+    "Electronic components including controls/connectors": [
+      116,
+      85,
+      72,
+      48
+    ],
+    "Compute Module CM4104032": [
+      120,
+      118,
+      115,
+      108
+    ],
+    "ReSpeaker Flex circular subsystem": [
+      65,
+      62,
+      60,
+      54
+    ],
+    "DMA105-4 driver, evaluation baseline": [
+      26,
+      25,
+      24,
+      20
+    ],
+    "One DMA105-PR, evaluation baseline": [
+      17,
+      16,
+      15,
+      12
+    ],
+    "19V/90W supply and UK mains lead": [
+      42,
+      40,
+      38,
+      30
+    ],
+    "PETG enclosure, grille, seals and damping": [
+      30,
+      27,
+      24,
+      18
+    ],
+    "Antenna, heatsink, cables and fixings": [
+      16,
+      14,
+      12,
+      9
+    ],
+    "Allocated shipping/import handling": [
+      20,
+      10,
+      7,
+      4
+    ]
+  },
+  "per_unit_totals": [
+    647,
+    447,
+    399,
+    314
+  ],
+  "contingency_fraction": 0.25
+}

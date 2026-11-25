@@ -1,0 +1,188 @@
+{
+  "assumed_5v_loads_w": {
+    "cm4_reservation": 15.0,
+    "microphone_system_reservation": 3.0,
+    "usb_host_5v_0.9a": 4.5,
+    "led_ring_24x60ma": 7.2,
+    "carrier_controls_and_3v3_conversion": 2.0
+  },
+  "five_v_current_a": 6.34,
+  "buck_efficiency_assumed": 0.9,
+  "amp_efficiency_assumed": 0.88,
+  "audio_20w": {
+    "input_w": 58.44949494949495,
+    "input_a_at_19v": 3.076289207868155,
+    "adapter_w_with_20pct_margin": 70.13939393939394,
+    "amp_heat_w": 2.7272727272727293
+  },
+  "audio_25w": {
+    "input_w": 64.13131313131314,
+    "input_a_at_19v": 3.375332270069112,
+    "adapter_w_with_20pct_margin": 76.95757575757575,
+    "amp_heat_w": 3.409090909090912
+  },
+  "audio_30w": {
+    "input_w": 69.81313131313132,
+    "input_a_at_19v": 3.6743753322700696,
+    "adapter_w_with_20pct_margin": 83.77575757575758,
+    "amp_heat_w": 4.0909090909090935
+  },
+  "buck_heat_w": 3.522222222222224,
+  "minimum_5v_allowance_a_with_20pct_margin": 7.608,
+  "five_v_step_cap_f_2a_100us_0p1v": 0.002,
+  "amp_step_cap_f_1p8a_1ms_1v": 0.0018000000000000002,
+  "shutdown_cap_f_15w_20s_19to12v_90pct": 3.0721966205837172,
+  "supply_tolerance_19v_4pct_v": [
+    18.24,
+    19.76
+  ],
+  "inductor_ripple_a_19v_5v_500khz_4p7uh": 1.5677491601343785,
+  "feedback_upper_ohm_for_10k_lower_5p05v_0p6ref": 74166.66666666666,
+  "amp_ideal_19v_4ohm_w": 45.125,
+  "amp_25w_4ohm": {
+    "vrms": 10.0,
+    "vpeak": 14.142135623730951,
+    "irms": 2.5,
+    "ipeak": 3.5355339059327378
+  },
+  "amp_gain_example": {
+    "analog_gain_db": -6.5,
+    "peak_volts_at_full_scale": 13.957962139363675,
+    "nominal_4ohm_sine_w": 24.35308838548872
+  },
+  "dma105_vas_l_from_cuft": 4.2475269888,
+  "driver_vd_cm3": 13.525,
+  "pr_vd_cm3_each": 48.69,
+  "pr_displacement_ratio_one": 3.5999999999999996,
+  "sensitivity_db_1w_1m_approx": 86.78487120279381,
+  "sealed_3l": {
+    "qtc": 0.7926919893180201,
+    "fc_hz": 112.99746592827464
+  },
+  "pr_tuning_sweep": [
+    {
+      "volume_net_l": 2,
+      "pr_count": 1,
+      "target_fb_hz": 55,
+      "total_mass_each_g": 31.25619751237723,
+      "added_mass_each_g": 1.9561975123772308,
+      "hp_0hz": {
+        "max_driver_peak_mm": 10.26151427434823,
+        "at_hz": 37.76792694623932,
+        "max_pr_peak_mm": 11.792097380191443,
+        "driver_limit_voltage_vrms": 2.4362876015770003
+      },
+      "hp_60hz": {
+        "max_driver_peak_mm": 4.188778774937127,
+        "at_hz": 108.37983867343682,
+        "max_pr_peak_mm": 3.539345254611462,
+        "driver_limit_voltage_vrms": 5.968326651572867
+      },
+      "hp_75hz": {
+        "max_driver_peak_mm": 4.113444359854921,
+        "at_hz": 112.82952253494754,
+        "max_pr_peak_mm": 1.5962147710569679,
+        "driver_limit_voltage_vrms": 6.077631739470456
+      },
+      "hp_90hz": {
+        "max_driver_peak_mm": 3.930418984692548,
+        "at_hz": 119.36766553344803,
+        "max_pr_peak_mm": 0.9493913154198299,
+        "driver_limit_voltage_vrms": 6.36064503488439
+      }
+    },
+    {
+      "volume_net_l": 3,
+      "pr_count": 1,
+      "target_fb_hz": 50,
+      "total_mass_each_g": 30.84228730678084,
+      "added_mass_each_g": 1.5422873067808403,
+      "hp_0hz": {
+        "max_driver_peak_mm": 10.168319695770245,
+        "at_hz": 37.16494096953434,
+        "max_pr_peak_mm": 12.14845624294105,
+        "driver_limit_voltage_vrms": 2.4586166395219995
+      },
+      "hp_60hz": {
+        "max_driver_peak_mm": 4.939904099096123,
+        "at_hz": 90.794972146848,
+        "max_pr_peak_mm": 3.449079956096907,
+        "driver_limit_voltage_vrms": 5.0608269914742605
+      },
+      "hp_75hz": {
+        "max_driver_peak_mm": 4.675845325001333,
+        "at_hz": 99.19851023898785,
+        "max_pr_peak_mm": 1.4932003349985983,
+        "driver_limit_voltage_vrms": 5.346626815546529
+      },
+      "hp_90hz": {
+        "max_driver_peak_mm": 4.256767172348141,
+        "at_hz": 110.13825725753202,
+        "max_pr_peak_mm": 0.7598122058800957,
+        "driver_limit_voltage_vrms": 5.873001502736492
+      }
+    },
+    {
+      "volume_net_l": 3,
+      "pr_count": 2,
+      "target_fb_hz": 55,
+      "total_mass_each_g": 37.02290138278682,
+      "added_mass_each_g": 7.72290138278682,
+      "hp_0hz": {
+        "max_driver_peak_mm": 11.4652576298247,
+        "at_hz": 35.987696335889055,
+        "max_pr_peak_mm": 7.290016805979527,
+        "driver_limit_voltage_vrms": 2.1805005004830615
+      },
+      "hp_60hz": {
+        "max_driver_peak_mm": 4.741396129682637,
+        "at_hz": 96.83237857256299,
+        "max_pr_peak_mm": 2.4527830338280063,
+        "driver_limit_voltage_vrms": 5.272708568577957
+      },
+      "hp_75hz": {
+        "max_driver_peak_mm": 4.556735082121725,
+        "at_hz": 102.4435335590272,
+        "max_pr_peak_mm": 1.161152335902691,
+        "driver_limit_voltage_vrms": 5.486384340859991
+      },
+      "hp_90hz": {
+        "max_driver_peak_mm": 4.204305671812168,
+        "at_hz": 111.92520546443104,
+        "max_pr_peak_mm": 0.6596716148357373,
+        "driver_limit_voltage_vrms": 5.9462850590557395
+      }
+    },
+    {
+      "volume_net_l": 4,
+      "pr_count": 2,
+      "target_fb_hz": 50,
+      "total_mass_each_g": 37.81999898997645,
+      "added_mass_each_g": 8.519998989976449,
+      "hp_0hz": {
+        "max_driver_peak_mm": 11.481185112743713,
+        "at_hz": 35.129300098920545,
+        "max_pr_peak_mm": 7.815629205192269,
+        "driver_limit_voltage_vrms": 2.1774755614950303
+      },
+      "hp_60hz": {
+        "max_driver_peak_mm": 5.272990714611555,
+        "at_hz": 86.51525647932411,
+        "max_pr_peak_mm": 2.242813321614364,
+        "driver_limit_voltage_vrms": 4.7411424280957934
+      },
+      "hp_75hz": {
+        "max_driver_peak_mm": 4.890321448564275,
+        "at_hz": 96.05627697295937,
+        "max_pr_peak_mm": 0.9824363716753747,
+        "driver_limit_voltage_vrms": 5.1121383865961665
+      },
+      "hp_90hz": {
+        "max_driver_peak_mm": 4.349166003708363,
+        "at_hz": 107.51118536346772,
+        "max_pr_peak_mm": 0.5098668898890631,
+        "driver_limit_voltage_vrms": 5.748228506036211
+      }
+    }
+  ]
+}

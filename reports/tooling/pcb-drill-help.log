@@ -1,0 +1,13 @@
+{
+  "check": "pcb-drill-help",
+  "command": [
+    "/opt/homebrew/bin/kicad-cli",
+    "pcb",
+    "export",
+    "drill",
+    "--help"
+  ],
+  "exit_code": 0,
+  "stdout": "Usage: export drill [--help] [--output OUTPUT_DIR] [--format FORMAT] [--drill-origin DRILL_ORIGIN] [--excellon-zeros-format ZEROS_FORMAT] [--excellon-oval-format OVAL_FORMAT] [--excellon-units UNITS] [--excellon-mirror-y] [--excellon-min-header] [--excellon-separate-th] [--generate-map] [--generate-report] [--report-path REPORT_FILE] [--generate-tenting] [--map-format MAP_FORMAT] [--gerber-precision VAR] INPUT_FILE\n\nGenerate Drill Files\n\nPositional arguments:\n  INPUT_FILE               Input file \n\nOptional arguments:\n  -h, --help               Shows help message and exits \n  -o, --output             Output directory [nargs=0..1] [default: \"\"]\n  --format                 Valid options excellon, gerber. [nargs=0..1] [default: \"excellon\"]\n  --drill-origin           Valid options are: absolute, plot [nargs=0..1] [default: \"absolute\"]\n  --excellon-zeros-format  Valid options are: decimal, suppressleading, suppresstrailing, keep. [nargs=0..1] [default: \"decimal\"]\n  --excellon-oval-format   Valid options are: route, alternate. [nargs=0..1] [default: \"alternate\"]\n  -u, --excellon-units     Output units, valid options: in, mm [nargs=0..1] [default: \"mm\"]\n  --excellon-mirror-y      Mirror Y axis \n  --excellon-min-header    Minimal header \n  --excellon-separate-th   Generate independent files for NPTH and PTH holes \n  --generate-map           Generate map / summary of drill hits \n  --generate-report        Generate report of drill hits \n  --report-path            Report output file path [nargs=0..1] [default: \"\"]\n  --generate-tenting       Generate a file specifically for tenting \n  --map-format             Valid options: pdf, gerberx2, ps, dxf, svg [nargs=0..1] [default: \"pdf\"]\n  --gerber-precision       Precision of Gerber coordinates (5 or 6) [nargs=0..1] [default: 6]\n",
+  "stderr": ""
+}

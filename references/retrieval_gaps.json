@@ -1,0 +1,15 @@
+[
+  {
+    "publisher": "Hirose Electric",
+    "product": "DF40C-100DS-0.4V(51)",
+    "reviewed_date": "2026-11-25",
+    "product_url": "https://www.hirose.com/en/product/p/CL0684-4033-4-51",
+    "specification_url": "https://www.hirose.com/en/product/p/CL0684-4033-4-51/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0684-4033-4-51%2Fdocuments%2Fspec_sheet%2Fcontent%3Flang%3DEN",
+    "local_download_status": "HTTP 403; PDF viewed through web tool",
+    "important_findings": [
+      "0.3A per contact for <=100 contacts",
+      "Soldering profile max 250C; compare selected assembly process"
+    ],
+    "drawing_url": "https://www.hirose.com/en/product/p/CL0684-4033-4-51/documents?path=%2Fapi%2Fv1%2Fproducts%2FCL0684-4033-4-51%2Fdocuments%2Fdrawing_2d%2Fcontent%3Flang%3DEN"
+  }
+]

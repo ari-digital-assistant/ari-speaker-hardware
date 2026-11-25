@@ -1,0 +1,17 @@
+{
+  "check": "reference-board-step",
+  "command": [
+    "/opt/homebrew/bin/kicad-cli",
+    "pcb",
+    "export",
+    "step",
+    "--board-only",
+    "--force",
+    "-o",
+    "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step",
+    "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/work/cm4io/CM4IOv5.kicad_pcb"
+  ],
+  "exit_code": 0,
+  "stdout": "STEP file '/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step' created.\n\nExport time 0.596 s\n",
+  "stderr": "01:45:49\u202fPM: Warning: Legacy zone fill strategy is not supported anymore.\nZone fills will be converted on best-effort basis.\n2026-11-25 13:45:50.673 kicad-cli[81213:6170593] Error retrieving source file attributes: Error Domain=NSCocoaErrorDomain Code=260 \"The file \u201creference-cm4io-board-only.step\u201d couldn\u2019t be opened because there is no such file.\" UserInfo={NSFilePath=/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step, NSURL=file:///Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/reference-cm4io-board-only.step, NSUnderlyingError=0x763d014240 {Error Domain=NSPOSIXErrorDomain Code=2 \"No such file or directory\"}}\n"
+}
