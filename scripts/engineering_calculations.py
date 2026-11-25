@@ -23,9 +23,9 @@ def pr_mass(volume_l, count, fb):
     cab = (volume_l / 1000) / (RHO * C * C)
     return (1 / PR['cms'] + count * PR['sd'] ** 2 / cab) / (2 * math.pi * fb) ** 2
 
-def bass(f, voltage, volume_l, count, mass, hpf=0.0):
+def bass(f, voltage, volume_l, count, mass, hpf=0.0, driver=None):
     w = 2 * math.pi * f
-    d = DRIVER
+    d = DRIVER if driver is None else driver
     cab = (volume_l / 1000) / (RHO * C * C)
     # Leakage Q=10 referenced to 60 Hz, constant resistance; assumed, unmeasured.
     rab = 10 / (2 * math.pi * 60 * cab)

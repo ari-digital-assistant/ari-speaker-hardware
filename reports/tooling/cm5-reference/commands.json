@@ -1,0 +1,14 @@
+[
+  {
+    "command": [
+      "/opt/homebrew/bin/kicad-cli",
+      "sch",
+      "export",
+      "pdf",
+      "--output",
+      "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/reports/tooling/cm5-reference/upstream-cm5io-reference.pdf",
+      "/Users/keith/LocalCode/keithvassallomt/Ari/ari-speaker-hardware/references/reference-designs/cm5io-upstream/CM5IO.kicad_sch"
+    ],
+    "exit_code": 0
+  }
+]

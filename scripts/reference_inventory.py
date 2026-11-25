@@ -35,6 +35,13 @@ def main():
             if name.endswith('/'): continue
             path = REF / 'reference-designs/cm4io-upstream' / name
             if not path.is_file() or path.read_bytes() != archive.read(name): failures.append('Changed upstream file ' + name)
+    cm5_archive = REF / 'reference-designs/cm5io-downloaded.zip'
+    if cm5_archive.exists():
+        with zipfile.ZipFile(cm5_archive) as archive:
+            for name in archive.namelist():
+                if name.endswith('/'): continue
+                path = REF / 'reference-designs/cm5io-upstream' / name
+                if not path.is_file() or path.read_bytes() != archive.read(name): failures.append('Changed CM5 upstream file ' + name)
     if failures: raise SystemExit('\n'.join(failures))
     files = sorted(p for p in REF.rglob('*') if p.is_file() and p.name not in ['inventory.json', 'README.md', '.DS_Store'] and '.download-tmp' not in p.parts)
     actual = {str(p.relative_to(REF)): dict(bytes=p.stat().st_size, sha256=digest(p)) for p in files}
@@ -47,7 +54,7 @@ def main():
             if actual.get(name) != info: failures.append('Changed or missing reference ' + name)
         for name in actual.keys() - expected.keys(): failures.append('Unrecorded reference ' + name)
         if failures: raise SystemExit('\n'.join(failures))
-        print(f'PASS: {len(actual)} reference artifacts verified; extracted CM4IO is byte-identical to archive.')
+        print(f'PASS: {len(actual)} reference artifacts verified; extracted CM4IO and CM5IO are byte-identical to their archives.')
 
 if __name__ == '__main__':
     main()

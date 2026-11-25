@@ -93,6 +93,14 @@
       "bytes": 46397,
       "sha256": "88acd3ff90d4283b38c3da84a49e4e3407757cff32528c83244bccc5c5bfa382"
     },
+    "datasheets/sn74lvc1g17.pdf": {
+      "bytes": 3016272,
+      "sha256": "ade19853307838593bd60d27ae4f6a026fc8a52935de8d5f487457b8214e050f"
+    },
+    "datasheets/sn74lvc1g17.txt": {
+      "bytes": 58189,
+      "sha256": "bf06a852ec310c5ca6748fe6b75030fd94451b7962efec57b9243868f944eb9b"
+    },
     "datasheets/tas5805m.pdf": {
       "bytes": 4268131,
       "sha256": "001ebd5f50705442e8ded576bc29f956c198bc5393def293cfb0670db1b9bdc7"
@@ -337,6 +345,130 @@
       "bytes": 6819369,
       "sha256": "5ea867e17968cb9c117fbce7a982ea395d66a6ee605253a9a0879483bbfcb0aa"
     },
+    "reference-designs/cm5io-downloaded.zip": {
+      "bytes": 3607418,
+      "sha256": "48b14a6757b0edc0ac110331445f35a4212b5ce432bdcec6605c99431b59496b"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/10164227-1001a1rlf.stp": {
+      "bytes": 2724486,
+      "sha256": "f0cd3739094465c8d0670b5895e0f6b5dd9885e02f48acfc6b06976833adce9a"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/471511051.stp": {
+      "bytes": 1841701,
+      "sha256": "7b1bad188bae8d59cb3883e52c01938a759ca566a95a3358bf258bee292f56bf"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/BM04B-SRSS-TB.STEP": {
+      "bytes": 617224,
+      "sha256": "0b16c7cf76209d0449404b17f30c41a1fee12f318fd07843a1e7503b574c3b71"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/FH12-22S-0.5SH.stp": {
+      "bytes": 1274118,
+      "sha256": "559b7f24bd15d8fa9717abba6e98751cbc34f1cc97182199a063b44aecf0d4aa"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/MTSSD03-67MSW337.STEP": {
+      "bytes": 3107520,
+      "sha256": "f38a2b7cee8dcb459dbe1f2dbe6c5abdcf1c7bad605ec02376159b884bcc654a"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/SRP5030CC.stp": {
+      "bytes": 119587,
+      "sha256": "65a46864d15a4efd04d55b5f4bc565b05c8c3a5363fbde94c1df1f91ee030570"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/TRJG0926HENL .stp": {
+      "bytes": 622404,
+      "sha256": "dac5be76a0577323a8653ae33f120e11d0a3751f34fab11a22a611dfd51993e0"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.3dshapes/USB3stacked.STEP": {
+      "bytes": 4694495,
+      "sha256": "418ed5ec717088749df193f4268c44fa36323615c3e58c28556e8170e5a9ba48"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.kicad_pcb": {
+      "bytes": 3290850,
+      "sha256": "728ec772d1bdf6ff2c9f7a81fd8ff00164c894d002221f522f627ae3f8945026"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.kicad_prl": {
+      "bytes": 2504,
+      "sha256": "440d8880a4e9bb3dd1fbbe02b06dc49eb80018abd1dcd774b8dbd8260545aab4"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.kicad_pro": {
+      "bytes": 22064,
+      "sha256": "386f9b8ecb3360d78a84a1c070d483aac7dcbae6ef794af2d900dad77bd21d17"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.kicad_sch": {
+      "bytes": 67179,
+      "sha256": "a8604cf65c9eba3f6621ad77a071f1420c6625c50a4a69c30be837b8d883c942"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.kicad_sym": {
+      "bytes": 153205,
+      "sha256": "4e1e9690b249e4a4765b4a4571fe1affc5c4e7a0439d515476b5a91cfc8b7e20"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/BatteryHolder_Keystone_3034_1x20mm.kicad_mod": {
+      "bytes": 11210,
+      "sha256": "b0818bfb7ed55f3c5b06e3b0961ab819745996c03c9f9329e561627b29ba3a65"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/EDAC 690-019-298-412.kicad_mod": {
+      "bytes": 6853,
+      "sha256": "92f6ebdd814a8fede996f3e4af0013750bcedb8e7bf16c3bf6e8b3d13f54e6fa"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/Hirose_FH12-22S-0.5SH_1x22-1MP_P0.50mm_Horizontal.kicad_mod": {
+      "bytes": 8634,
+      "sha256": "08d8a615e4290cce31be2c7821aead6d2e52fc539f0e8ca1b75ed071b43ae9e0"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/L_Bourns_SRP5030CC.kicad_mod": {
+      "bytes": 6396,
+      "sha256": "8bfca20281eb64e279fb0c33c2720c0243c1d37fe5190d8d25592db0afbf457c"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/M.2 M Key socket.kicad_mod": {
+      "bytes": 21784,
+      "sha256": "848a305b7773f93b74069c05a4fec3c5f6abe50e63290e3c4b65c559a5c2c898"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/MTCONN_UBAF30-D2011.kicad_mod": {
+      "bytes": 7170,
+      "sha256": "059b2681c590dc25027cdc11a969bc98a0d57610c1e83212cb0adfb3e27e4cf3"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/MountingHole_2.7mm_M2.5_DIN965.kicad_mod": {
+      "bytes": 1291,
+      "sha256": "72d6fc6bed92535ad798581a9b3c99eeff801bb8222aa1b6a338427a46a238c4"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/Raspberry-Pi-5-Compute-Module.kicad_mod": {
+      "bytes": 39053,
+      "sha256": "70bd19374c5861502cbc9d0fbb22de7dc719d676a69b33d224be1bb88c10afe1"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/SDCARD_MOLEX_503398-1892.kicad_mod": {
+      "bytes": 8182,
+      "sha256": "c224179c1b3bdf5d739d8b2bb39e84428aececa0cc2d69c366dfba26231c9b25"
+    },
+    "reference-designs/cm5io-upstream/CM5IO.pretty/TRJG0926HENL.kicad_mod": {
+      "bytes": 7903,
+      "sha256": "d315560ad9a1dfb7af75b7ce58d268d8e0f431d30c4c5b7e66774e47814217e3"
+    },
+    "reference-designs/cm5io-upstream/CM5IOBOM.txt": {
+      "bytes": 2109,
+      "sha256": "ffe2f88a3d6294f5c75f2183cd2f251eb35a1a9be718ad8b2a2d39b8e1edf193"
+    },
+    "reference-designs/cm5io-upstream/CM5_GPIO.kicad_sch": {
+      "bytes": 352085,
+      "sha256": "8ffe39b0224a6934c04516d779c69923ef5c033de557275619377f67e2ea3593"
+    },
+    "reference-designs/cm5io-upstream/CM5_HighSpeed.kicad_sch": {
+      "bytes": 278391,
+      "sha256": "ead80a54b3366cbf6f8a5eddc490536fa208ed5a4967ead22a70ea2c3dca8bee"
+    },
+    "reference-designs/cm5io-upstream/PCIe-M2.kicad_sch": {
+      "bytes": 137236,
+      "sha256": "0b4f7edabc427c4b78d48a779318731013ea34b3b614f6963836e9b5c81ea13e"
+    },
+    "reference-designs/cm5io-upstream/README.TXT": {
+      "bytes": 548,
+      "sha256": "fda12849a155e136e43a299ff379dd54eb78375a5cc0e42b540d34400c2169ee"
+    },
+    "reference-designs/cm5io-upstream/fp-lib-table": {
+      "bytes": 125,
+      "sha256": "975ba00b1a64681474af79b0104a8f1f25214488e357cb2295647b1c353f6560"
+    },
+    "reference-designs/cm5io-upstream/sym-lib-table": {
+      "bytes": 129,
+      "sha256": "8b85ba132a2b5a5d41ddc82fac92a063ebbc5714a11a3320b8e881d4d6dbd67c"
+    },
     "reference-designs/flex-circular.dxf": {
       "bytes": 1193209,
       "sha256": "2adad06a7dea5d8791432d9882773cfe54b429666d645c34578f6be3fbe9f235"
@@ -410,8 +542,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 12176,
-      "sha256": "ba86e8b5a30365cc0566da6f1d1a57ab497585971734cdb8e2ac42f2d6ed9198"
+      "bytes": 12885,
+      "sha256": "f4b945d6e14fd08b670c2b1962c6bcb8aa3805102b5b759341862141f5b0ea14"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,

@@ -299,5 +299,19 @@
     "url": "https://raw.githubusercontent.com/torvalds/linux/4dd10fbbeb9c33709edc89916e19c03c780a0751/sound/soc/codecs/tas5805m.c",
     "retrieved_date": "2026-11-25",
     "purpose": "Driver source evidence; not compiled/executed"
+  },
+  {
+    "path": "reference-designs/cm5io-downloaded.zip",
+    "publisher": "Raspberry Pi",
+    "url": "https://pip-assets.raspberrypi.com/categories/1098-design-files/documents/RP-008099-DD-1-CM5%20IO%20Board%2C%20revision%202%2C%20KiCAD%20files..zip?disposition=attachment",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Official CM5 IO carrier reference; inspect actual revision; archive/notices preserved"
+  },
+  {
+    "path": "datasheets/sn74lvc1g17.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Privacy one-way sense buffer candidate; powered-off behavior and ordering variants"
   }
 ]

@@ -1,0 +1,292 @@
+{
+  "status": "partial_supplier_observations_not_complete_cost",
+  "records": [
+    {
+      "mpn": "TMUX1574PWR",
+      "lcsc": "C2673443",
+      "url": "https://www.lcsc.com/product-detail/C2673443.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 17891,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.8218
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.6713
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.5969
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.5242
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.4795
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.4564
+        }
+      ]
+    },
+    {
+      "mpn": "10164227-1001A1RLF",
+      "lcsc": "C6782225",
+      "url": "https://www.lcsc.com/product-detail/C6782225.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 4155,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 1.7886
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 1.5179
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 1.3702
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 1.2028
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 1.1273
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 1.0945
+        }
+      ]
+    },
+    {
+      "mpn": "TPS26631PWPR",
+      "lcsc": "C2866319",
+      "url": "https://www.lcsc.com/product-detail/C2866319.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 5.5763
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 4.7674
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 4.2745
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 3.8609
+        }
+      ]
+    },
+    {
+      "mpn": "PEC11R-4215F-S0024",
+      "lcsc": "C143790",
+      "url": "https://www.lcsc.com/product-detail/C143790.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 3583,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 2.3571
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 1.9822
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 1.746
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 1.5048
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 1.3958
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 1.3495
+        }
+      ]
+    },
+    {
+      "mpn": "TPS56838RPAR",
+      "lcsc": "C37533416",
+      "url": "https://www.lcsc.com/product-detail/C37533416.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 57,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 2.8763
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 2.4659
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 2.2098
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 1.9471
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 1.8273
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 1.7764
+        }
+      ]
+    },
+    {
+      "mpn": "SN74AHCT125PWR",
+      "lcsc": "C36365",
+      "url": "https://www.lcsc.com/product-detail/C36365.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 0,
+      "reference_only": true,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.6207
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.4992
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.4466
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.3826
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.353
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.3136
+        }
+      ]
+    },
+    {
+      "mpn": "SN74LVC1G17DBVR",
+      "lcsc": "C7836",
+      "url": "https://www.lcsc.com/product-detail/C7836.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 0,
+      "reference_only": true,
+      "prices": [
+        {
+          "minimum_quantity": 5,
+          "unit_price": 0.173
+        },
+        {
+          "minimum_quantity": 50,
+          "unit_price": 0.1372
+        },
+        {
+          "minimum_quantity": 150,
+          "unit_price": 0.1218
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.1027
+        },
+        {
+          "minimum_quantity": 3000,
+          "unit_price": 0.0942
+        },
+        {
+          "minimum_quantity": 6000,
+          "unit_price": 0.089
+        }
+      ]
+    },
+    {
+      "mpn": "TAS5805MPWPR",
+      "lcsc": "C478472",
+      "url": "https://www.lcsc.com/product-detail/C478472.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 2212,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 1.8278
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 1.518
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 1.3482
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 1.1554
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.9774
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.9378
+        }
+      ]
+    }
+  ],
+  "limits": [
+    "No purchases or cart additions",
+    "No shipping/tax/FX/assembly fees included",
+    "LCSC stock does not prove JLCPCB assembly eligibility",
+    "Price tiers exceeding advertised stock are not immediately orderable at that quantity",
+    "Two logic candidates out of stock; reference-only prices cannot establish current sourcing"
+  ]
+}

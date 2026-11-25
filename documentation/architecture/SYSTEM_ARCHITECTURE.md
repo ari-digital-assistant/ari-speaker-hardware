@@ -8,7 +8,7 @@ Date: 25 November 2026. Status: **CM5 component direction approved; detailed arc
 
 The overall platform is plausible. The original suggestions cannot yet be combined into a verified design: the stock circular ReSpeaker's host-controllable mute is insufficient evidence for physical privacy; a 16kHz playback path is inadequate for music; a single 65W supply lacks margin in the conservative simultaneous-load case; and the DMA105-4's thermal wattage rating does not establish its bass output capability.
 
-The recommendation addresses these separately: CM5 carrier, with the archived official CM4IO retained as research and a CM5 reference/pinout review required, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and 19V/90W power. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
+The recommendation addresses these separately: CM5 carrier, with the archived official CM4IO retained as research and the official CM5IO revision 2 archive now obtained and its pinout review still required, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and 19V/90W power. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
 
 ## Block diagram
 
@@ -102,3 +102,5 @@ No Ari PCB outline, mounting pattern or acoustic enclosure geometry is frozen. R
 ## Software capability boundary
 
 Hardware supports standard Linux audio/network/GPIO paths; it does not establish Spotify authorization/certification, Bluetooth profile behavior, multi-room synchronization, latency or API implementation. All network/Bluetooth/assistant sources must enter one final software render graph. Multi-room clocks may need rate correction in software before this graph. Prevent applications from opening an alternate physical audio route that bypasses the AEC reference. Basic operation must survive loss of WAN without relying on a mandatory vendor cloud.
+
+Current CM5 power/control selection: [CM5 carrier update](CM5_POWER_AND_CONTROL.md). Native PWR_BUT is the working approach; the separate LTC2954 is no longer in the baseline. The updated no-USB-host allocation supersedes old CM4 power totals for current selection.

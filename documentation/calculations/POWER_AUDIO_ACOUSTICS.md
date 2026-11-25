@@ -1,5 +1,7 @@
 # Preliminary power, audio and acoustic calculations
 
+**Current calculations:** [CM5/no-host-USB power allocation](../architecture/CM5_POWER_AND_CONTROL.md) and [ND105-4 compact bass study](COMPACT_BASS_STUDY.md) supersede the older CM4/DMA105-4 selection inputs retained below. Neither is hardware validation.
+
 **USB scope change — 25 November 2026:** external USB accessory host removed by creator approval. The 4.5W host reservation and hub allowance below are preserved historical inputs; revised CM5/final-audio supply sizing must omit removed loads and establish the actual service-interface overhead. Existing totals are not the current selected architecture budget.
 
 **CM5 migration status — 25 November 2026:** CM5104032 wireless / 4GB / 32GB component direction is approved. CM4-specific interfaces, power/current allocations and tests retained below are earlier research requiring CM5 review. They do not establish CM5 pin compatibility, supply sizing or thermal performance.

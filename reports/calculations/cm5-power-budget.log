@@ -1,0 +1,62 @@
+{
+  "date": "2026-11-25",
+  "status": "design_allocation_not_measured_or_final",
+  "assumptions": {
+    "five_v_loads_w": {
+      "cm5_5v_2p5a_design_capacity": 12.5,
+      "flex_allocation": 3.0,
+      "led_24x60ma_comparison_allocation": 7.2,
+      "carrier_controls_and_3v3_allocation": 2.0
+    },
+    "buck_efficiency": 0.9,
+    "amp_efficiency": 0.88,
+    "input_overhead_w": 0.5,
+    "margin_fraction": 0.2,
+    "voltage": 19
+  },
+  "source": "CM5 datasheet Release 4 build 19 November 2026, Appendix B.3: accommodate 5V at up to 2.5A; external-rail loads separate",
+  "five_v_power_w": 24.7,
+  "five_v_current_a": 4.9399999999999995,
+  "five_v_capacity_with_20pct_margin_a": 5.927999999999999,
+  "scenarios": [
+    {
+      "audio_electrical_output_w": 15,
+      "input_w": 44.98989898989899,
+      "input_at_19v_a": 2.3678894205209993,
+      "required_adapter_w_with_20pct_margin": 53.987878787878785,
+      "buck_loss_w": 2.744444444444446,
+      "amp_loss_w": 2.0454545454545467
+    },
+    {
+      "audio_electrical_output_w": 20,
+      "input_w": 50.67171717171717,
+      "input_at_19v_a": 2.6669324827219563,
+      "required_adapter_w_with_20pct_margin": 60.8060606060606,
+      "buck_loss_w": 2.744444444444446,
+      "amp_loss_w": 2.7272727272727293
+    },
+    {
+      "audio_electrical_output_w": 25,
+      "input_w": 56.35353535353535,
+      "input_at_19v_a": 2.9659755449229133,
+      "required_adapter_w_with_20pct_margin": 67.62424242424241,
+      "buck_loss_w": 2.744444444444446,
+      "amp_loss_w": 3.409090909090912
+    },
+    {
+      "audio_electrical_output_w": 30,
+      "input_w": 62.035353535353536,
+      "input_at_19v_a": 3.2650186071238703,
+      "required_adapter_w_with_20pct_margin": 74.44242424242424,
+      "buck_loss_w": 2.744444444444446,
+      "amp_loss_w": 4.0909090909090935
+    }
+  ],
+  "limitations": [
+    "Module capacity is not workload measurement or permission to exceed connector ratings",
+    "LED/microphone/carrier loads and efficiencies are explicit unmeasured allocations; verify exact BOM and loads",
+    "No USB accessory host load; no independent Ethernet power saving assumed",
+    "Audio scenarios do not establish safe full-band driver power or crossover loss",
+    "Current envelope, inrush, transients, cable drop, derating and thermal performance require qualification"
+  ]
+}

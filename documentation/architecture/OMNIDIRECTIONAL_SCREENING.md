@@ -42,3 +42,5 @@ Arithmetic driver-only subtotals: radial candidate €51.40; distributed candida
 3. Compare horizontal response/interference and crossover suitability. Extend the screening to another compact driver if either candidate fails; do not enlarge the agreed envelope silently.
 4. Select the complete amplifier/crossover architecture. All sources and dynamic protection must remain represented in the AEC reference. A static linear crossover after a common reference can be represented by the acoustic path, but actual delay, convergence, branch nonlinearities and channel routing need explicit validation. Do not send only the low-passed woofer signal as the reference for a system also playing treble.
 5. Price the coherent candidate and full prototype, then discuss concrete compromises. Physical polar-response, distortion, listening and AEC tests remain required before performance acceptance.
+
+Updated bass calculations: [compact ND105-4 study](../calculations/COMPACT_BASS_STUDY.md). The 1.2–1.6L net cases are working placement candidates, not proven enclosure/response designs.

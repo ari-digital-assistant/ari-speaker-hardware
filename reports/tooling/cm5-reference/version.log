@@ -1,0 +1,24 @@
+Application: kicad-cli arm64 on arm64
+
+Version: 10.0.8, release build
+
+Libraries:
+	wxWidgets 3.2.8 
+	FreeType 2.14.3
+	HarfBuzz 14.1.0
+	FontConfig 2.17.1
+	libcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.69.0
+
+Platform: macOS Version 27.2.1 (Build 26B131), 64 bit, Little endian, wxBase
+
+Build Info:
+	Date: Oct 29 2026 12:31:04
+	wxWidgets: 3.2.8 (wchar_t,wx containers)
+	Boost: 1.90.0
+	OCC: 7.9.3
+	Curl: 8.7.1
+	ngspice: 45.2
+	Compiler: Clang 16.0.0 with C++ ABI 1002
+	KICAD_IPC_API=ON
+	KICAD_USE_PCH=OFF
+

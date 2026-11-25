@@ -1,0 +1,8 @@
+{
+  "status": "arithmetic_checks_passed_not_hardware_validation",
+  "fs_from_mms_cms_hz": 78.89017637761071,
+  "qes_from_motor_parameters": 0.6626911562682288,
+  "zero_voltage": true,
+  "linear_displacement_scaling": true,
+  "quadratic_copper_loss_scaling": true
+}

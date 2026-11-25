@@ -1,0 +1,8 @@
+[
+  {
+    "path": "CM5IO.kicad_prl",
+    "observed_sha256": "07c0cad9879b8a7037cc001cbf4fd9a1e5d015883812d93aea360247a42a4c61",
+    "upstream_sha256": "440d8880a4e9bb3dd1fbbe02b06dc49eb80018abd1dcd774b8dbd8260545aab4",
+    "cause": "KiCad CLI PDF export updated upstream project-local state; restored original bytes"
+  }
+]
