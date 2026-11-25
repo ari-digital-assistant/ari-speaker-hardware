@@ -78,3 +78,9 @@ The physical indicator initially reports switch/cutoff-command position, **not a
 3. Measure microphone rail and every possible injection path at cutoff, including hostile host/XMOS GPIO configurations. Check all four raw microphone channels, not only the processed mute output. Distinguish old buffered samples from new acquisition.
 4. Demonstrate full-quality playback and unchanged playback-reference clock/data with microphones electrically off. Demonstrate recovery and AEC reconvergence after unmute.
 5. Record oscilloscope captures, board/firmware revisions and reviewer sign-off. Until then the design has a **privacy architecture proposal**, not a demonstrated privacy guarantee.
+
+## Sense and level-buffer sourcing update — 25 November 2026
+
+The working one-way privacy-status buffer is TI **SN74LVC1G17DBVT**, SOT-23-5 DBV, from the archived [SCES351Y October 2025 datasheet](../../references/datasheets/sn74lvc1g17.pdf). Inputs accept up to 5.5V; the Ioff table specifies up to ±10µA at VCC=0. Supply it from the relevant host 3V3 rail and add suitable contention/current limiting toward the observable GPIO. Its input must only observe the hardwired physical state; no writable host net may drive switch control or the red indicator. This is a component proposal, not a proved privacy boundary.
+
+LCSC had 215 DBVT parts in stock with MOQ/multiple5; the original DBVR listing was out of stock. The working LED buffer is now **SN74AHCT125DR**, SOIC-14, explicitly supported by the existing TI SCLS264R datasheet; LCSC showed 4875 parts. It replaces the out-of-stock PWR/TSSOP candidate and needs its own correct footprint. Do not infer powered-off input protection for AHCT; rail sequencing, OE/unused gates and backfeed checks remain required. Live sourcing observations are in the cost ledger; they do not prove JLC assembly eligibility.

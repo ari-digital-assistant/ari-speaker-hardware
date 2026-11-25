@@ -42,5 +42,7 @@ Supplier UI prices were read on 25 November 2026 and transcribed in [the sourcin
 | [SN74AHCT125PWR](https://www.lcsc.com/product-detail/C36365.html) | $0.6207 at 1+ | 0 | Reference-only; out of stock |
 | [SN74LVC1G17DBVR](https://www.lcsc.com/product-detail/C7836.html) | $0.1730 at 5+ | 0 | Reference-only; out of stock |
 | [TAS5805MPWPR](https://www.lcsc.com/product-detail/C478472.html) | $1.8278 at 1+ | 2212 | Check required purchase quantity and assembly source |
+| [SN74AHCT125DR](https://www.lcsc.com/product-detail/C155176.html) | $0.3784 at 1+ | 4875 | Check required purchase quantity and assembly source |
+| [SN74LVC1G17DBVT](https://www.lcsc.com/product-detail/C2862344.html) | $0.3188 at 5+ | 215 | Check required purchase quantity and assembly source |
 
-No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part; the two logic candidates have no observed stock. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.
+No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part. The original PWR/DBVR logic listings are out of stock; stocked DR/DBVT alternatives are separately recorded, with DBVT MOQ/multiple 5. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.

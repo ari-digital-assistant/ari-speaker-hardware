@@ -280,6 +280,82 @@
           "unit_price": 0.9378
         }
       ]
+    },
+    {
+      "mpn": "SN74AHCT125DR",
+      "lcsc": "C155176",
+      "url": "https://www.lcsc.com/product-detail/C155176.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 4875,
+      "minimum_purchase_quantity": 1,
+      "purchase_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.3784
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.2991
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.2611
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.2264
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.2165
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.2115
+        }
+      ]
+    },
+    {
+      "mpn": "SN74LVC1G17DBVT",
+      "lcsc": "C2862344",
+      "url": "https://www.lcsc.com/product-detail/C2862344.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 215,
+      "minimum_purchase_quantity": 5,
+      "purchase_multiple": 5,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 5,
+          "unit_price": 0.3188
+        },
+        {
+          "minimum_quantity": 50,
+          "unit_price": 0.257
+        },
+        {
+          "minimum_quantity": 250,
+          "unit_price": 0.2305
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.1975
+        },
+        {
+          "minimum_quantity": 2500,
+          "unit_price": 0.1828
+        },
+        {
+          "minimum_quantity": 5000,
+          "unit_price": 0.1739
+        }
+      ]
     }
   ],
   "limits": [
@@ -287,6 +363,6 @@
     "No shipping/tax/FX/assembly fees included",
     "LCSC stock does not prove JLCPCB assembly eligibility",
     "Price tiers exceeding advertised stock are not immediately orderable at that quantity",
-    "Two logic candidates out of stock; reference-only prices cannot establish current sourcing"
+    "Original PWR/DBVR logic listings remain recorded as out of stock; stocked DR/DBVT alternatives were verified separately and do not erase the original observation."
   ]
 }

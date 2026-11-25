@@ -53,7 +53,7 @@ def main():
         for item in observed:
             first = item['prices'][0]
             lines.append(f"| [{item['mpn']}]({item['url']}) | ${first['unit_price']:.4f} at {first['minimum_quantity']}+ | {item['advertised_stock']} | {'Reference-only; out of stock' if item['reference_only'] else 'Check required purchase quantity and assembly source'} |")
-        lines += ['', 'No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part; the two logic candidates have no observed stock. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.', '']
+        lines += ['', 'No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part. The original PWR/DBVR logic listings are out of stock; stocked DR/DBVT alternatives are separately recorded, with DBVT MOQ/multiple 5. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.', '']
     (ROOT / 'documentation/calculations/COST_ESTIMATE.md').write_text('\n'.join(lines).rstrip() + '\n')
     print('Cost status: TBD at quantities 1/5/10/100; old allowance model withdrawn.')
 
