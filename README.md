@@ -43,3 +43,5 @@ The creator approved the ReSpeaker Flex component change, rear power-button beha
 Battery backup is excluded from revision A by creator decision on 25 November 2026. Normal button shutdown remains required; power loss stops operation.
 
 The external USB accessory port is omitted by creator approval on 25 November 2026. Programming/recovery remains accessible inside the enclosure; no USB hub is included without an identified internal host need.
+
+Networking is Wi-Fi only by creator decision on 25 November 2026; Bluetooth remains required. No Ethernet socket or magnetics are included in the carrier baseline.

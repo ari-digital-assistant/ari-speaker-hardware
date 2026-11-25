@@ -16,6 +16,7 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-010 | Gradually reduce deep bass near maximum volume, retaining fuller bass at normal listening levels | Compact enclosure and driver excursion trade-off; limits require measurements and tuning | Behavior approved 2026-11-25 with “Yes”; no exact DSP curve, threshold, parts or achieved bass/loudness performance approved |
 | ADR-011 | Discreet rear/underside electronics vents; separate sealed acoustic chamber; aim for fanless cooling | Compact home-speaker appearance with an explicit thermal path | Vent placement direction approved 2026-11-25 with “yes”; dimensions, heatsink and fanless thermal performance remain unvalidated |
 | ADR-012 | Omit external USB accessory host port; retain internally accessible programming/recovery connection | No everyday USB accessory use identified | Approved 2026-11-25 with “yes”; supersedes original external-host requirement; connector and CM5 recovery circuit remain to verify |
+| ADR-013 | Wi-Fi-only networking; omit Ethernet socket/magnetics | Creator prefers wireless networking; Bluetooth remains required | Approved 2026-11-25 with “wifi only”; supersedes original practical-Gigabit-Ethernet preference. Module PHY remains intrinsic; unused interface handling requires manufacturer review |
 
 ## Recorded creator instruction — 25 November 2026
 

@@ -8,7 +8,7 @@ Status: **planned; no Ari hardware has been built or tested**. This is a Stage 1
 
 | Level | Equipment / skills | Appropriate work |
 | --- | --- | --- |
-| Creator, ordinary bench | Magnifier, suitable DMM, known Ethernet/Wi-Fi/USB host, Linux logs, thermometer, known tracks | Visual/unpowered checks, functional interfaces, controls, coarse temperature and software behavior after safe initial bring-up |
+| Creator, ordinary bench | Magnifier, suitable DMM, known Wi-Fi network, Bluetooth peer and USB programming host, Linux logs, thermometer, known tracks | Visual/unpowered checks, functional interfaces, controls, coarse temperature and software behavior after safe initial bring-up |
 | Creator with instructed setup | Adjustable current-limited isolated DC bench supply, oscilloscope/logic analyser, correct probes, dummy load and safe test fixture | Initial rails, current/transients, I2S/USB debugging, supervised privacy measurements; get help if unfamiliar with probing |
 | Audio/electronics specialist | Differential probe, Class-D-aware measurement/filtering, audio analyser or calibrated sound-card rig, non-inductive power loads, measurement microphone, impedance fixture/DATS-equivalent | Floating amplifier measurements, THD/clipping, filter validation, electroacoustic parameters and tuning |
 | Specialist/lab | Thermal camera/thermocouples, controlled ambient, EMI receiver/LISN and relevant fixtures, ESD/surge equipment | Thermal characterization and EMC/ESD pre-compliance; product qualification separate from this prototype plan |
@@ -47,7 +47,7 @@ Fit CM4 after disconnecting power; repeat inrush/rail checks at controlled limit
 
 - Boot logs, exact OS/eMMC identity, filesystem health, watchdog and restart behavior; repeated cold/warm boot.
 - eMMC flashing/recovery from a host through the intended dedicated path, with boot strap asserted. Check exclusive hub disconnection, correct VBUS sense/isolation and no host/DC supply contention. Test recovery after deliberately interrupted software updates only on backed-up disposable images.
-- Gigabit negotiation/throughput, link LED behavior, hotplug and shield/ESD provisions; Wi-Fi/BT connectivity and coexistence inside the enclosure, with representative driver/heatsink placement.
+- Wi-Fi/BT connectivity and coexistence inside the enclosure, with representative driver/heatsink placement. Ethernet is excluded by creator decision on 25 November 2026; verify manufacturer-required handling of unused module PHY pins.
 - USB enumeration, supported default current and port current limit/fault recovery. A programmable load/test device is needed for overload tests; do not use an expensive peripheral as a sacrificial short fixture.
 - Every GPIO button/encoder direction and push action, bounce/rapid turns/held input at boot, activation and software mute, click sequences, factory-reset arming/cancel/hold and user-data policy.
 - Ring colors, all-pixel white, worst-case brightness/current, night mode, power-cycle state and no audio interference. Verify level shifter/data behavior with LED rail off. Hardware red privacy indication must remain visible independently.
