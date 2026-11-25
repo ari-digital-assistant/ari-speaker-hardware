@@ -30,8 +30,7 @@ flowchart LR
     SWITCH[Physical privacy switch] --> ISO
     SWITCH --> RED[Independent red indicator]
     CM --- ETH[Gigabit magnetics / RJ45]
-    CM --- USB[USB2 hub + host port]
-    CM --- REC[Recovery connector / exclusive USB selection]
+    CM --- REC[Internal programming / recovery connection]
     CM --- UI[Encoder / buttons / UART / test points]
     LED --> RING[Dial RGB ring]
 ```
@@ -83,8 +82,8 @@ The CM4-specific interface details in this section remain the previous proposal 
 - **I2C:** host control of amplifier and XVF3800 on a supported bus. Verify addresses/straps against the exact boards. Do not connect two actively driven codec-control masters together. Use dedicated open-drain reset/control isolation where power domains differ.
 - **GPIO:** reserve PCM GPIO18–21 for audio and standard UART GPIO14/15 for debug, as documented in the CM4 datasheet. Reserve SPI for ring output if that driver path is chosen; no PWM/DMA contention with audio. Assign all other GPIO only after a pin-function/resource table is reviewed. The requirements do not yet constitute a connector pinout.
 - **Ethernet:** CM4 already contains the Gigabit PHY. Use the appropriate four-pair magnetics/RJ45 interface from the official design and current PHY/magnetics guidance. Do not add an unnecessary Ethernet controller. PoE is out of scope. Check centre taps, ESD/chassis return and magnetics exact MPN before copying TRJG0926HENL from reference material.
-- **USB:** one external USB-A host plus an internal service/header path through an integrated USB2514B-family hub. Conservatively reserve 0.9A total external host power, but a USB2 connector alone does not authorize an attached device to draw 0.9A; advertise/limit current correctly, with 0.5A default unless a supported charging/current negotiation scheme is designed. Every exposed port needs current limit and ESD protection.
-- **Flashing/recovery:** eMMC module, no microSD slot needed. A service USB device connector connects directly to CM4 through an exclusive hardware route that disables/disconnects the hub. A boot strap uses the exact nRPI_BOOT/nRPIBOOT signal from the datasheet; the hub must not sit between a flashing host and the device-only port. Service VBUS is sensed/isolated and cannot power the 5V rail in parallel with the buck. The unit normally uses its DC adapter during recovery.
+- **USB accessory host:** removed by creator decision on 25 November 2026. Omit the external socket, hub and dedicated host-port power switch unless a separately justified internal device requires them.
+- **Flashing/recovery:** retain an internally accessible service connection. Verify the selected CM5 manufacturer recovery path, boot controls, signal routing and VBUS isolation. A hub or host/recovery mux is not a default requirement after removal of the external host. No pinout or service connector type is approved yet.
 - **Debug/test:** labelled 3.3V UART, ground, main/5V/3V3 rails, PG/enable/fault, I2S clocks/data, privacy supply/enable/sense, amplifier outputs **marked floating**, and USB/GbE inspection points chosen without adding long high-speed stubs. No RS-232 voltages on GPIO.
 - **Controls:** rotary A/B/push, assistant, software mute, recessed factory reset and power request. RC/input protection and software debounce; factory reset requires deliberate hold/confirmation behavior. Audio output starts muted while booting, shutting down or clocks/configuration are invalid.
 - **Lighting:** provisional 24 individually addressable 5V RGB devices; exact revision/current and ring diameter not fixed. Use an AHCT-class buffer at 5V with TTL-compatible inputs, local ceramic decoupling, ring bulk capacitor, current-limited supply, and data held safe when LED rail is off. No GPIO powers LEDs directly. Hardware red privacy indication is outside this chain.

@@ -1,5 +1,7 @@
 # Preliminary power, audio and acoustic calculations
 
+**USB scope change — 25 November 2026:** external USB accessory host removed by creator approval. The 4.5W host reservation and hub allowance below are preserved historical inputs; revised CM5/final-audio supply sizing must omit removed loads and establish the actual service-interface overhead. Existing totals are not the current selected architecture budget.
+
 **CM5 migration status — 25 November 2026:** CM5104032 wireless / 4GB / 32GB component direction is approved. CM4-specific interfaces, power/current allocations and tests retained below are earlier research requiring CM5 review. They do not establish CM5 pin compatibility, supply sizing or thermal performance.
 
 Date: 25 November 2026. Reproduce with `/usr/bin/python3 scripts/engineering_calculations.py`. Inputs and results are saved in [the script](../../scripts/engineering_calculations.py), [JSON results](../../reports/calculations/engineering-results.json) and [bass sweep CSV](../../reports/calculations/bass-model.csv). These are arithmetic and a linear lumped acoustic model, **not SPICE, FEM, measured frequency response or validated component values**.

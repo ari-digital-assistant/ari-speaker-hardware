@@ -14,8 +14,8 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-008 | Establish a sourced cost estimate; previous allowance model withdrawn | Previous totals lacked a defensible pricing basis. Neither £250 nor the withdrawn total is demonstrated. | Open — no budget increase or spending authorized |
 | ADR-009 | No battery backup in revision A | Keep the first version mains-powered; normal button shutdown remains required | Approved 2026-11-25: creator replied “No” when asked whether the first version needs battery backup. No outage shutdown hold-up capability established |
 | ADR-010 | Gradually reduce deep bass near maximum volume, retaining fuller bass at normal listening levels | Compact enclosure and driver excursion trade-off; limits require measurements and tuning | Behavior approved 2026-11-25 with “Yes”; no exact DSP curve, threshold, parts or achieved bass/loudness performance approved |
-
 | ADR-011 | Discreet rear/underside electronics vents; separate sealed acoustic chamber; aim for fanless cooling | Compact home-speaker appearance with an explicit thermal path | Vent placement direction approved 2026-11-25 with “yes”; dimensions, heatsink and fanless thermal performance remain unvalidated |
+| ADR-012 | Omit external USB accessory host port; retain internally accessible programming/recovery connection | No everyday USB accessory use identified | Approved 2026-11-25 with “yes”; supersedes original external-host requirement; connector and CM5 recovery circuit remain to verify |
 
 ## Recorded creator instruction — 25 November 2026
 

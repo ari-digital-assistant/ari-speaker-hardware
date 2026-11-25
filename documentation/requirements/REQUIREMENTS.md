@@ -27,9 +27,9 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | LED-02 | Blue/listen, purple/process, green/speak, white/volume, red/mute, amber/error | Software meanings; physical red privacy indicator has separate hardware authority and stays visible in night mode |
 | PWR-01 | One certified external AC/DC adapter; no internal mains | Proposed 19V/90W; certified model/plug/UK lead to verify before purchase |
 | PWR-02 | Reverse, overcurrent, transient, inrush, filtering, brownout, thermal and sequencing protection | eFuse + external reverse FET; downstream OVP coordinated with amplifier; values not yet designed |
-| PWR-03 | Maximum simultaneous CPU/audio/LED/USB budget; prefer fanless | ~69.8W conservative scenario at 30W audio; 90W adapter recommended, thermal performance unproven |
+| PWR-03 | Maximum simultaneous CPU/audio/LED/USB budget; prefer fanless | Earlier CM4/USB-host allocation gave ~69.8W at 30W audio; recalculate for CM5, removed USB host and final acoustic/amp choices before supply selection; thermal performance unproven |
 | PWR-04 | Graceful Linux shutdown | Hardware soft-power controller plus Linux acknowledgement; unplug/outage remains abrupt unless UPS explicitly added |
-| NET-01 | Wi-Fi/BT, preferably GbE, ≥1 external USB host, DC, recovery, debug | Selected CM5 interfaces require audit against manufacturer documents; previous CM4 proposal: USB2 hub/recovery selection; UART test header; no unnecessary display ports |
+| NET-01 | Wi-Fi/BT, preferably GbE, DC, internal recovery/debug; no external USB accessory host | Creator removed the original external-host requirement on 25 November 2026. Retain internally accessible programming/recovery connection; CM5 recovery pins, role and VBUS isolation require audit. No USB hub needed without a justified internal host use |
 | RF-01 | Manufacturer antenna clearance and enclosure rules | External official antenna kit preferred; retain internal antenna no-metal region per selected CM5 datasheet; earlier CM4 geometry requires review |
 | MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Discreet rear/underside electronics vents approved 25 November 2026; separate sealed acoustic chamber; aim for fanless cooling subject to testing; no arbitrary PCB/enclosure dimensions fixed |
 | MEC-02 | Accurate drawings and STEP exports for subsequent enclosure design | Manufacturer reference STEP/DXF downloaded; Ari exports belong to Stage 3 after placement |
@@ -59,7 +59,7 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | OQ-05 | Is a larger or two-way acoustic system acceptable if DMA105-4 falls short? | Two-way direction conditionally approved 25 November 2026, subject to sensible compact home-speaker size and cost checks; monitor-speaker size rejected. Exact drivers, dimensions and price remain open |
 | OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Approved 25 November 2026: normal press on/clean shutdown; long hold forced off if stuck. Controller/circuit/timing pending |
 | OQ-07 | Is outage hold-up needed? | Approved 25 November 2026: no battery backup in revision A. Power loss stops operation; normal power-button shutdown remains required. No shutdown hold-up capability established |
-| OQ-08 | Accept 90W adapter and revised prototype budget? | Recommended; a 65W adapter requires enforced load limits and smaller output/USB/LED budgets |
+| OQ-08 | Accept 90W adapter and revised prototype budget? | Pending revised CM5/no-external-USB power budget and sourced cost; no budget increase approved |
 | OQ-09 | Preferred port orientation, maximum product envelope and ring/dial appearance? | Defer dimensions until acoustic choice and rough component placement |
 | OQ-10 | Exact microphone hardware revision, schematic and MCLK requirements? | Technical blocker: obtain evidence or verify a sample before committing the carrier interface |
 
