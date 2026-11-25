@@ -1,5 +1,7 @@
 # Mechanical planning and manufacturer CAD
 
+**Creator constraint, 25 November 2026:** the two-way direction is conditionally approved only while the product remains a sensible compact home speaker; monitor-speaker size is not acceptable. No numeric maximum is agreed. Show a proposed overall envelope and sourced cost before settling exact drivers. Earlier 2–4L net acoustic studies are not accepted product dimensions.
+
 No Ari PCB outline or enclosure dimensions are frozen. Printed volume must follow acoustic selection, component placement, electrical clearances and thermal/RF work.
 
 Available original manufacturer geometry in `references/reference-designs/`:
