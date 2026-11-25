@@ -1,6 +1,6 @@
 # Stage 1 — creator decision packet
 
-25 November 2026. **Research/repository setup complete for review. ReSpeaker Flex component change, rear power-button behavior and mono output approved; other decisions pending. Stage 2 has not started.**
+25 November 2026. **Research/repository setup complete for review. ReSpeaker Flex component change, rear power-button behavior, mono output and CM5 component direction approved; other decisions pending. Stage 2 has not started.**
 
 The concept is technically plausible with changes, but the original suggested parts do not yet form a verified music-quality, firmware-independent-privacy design. The recommendation below is deliberately conditional on explicit interface/privacy and acoustic checks. No electrical prototype has been tested, no purchases made and no manufacturing release created.
 
@@ -8,10 +8,10 @@ The concept is technically plausible with changes, but the original suggested pa
 
 | Decision | Recommendation | What you are choosing |
 | --- | --- | --- |
-| Compute platform | **CM4 wireless, 4GB RAM / 32GB eMMC**, CM4104032, starting from official CM4IO carrier | CM4 for current needs and mature reference; choose CM5 if extra local speech-processing headroom/lifecycle is more important. Exact workload/stock/price still need checking |
+| Compute platform | **Approved: CM5 wireless, 4GB RAM / 32GB eMMC**, CM5104032 | Extra processing headroom for about £9 advertised module premium including VAT. CM5 reference, pinout, workload, power/cooling and sourcing checks remain open |
 | Main audio path | **Mono output approved 25 November 2026.** 48kHz I2S → TAS5805M PBTL and the initial electrical ceiling remain proposals, subject to speaker limits | All sound sources share one final mix/EQ/volume/protection path and synchronous AEC reference. Music bypasses the microphone module's DAC/speech pipeline |
 | Microphone and privacy | **ReSpeaker Flex circular, without XIAO, plus custom microphone isolation interposer** | Spend some board/connector effort to disconnect mic power and every signal physically, while keeping Flex core, playback reference and music powered. Stock circular-board mute is not sufficient evidence of the required guarantee |
-| Power | **Certified 19V/90W adapter**, protected input, 8A-class 5V regulator | Conservative simultaneous-load calculation is ~69.8W at 30W audio; 65W cannot provide that case with margin |
+| Power | **Certified 19V/90W adapter**, protected input, 8A-class 5V regulator | Earlier CM4 allocation gave ~69.8W at 30W audio; CM5 and final driver/amp selection require recalculation before sizing approval |
 | Acoustics | **Do not freeze the DMA105-4 as the final product driver** | Choose a simple limited-output DMA105/PR evaluation prototype, or permit higher-displacement/two-way research before freezing amp/driver topology. Matching Echo/Nest quality remains a measurement/listening goal |
 | Normal power-off | **Behavior approved 25 November 2026:** rear pushbutton; normal press turns on or requests a clean shutdown, long hold forces off if stuck | Detailed controller/circuit/timing still need engineering; approval does not include an outage-backup decision |
 | Board arrangement | **Four-layer integrated carrier**, controls board and privacy interposer; keep bought XVF3800 processor/array module for revision A | Daughterboards are justified by acoustics/privacy/mechanics. No enclosure/PCB dimensions frozen; six layers allowed if routing/thermal review requires them |
@@ -33,8 +33,10 @@ The microphone modules were checked like-for-like: Seeed advertised both the ori
 
 ## Technical blockers before detailed circuit commitment
 
+CM5 selection adds an explicit carrier-reference/pinout, connector, clock, recovery and power/thermal review. CM4-based calculations and contact counts below remain earlier research, not verified CM5 requirements.
+
 1. Confirm exact Flex hardware revision, FPC mapping/orientation, all microphone power paths, MEMS parts, 48kHz slave clocks and **MCLK arrangement**. The current firmware repository and Wiki disagree in naming/mode descriptions. A generic chip datasheet is not a module connector drawing.
-2. Demonstrate CM4/Linux full-duplex multi-codec audio and correct reference channel at 48kHz; confirm TAS5805M PBTL configuration/DSP-tool requirements. No target hardware was available to prove this in Stage 1.
+2. Demonstrate selected CM5/Linux full-duplex multi-codec audio and correct reference channel at 48kHz; confirm TAS5805M PBTL configuration/DSP-tool requirements. No target hardware was available to prove this in Stage 1.
 3. Review and prototype the physical cutoff boundary, backfeed/transition behavior and independent indicator. The current proposal is not yet a demonstrated privacy guarantee.
 4. Agree acoustic direction and reference listening product/SPL; if moving to two-way, redesign the amp/channel/load/power budget before drawing that section.
 5. Check exact-SKU availability and actual component/connector drawings; final power protection, 5V tolerances, thermal performance and assembly options need detailed engineering. No final BOM/footprints are approved.
@@ -50,6 +52,6 @@ KiCad **10.0.8 GUI and CLI operate**. The official carrier reference exports to 
 
 ## Approval requested and next authorized stage
 
-Your brief says: **“Present significant architectural decisions and obtain my approval before committing to them.”** Please approve or amend the choices in the table, for the remaining choices, including acoustic direction, audio output, compute platform and power supply; microphone component, rear power-button behavior and mono output are already approved. These are consequential choices for the schematic, enclosure and cost, so they remain proposals.
+Your brief says: **“Present significant architectural decisions and obtain my approval before committing to them.”** Please approve or amend the choices in the table, for the remaining choices, one at a time, including acoustic direction, amplifier/audio interface and power supply; microphone component, rear power-button behavior, mono output and CM5 component direction are already approved. These are consequential choices for the schematic, enclosure and cost, so they remain proposals.
 
 After those decisions and the blocking interface/privacy evidence are resolved, Stage 2 can produce the actual pin-reviewed hierarchical KiCad schematic and review PDF. PCB routing, release exports, independent review and physical validation follow their own gates. No automated tooling result establishes production readiness or safety/regulatory compliance.

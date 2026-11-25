@@ -1,10 +1,10 @@
 # Architecture decision register
 
-Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button behavior and mono output approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
+Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button behavior, mono output and CM5 component choice approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
 
 | ID | Proposed decision | Reason / alternatives | Status |
 | --- | --- | --- | --- |
-| ADR-001 | CM4104032 CM4 wireless / 4GB / 32GB | Mature official carrier reference, current interface needs; CM5 for extra local STT headroom/lifecycle, with carrier review | Proposed — creator approval and workload/sourcing checks pending |
+| ADR-001 | CM5104032 CM5 wireless / 4GB / 32GB | Extra compute headroom; advertised matching-module premium about £9 including VAT; carrier/power/thermal review required | Component direction approved 2026-11-25; workload, sourcing, pinout and power/cooling verification pending |
 | ADR-002 | Mono 48kHz I2S music, TAS5805M in PBTL, final render data also feeds AEC | Music bypasses speech DAC/pipeline; shared clock/reference; analogue DAC+amp or USB reference duplication add other risks | Mono output approved 2026-11-25; amplifier, driver arrangement and detailed signal path remain proposed; MCLK/Linux/firmware gates open |
 | ADR-003 | ReSpeaker Flex circular 100005504 without XIAO, custom FPC privacy interposer | Accessible mic-only boundary; separate supply/signal cutoff preserves core/reference/music; whole-module shutdown fallback loses active AEC path | Component choice approved 2026-11-25; exact connector/clock/privacy evidence still required; cutoff circuit not yet approved or validated |
 | ADR-004 | 19V/90W certified external supply, protected input and 8A-class 5V buck | Conservative maximum 69.8W at 30W audio, 83.8W with 20% margin; 65W needs enforced limitations | Proposed — creator approval and electrical/thermal sourcing checks pending |
@@ -21,7 +21,7 @@ The creator then replied “ok” to the explained rear power-button behavior: p
 
 The creator replied “yes” to mono output from a single Ari Speaker. This accepts mixing left and right channels into one output, not the proposed amplifier, driver count/topology, exact interface or a performance claim.
 
-The creator requests plain explanations and **one decision at a time**. Compute Module selection (ADR-001) remains pending; compare actual like-for-like prices and capability before seeking a choice.
+The creator requests plain explanations and **one decision at a time**. The creator replied “ok” to switching to CM5 wireless with 4GB RAM and 32GB eMMC after the like-for-like advertised price comparison. This approves ADR-001 component direction, not purchases, a universal CM4/CM5 carrier, a cooling solution, supply sizing or starting Stage 2. See the [architecture comparison](../architecture/SYSTEM_ARCHITECTURE.md).
 
 ## Stage gates
 

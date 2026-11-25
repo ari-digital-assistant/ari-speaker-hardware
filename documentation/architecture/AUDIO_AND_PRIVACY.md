@@ -1,5 +1,7 @@
 # Audio path and physical microphone privacy
 
+**CM5 migration status — 25 November 2026:** CM5104032 wireless / 4GB / 32GB component direction is approved. CM4-specific interfaces, power/current allocations and tests retained below are earlier research requiring CM5 review. They do not establish CM5 pin compatibility, supply sizing or thermal performance.
+
 Status: **ReSpeaker Flex component choice approved 25 November 2026; proposed circuit architecture is not an electrically validated implementation**. Manufacturer interface evidence is available; exact module connector/MCLK details and the isolation circuit remain blocking verification work.
 
 ## Music and AEC signal path

@@ -1,12 +1,12 @@
 # Proposed system architecture
 
-Date: 25 November 2026. Status: **proposal, creator approval pending**. See [audio/privacy detail](AUDIO_AND_PRIVACY.md), [calculations](../calculations/POWER_AUDIO_ACOUSTICS.md), [risks](../review/RISK_REGISTER.md) and [source index](../../references/README.md).
+Date: 25 November 2026. Status: **CM5 component direction approved; detailed architecture remains proposed**. See [audio/privacy detail](AUDIO_AND_PRIVACY.md), [calculations](../calculations/POWER_AUDIO_ACOUSTICS.md), [risks](../review/RISK_REGISTER.md) and [source index](../../references/README.md).
 
 ## Feasibility conclusion
 
 The overall platform is plausible. The original suggestions cannot yet be combined into a verified design: the stock circular ReSpeaker's host-controllable mute is insufficient evidence for physical privacy; a 16kHz playback path is inadequate for music; a single 65W supply lacks margin in the conservative simultaneous-load case; and the DMA105-4's thermal wattage rating does not establish its bass output capability.
 
-The recommendation addresses these separately: CM4 carrier based on official CM4IO, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and 19V/90W power. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
+The recommendation addresses these separately: CM5 carrier, with the archived official CM4IO retained as research and a CM5 reference/pinout review required, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and 19V/90W power. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
 
 ## Block diagram
 
@@ -16,7 +16,7 @@ flowchart LR
     PROT --> PWR[Soft power and sequencing]
     PWR --> AMP[Integrated TAS5805M PBTL + LC filter]
     PWR --> BUCK[8A-class 5V buck]
-    BUCK --> CM[CM4 wireless 4GB / 32GB eMMC]
+    BUCK --> CM[CM5 wireless 4GB / 32GB eMMC]
     BUCK --> FLEX[ReSpeaker Flex core]
     BUCK --> LED[Filtered LED rail + 5V data buffer]
     CM --> MIX[All sources: mono mix / EQ / volume / protection]
@@ -40,9 +40,9 @@ Audio arrows show functional flow; I2S has separate playback/capture data wires 
 
 ## Compute Module comparison
 
-Evidence: Raspberry Pi [CM4 product page](https://www.raspberrypi.com/products/compute-module-4/), [CM4 datasheet](../../references/datasheets/cm4.pdf), [CM5 product page](https://www.raspberrypi.com/products/compute-module-5/) and [CM5 datasheet](../../references/datasheets/cm5.pdf). Availability and lifecycle statements checked 25 November 2026; exact UK SKU stock/price not established.
+Evidence: Raspberry Pi [CM4 product page](https://www.raspberrypi.com/products/compute-module-4/), [CM4 datasheet](../../references/datasheets/cm4.pdf), [CM5 product page](https://www.raspberrypi.com/products/compute-module-5/) and [CM5 datasheet](../../references/datasheets/cm5.pdf). Availability and lifecycle statements checked 25 November 2026; advertised UK prices recorded below; delivered cost and stock at purchase remain unverified.
 
-| Topic | CM4 proposal | CM5 alternative | Consequence |
+| Topic | CM4 previous proposal | CM5 approved direction | Consequence |
 | --- | --- | --- | --- |
 | Exact configuration | CM4104032: wireless, 4GB, 32GB eMMC | CM5104032 / SC1595 listing: wireless, 4GB, 32GB eMMC | Verify order code against actual supplier before purchase |
 | CPU | Four Cortex-A72 at 1.5GHz | Four Cortex-A76 at 2.4GHz | CM5 offers more compute headroom; no workload-specific performance factor measured |
@@ -53,13 +53,17 @@ Evidence: Raspberry Pi [CM4 product page](https://www.raspberrypi.com/products/c
 | Reference material | Full official CM4IO KiCad schematic, PCB, libraries, Gerbers and models downloaded | Current CM5 documentation available; reference carrier would need separate adaptation | CM4 gives a practical, inspectable starting point |
 | Carrier compatibility | CM4-specific design proposed | Pin/control/mechanical differences must be audited | Do not advertise a CM4/CM5 universal carrier without design work |
 
-**Recommend CM4 for revision A**, subject to the workload test and exact-SKU sourcing. Local wake processing is offloaded to XVF3800; music decoding, network services and GPIO are reasonable target workloads, but concurrent on-device STT latency is not proven. Choose CM5 before Stage 2 if wholly local STT performance or the longer lifecycle outweighs the additional design/thermal work. No measured claim of CM4 adequacy or CM5 power consumption is made here.
+**CM5 wireless 4GB/32GB (CM5104032) component direction approved 25 November 2026.** The creator accepted the recommendation for extra processing headroom after comparing matching modules. No workload benchmark or thermal validation has been performed.
+
+Decision evidence: CPC advertised [CM4 CM4104032](https://cpc.farnell.com/raspberry-pi/cm4104032/rpi-compute-module4-4gb-32gb-wifi/dp/SC15874) at £98.48 ex VAT and [CM5 CM5104032](https://cpc.farnell.com/raspberry-pi/cm5104032/cm5-4gb-32gb-wifibt-single/dp/SC21252) at £106.06 ex VAT, researched 25 November 2026. At 20% VAT these calculate to £118.18 and £127.27, respectively; the unrounded premium is £9.096 (about £9.10). These are advertised module prices excluding delivery, with backorder indications, not quotations or total-system cost estimates.
+
+**Migration gate:** obtain/review the official CM5 carrier reference before schematic commitment. CM4-specific pins, socket/current assumptions, power allocations, recovery topology, clocking and RF geometry below are retained as earlier research, not verified CM5 design instructions. Recalculate supply and thermal requirements for CM5 and the final acoustic system.
 
 ## Official carrier starting point
 
 The official [CM4IO KiCad archive](https://datasheets.raspberrypi.com/cm4io/CM4IO-KiCAD.zip) is retained at `references/reference-designs/cm4io.zip`; the original unpacked project is in `cm4io-upstream/`. Its files are named CM4IOv5 and the README says KiCad 6; the current product page says KiCad 8 or newer. Installed KiCad 10.0.8 can parse/export it. This is a version/documentation discrepancy to preserve, not a reason to edit the source archive.
 
-Use these sections as an inspected circuit starting point after approval:
+The following CM4IO sections are earlier research inputs requiring CM5-specific review before reuse:
 
 | Upstream sheet / feature | Proposed reuse | Required re-engineering |
 | --- | --- | --- |
@@ -72,6 +76,8 @@ Use these sections as an inspected circuit starting point after approval:
 The reference has many ERC/DRC findings under current rules, fully retained in [the tooling report](../../reports/tooling/TOOLCHAIN.md). They are **not accepted exceptions for Ari**. Reused nets, symbols, footprints and layout must be checked against current manufacturer documents and current stack-up. In particular, the proposed Hirose socket's per-contact current and maximum reflow profile need qualification against CM4 load and the chosen assembler; the reference design's use of a socket does not approve a new current budget or process. See the connector gate in the power calculations.
 
 ## Carrier interfaces
+
+The CM4-specific interface details in this section remain the previous proposal pending a complete CM5 pin/function/clock/recovery audit. No CM5 pin assignment is established by substitution.
 
 - **I2S:** CM4 master for BCLK/LRCLK, Flex and TAS5805M slaves proposed. 48kHz × two 32-bit slots = 3.072MHz BCLK. Exact MCLK requirement, pad mapping, firmware channel routing and Linux multi-codec configuration are Stage 2 entry blockers. Use a short, ground-referenced connection to Flex; buffer/series termination follows measured edge behavior, not arbitrary long wiring.
 - **I2C:** host control of amplifier and XVF3800 on a supported bus. Verify addresses/straps against the exact boards. Do not connect two actively driven codec-control masters together. Use dedicated open-drain reset/control isolation where power domains differ.

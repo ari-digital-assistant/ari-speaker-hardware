@@ -5,11 +5,11 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | ID | Requirement | Verification / Stage 1 disposition |
 | --- | --- | --- |
 | SYS-01 | Standalone network smart speaker; no mandatory cloud for base operation | Local boot, controls, playback, wake word and locally configured speech service with WAN disconnected; model/latency still to define |
-| SYS-02 | Concurrent music, speech processing, network services and hardware control | Workload benchmark on exact OS/module; CM4 recommended conditionally, no benchmark run |
+| SYS-02 | Concurrent music, speech processing, network services and hardware control | Workload benchmark on exact OS/module; CM5 direction approved; no benchmark run |
 | SYS-03 | Cloud/LAN inference allowed; powerful local LLM not required | No accelerator/PCIe LLM device in proposal |
 | SYS-04 | Ari Android/Desktop, browser control, REST/WebSocket, optional HA | Standard Linux networking/GPIO/audio; API implementation belongs to separate software project |
 | SYS-05 | Music, radio, Spotify Connect, Bluetooth and multi-room | Every local audible source must use the same final mono mix/AEC reference. Optional service/account/SDK requirements are separate from base cloud independence |
-| CMP-01 | Prefer CM4 4GB RAM, 32GB eMMC, Wi-Fi/BT; evaluate CM5 | CM4104032 proposal; CM5104032 compared, no drop-in interchangeability promised |
+| CMP-01 | Prefer CM4 4GB RAM, 32GB eMMC, Wi-Fi/BT; evaluate CM5 | CM5104032 CM5 wireless / 4GB / 32GB direction approved 25 November 2026; CM4 original preference superseded by creator decision; carrier/power review pending |
 | PCB-01 | Custom integrated carrier with protected power, regulators, amplifier, ports and recovery | Four layers proposed; official CM4IO v5 downloaded as reference, not an Ari design |
 | MIC-01 | Four microphones, room coverage, beamforming, AEC, NS, VAD, Linux and duplex audio | ReSpeaker Flex circular is an equivalent XVF3800 candidate; manufacturer claims are not in-enclosure results |
 | MIC-02 | Receive correct playback reference for every audible source | One 48kHz I2S clock domain with final mono data fanned to amp and XVF3800; verify physical clocks, framing and channel routing |
@@ -29,8 +29,8 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | PWR-02 | Reverse, overcurrent, transient, inrush, filtering, brownout, thermal and sequencing protection | eFuse + external reverse FET; downstream OVP coordinated with amplifier; values not yet designed |
 | PWR-03 | Maximum simultaneous CPU/audio/LED/USB budget; prefer fanless | ~69.8W conservative scenario at 30W audio; 90W adapter recommended, thermal performance unproven |
 | PWR-04 | Graceful Linux shutdown | Hardware soft-power controller plus Linux acknowledgement; unplug/outage remains abrupt unless UPS explicitly added |
-| NET-01 | Wi-Fi/BT, preferably GbE, ≥1 external USB host, DC, recovery, debug | CM4 PHY + magnetics; USB2 hub/recovery selection; UART test header; no unnecessary display ports |
-| RF-01 | Manufacturer antenna clearance and enclosure rules | External official antenna kit preferred; retain internal antenna no-metal region per CM4 datasheet if it remains selectable |
+| NET-01 | Wi-Fi/BT, preferably GbE, ≥1 external USB host, DC, recovery, debug | Selected CM5 interfaces require audit against manufacturer documents; previous CM4 proposal: USB2 hub/recovery selection; UART test header; no unnecessary display ports |
+| RF-01 | Manufacturer antenna clearance and enclosure rules | External official antenna kit preferred; retain internal antenna no-metal region per selected CM5 datasheet; earlier CM4 geometry requires review |
 | MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Separate vented electronics chamber and sealed acoustic chamber; no arbitrary PCB/enclosure dimensions fixed |
 | MEC-02 | Accurate drawings and STEP exports for subsequent enclosure design | Manufacturer reference STEP/DXF downloaded; Ari exports belong to Stage 3 after placement |
 | MFG-01 | Documented footprints, assembly-supported parts, sourcing/alternatives and cost | Preliminary architectural BOM only; no full assembly eligibility/stock claim; all final MPN/footprint checks in Stage 2 |

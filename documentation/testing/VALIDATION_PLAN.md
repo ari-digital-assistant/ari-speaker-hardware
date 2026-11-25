@@ -1,5 +1,7 @@
 # Feasibility, bring-up and physical validation plan
 
+**CM5 migration status — 25 November 2026:** CM5104032 wireless / 4GB / 32GB component direction is approved. CM4-specific interfaces, power/current allocations and tests retained below are earlier research requiring CM5 review. They do not establish CM5 pin compatibility, supply sizing or thermal performance.
+
 Status: **planned; no Ari hardware has been built or tested**. This is a Stage 1 test framework to refine alongside the schematic and independent review. Record board/assembly revision, exact BOM substitutions, firmware/image/kernel, adapter/cables, instruments/calibration, conditions and raw results for every run. Never change a failed result into a pass without new evidence.
 
 ## Equipment and responsibility

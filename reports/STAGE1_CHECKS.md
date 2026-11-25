@@ -7,7 +7,7 @@ Date: 25 November 2026.
 | Check | Result | Evidence / limit |
 | --- | --- | --- |
 | Required research documents | PASS | 17 required files |
-| Local document links | PASS | 73 local links checked;  |
+| Local document links | PASS | 74 local links checked;  |
 | Architectural BOM fields | PASS | 32 rows; TBD is explicit and not a verified part |
 | BOM item IDs unique | PASS | No duplicate item IDs |
 | Cost status disclosed | PASS | Current totals are TBD; unverified allowance model withdrawn |
@@ -18,6 +18,6 @@ Date: 25 November 2026.
 | Stage 1 scope retained | PASS | No unapproved Ari schematic/PCB created |
 | Reference integrity | PASS | PASS: 116 reference artifacts verified; extracted CM4IO is byte-identical to archive. |
 
-Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.
+Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. CM5 wireless / 4GB / 32GB component direction: **creator-approved 25 November 2026**; CM4-based reference circuits and power allocations require CM5 review. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.
 
 Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.

@@ -1,5 +1,7 @@
 # Stage 1 engineering risk register
 
+**CM5 migration status — 25 November 2026:** CM5104032 wireless / 4GB / 32GB component direction is approved. CM4-specific interfaces, power/current allocations and tests retained below are earlier research requiring CM5 review. They do not establish CM5 pin compatibility, supply sizing or thermal performance.
+
 Date: 25 November 2026. Ratings are qualitative engineering judgments, not calculated failure probabilities. `Critical` blocks architectural commitment/release; `High` needs design evidence before fabrication. Owner names refer to project roles, not an authorized external engagement.
 
 | ID | Risk / impact | Priority | Evidence / uncertainty | Mitigation and close condition | Owner / gate |
