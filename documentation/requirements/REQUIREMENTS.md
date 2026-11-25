@@ -58,7 +58,7 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | OQ-04 | Approve Flex plus privacy interposer rather than modifying an undocumented circular module? | Flex component change approved 25 November 2026; connector/clock/privacy verification remains; no bare XMOS integration |
 | OQ-05 | Is a larger or two-way acoustic system acceptable if DMA105-4 falls short? | Two-way direction conditionally approved 25 November 2026, subject to sensible compact home-speaker size and cost checks; monitor-speaker size rejected. Exact drivers, dimensions and price remain open |
 | OQ-06 | Rear momentary soft-power switch or maintained instant-cut switch? | Approved 25 November 2026: normal press on/clean shutdown; long hold forced off if stuck. Controller/circuit/timing pending |
-| OQ-07 | Is outage hold-up needed? | Exclude UPS in revision A; normal capacitors cannot provide Linux shutdown time |
+| OQ-07 | Is outage hold-up needed? | Approved 25 November 2026: no battery backup in revision A. Power loss stops operation; normal power-button shutdown remains required. No shutdown hold-up capability established |
 | OQ-08 | Accept 90W adapter and revised prototype budget? | Recommended; a 65W adapter requires enforced load limits and smaller output/USB/LED budgets |
 | OQ-09 | Preferred port orientation, maximum product envelope and ring/dial appearance? | Defer dimensions until acoustic choice and rough component placement |
 | OQ-10 | Exact microphone hardware revision, schematic and MCLK requirements? | Technical blocker: obtain evidence or verify a sample before committing the carrier interface |

@@ -12,6 +12,7 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-006 | Rear momentary power button: normal press turns on or requests a clean shutdown; long hold forces off if hung | Allows Linux to finish writing before normal power-off | User-visible behavior approved 2026-11-25; controller, circuit and hold duration remain to design/verify. No purchase or outage-backup decision included |
 | ADR-007 | Four-layer carrier starting point; separate controls and privacy interposer as justified; footprint/cost/stack-up reviewed before layout | Compact, serviceable and acoustically separable; move to six layers if return paths/thermal needs demand | Proposed — creator approval before detailed design |
 | ADR-008 | Establish a sourced cost estimate; previous allowance model withdrawn | Previous totals lacked a defensible pricing basis. Neither £250 nor the withdrawn total is demonstrated. | Open — no budget increase or spending authorized |
+| ADR-009 | No battery backup in revision A | Keep the first version mains-powered; normal button shutdown remains required | Approved 2026-11-25: creator replied “No” when asked whether the first version needs battery backup. No outage shutdown hold-up capability established |
 
 ## Recorded creator instruction — 25 November 2026
 
