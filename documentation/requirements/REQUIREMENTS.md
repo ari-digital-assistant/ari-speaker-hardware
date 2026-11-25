@@ -31,7 +31,7 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | PWR-04 | Graceful Linux shutdown | Hardware soft-power controller plus Linux acknowledgement; unplug/outage remains abrupt unless UPS explicitly added |
 | NET-01 | Wi-Fi/BT, preferably GbE, ≥1 external USB host, DC, recovery, debug | Selected CM5 interfaces require audit against manufacturer documents; previous CM4 proposal: USB2 hub/recovery selection; UART test header; no unnecessary display ports |
 | RF-01 | Manufacturer antenna clearance and enclosure rules | External official antenna kit preferred; retain internal antenna no-metal region per selected CM5 datasheet; earlier CM4 geometry requires review |
-| MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Separate vented electronics chamber and sealed acoustic chamber; no arbitrary PCB/enclosure dimensions fixed |
+| MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Discreet rear/underside electronics vents approved 25 November 2026; separate sealed acoustic chamber; aim for fanless cooling subject to testing; no arbitrary PCB/enclosure dimensions fixed |
 | MEC-02 | Accurate drawings and STEP exports for subsequent enclosure design | Manufacturer reference STEP/DXF downloaded; Ari exports belong to Stage 3 after placement |
 | MFG-01 | Documented footprints, assembly-supported parts, sourcing/alternatives and cost | Preliminary architectural BOM only; no full assembly eligibility/stock claim; all final MPN/footprint checks in Stage 2 |
 | MFG-02 | Cost estimates at 1/5/10/100, target below prior £250 where practical | Previous totals withdrawn; costs TBD pending sourced parts/CAD/assembly quote |
