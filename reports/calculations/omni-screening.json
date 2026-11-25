@@ -1,0 +1,43 @@
+{
+  "date": "2026-11-25",
+  "status": "screening_only_not_validated_or_creator_selected",
+  "preferred_envelope_mm_HWD": [
+    200,
+    150,
+    150
+  ],
+  "assumptions": {
+    "shape": "cylinder or rectangular bounding box, not selected",
+    "wall_mm": 3,
+    "four_tweeter_network": "two series pairs in parallel"
+  },
+  "external_box_bounding_volume_l": 4.5,
+  "external_cylinder_volume_l": 3.5342917352885177,
+  "empty_cylinder_inside_walls_l": 3.1594871653446406,
+  "maximum_square_board_side_in_inner_circle_mm": 101.82337649086284,
+  "four_tweeter_nominal_equivalent_ohm": 6.0,
+  "four_tweeter_dc_equivalent_ohm": 5.2,
+  "one_woofer_one_tweeter_displayed_eur": 51.4,
+  "one_woofer_four_tweeters_displayed_eur": 96.25,
+  "three_extra_tweeters_displayed_eur": 44.85,
+  "excluded_costs": [
+    "UK tax adjustment, conversion and delivery",
+    "radiators or ports",
+    "crossover/filter parts",
+    "amplifier and all other electronics",
+    "PCB fabrication/assembly",
+    "enclosure/diffusers and hardware"
+  ],
+  "limitations": [
+    "No proven fit; internal volume is empty before any components/chambers",
+    "No polar response, interference, bass excursion or crossover simulation",
+    "Equivalent nominal/DC resistance is not minimum crossover input impedance",
+    "No parts purchase, driver count or amplifier topology approved"
+  ],
+  "sources": {
+    "woofer": "https://www.daytonaudio.com/product/55/nd105-4-4-aluminum-cone-midbass-driver-4-ohm",
+    "tweeter": "https://www.daytonaudio.com/product/60/nd20fa-6-3-4-neodymium-dome-tweeter-6-ohm",
+    "woofer_price": "https://www.soundimports.eu/en/dayton-audio-nd105-4.html",
+    "tweeter_price": "https://www.soundimports.eu/en/dayton-audio-nd20fa-6.html"
+  }
+}

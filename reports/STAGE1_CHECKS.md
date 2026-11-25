@@ -7,7 +7,7 @@ Date: 25 November 2026.
 | Check | Result | Evidence / limit |
 | --- | --- | --- |
 | Required research documents | PASS | 17 required files |
-| Local document links | PASS | 74 local links checked;  |
+| Local document links | PASS | 78 local links checked;  |
 | Architectural BOM fields | PASS | 32 rows; TBD is explicit and not a verified part |
 | BOM item IDs unique | PASS | No duplicate item IDs |
 | Cost status disclosed | PASS | Current totals are TBD; unverified allowance model withdrawn |

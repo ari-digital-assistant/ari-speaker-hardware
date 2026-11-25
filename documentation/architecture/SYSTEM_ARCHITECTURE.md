@@ -1,5 +1,7 @@
 # Proposed system architecture
 
+**Current all-around audio research:** see [compact omnidirectional screening](OMNIDIRECTIONAL_SCREENING.md). Driver count, radial geometry and crossover/amp remain to select; the older single-driver block diagram is functional research, not a frozen acoustic layout.
+
 Date: 25 November 2026. Status: **CM5 component direction approved; detailed architecture remains proposed**. See [audio/privacy detail](AUDIO_AND_PRIVACY.md), [calculations](../calculations/POWER_AUDIO_ACOUSTICS.md), [risks](../review/RISK_REGISTER.md) and [source index](../../references/README.md).
 
 ## Feasibility conclusion
