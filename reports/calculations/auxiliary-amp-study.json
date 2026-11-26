@@ -1,0 +1,260 @@
+{
+  "date": "2026-11-25",
+  "status": "conditional_component_screen_not_physical_validation",
+  "source_revisions": {
+    "switch": "SLVSDD0B September2017",
+    "ldo": "SBVS338H July2024",
+    "supervisor": "SBVS050N August2026",
+    "buffer": "SCES937B February2025",
+    "amplifier": "SLASEH5D November2020; Figure8-9/Table8-5",
+    "inductor": "Coilcraft Document856 February2026"
+  },
+  "peripheral_switch": {
+    "allocated_dc_a": 2.04,
+    "with_20pct_margin_a": 2.448,
+    "conditional_ron_ohm": 0.025,
+    "voltage_drop_at_margin_v": 0.061200000000000004,
+    "dissipation_at_margin_w": 0.1498176,
+    "low_screened_rail_after_switch_v": 4.906258321678322,
+    "ct_candidate_pf": 2200,
+    "ct_voltage_rating_minimum_v": 30,
+    "approximate_rise_10_to_90_us": 3928.4352,
+    "example_total_branch_capacitance_max_f": 0.0005639999999999999,
+    "example_charge_current_a": 0.5802469135802468,
+    "note": "3W Flex and60mA/LED are allocations; boot loads, CT tolerance/slew distribution, minimum voltage and final branch capacitance still unverified; TPS22975 has no specified current limit or reverse blocking"
+  },
+  "amplifier_ldo": {
+    "output_min_v": 3.2504999999999997,
+    "output_max_v": 3.3494999999999995,
+    "current_allocation_a": 0.1,
+    "loss_screen_w": 0.18863266066066073,
+    "jedec_reference_theta_ja_c_per_w": 187.1,
+    "illustrative_junction_rise_c": 35.29317080960962,
+    "note": "18mA amplifier current is typical only;100mA is an allocation, not a guaranteed worst case; design thermal/current ceiling and capacitors remain to qualify"
+  },
+  "supervisor": {
+    "falling_min_v": 3.0239499999999997,
+    "falling_max_v": 3.1160499999999995,
+    "release_delay_open_ct_min_ms": 12,
+    "release_delay_open_ct_max_ms": 28,
+    "sense_to_reset_delay_typical_us": 20,
+    "note": "20us is typical, not maximum; cannot guarantee preemptive isolation for arbitrary rail collapse"
+  },
+  "filter_nominal": {
+    "4": {
+      "resonance_hz": 61033.134576739685,
+      "gain_at_20khz_db": -0.7611311912926494
+    },
+    "6": {
+      "resonance_hz": 61033.134576739685,
+      "gain_at_20khz_db": 0.12231971633494598
+    }
+  },
+  "filter_corners": [
+    {
+      "inductance_per_leg_h": 8e-06,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 71928.23889380631,
+      "q": 0.5531726674375733,
+      "gain_at_20khz_db": -0.4297314237265521,
+      "gain_at_768khz_db": -41.18683819610139
+    },
+    {
+      "inductance_per_leg_h": 8e-06,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 71928.23889380631,
+      "q": 0.82975900115636,
+      "gain_at_20khz_db": 0.16083992795671784,
+      "gain_at_768khz_db": -41.11789798694858
+    },
+    {
+      "inductance_per_leg_h": 8e-06,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 68237.1188967414,
+      "q": 0.58309518948453,
+      "gain_at_20khz_db": -0.3672128271771579,
+      "gain_at_768khz_db": -42.086039064825144
+    },
+    {
+      "inductance_per_leg_h": 8e-06,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 68237.1188967414,
+      "q": 0.874642784226795,
+      "gain_at_20khz_db": 0.23254077486695562,
+      "gain_at_768khz_db": -42.03007551792937
+    },
+    {
+      "inductance_per_leg_h": 8e-06,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 65061.54006594639,
+      "q": 0.6115553940568262,
+      "gain_at_20khz_db": -0.3043787322765928,
+      "gain_at_768khz_db": -42.90264819835613
+    },
+    {
+      "inductance_per_leg_h": 8e-06,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 65061.54006594639,
+      "q": 0.9173330910852393,
+      "gain_at_20khz_db": 0.3047576424227708,
+      "gain_at_768khz_db": -42.85632878417137
+    },
+    {
+      "inductance_per_leg_h": 1e-05,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 64334.572667358065,
+      "q": 0.49477267507411926,
+      "gain_at_20khz_db": -0.8308595061368751,
+      "gain_at_768khz_db": -43.139962810208175
+    },
+    {
+      "inductance_per_leg_h": 1e-05,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 64334.572667358065,
+      "q": 0.7421590126111789,
+      "gain_at_20khz_db": 0.037014984389463434,
+      "gain_at_768khz_db": -43.07126098525834
+    },
+    {
+      "inductance_per_leg_h": 1e-05,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 61033.134576739685,
+      "q": 0.5215361924162119,
+      "gain_at_20khz_db": -0.7611311912926494,
+      "gain_at_768khz_db": -44.03773361147784
+    },
+    {
+      "inductance_per_leg_h": 1e-05,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 61033.134576739685,
+      "q": 0.7823042886243178,
+      "gain_at_20khz_db": 0.12231971633494598,
+      "gain_at_768khz_db": -43.981944803141985
+    },
+    {
+      "inductance_per_leg_h": 1e-05,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 58192.81052331292,
+      "q": 0.5469917732470937,
+      "gain_at_20khz_db": -0.6911193419065041,
+      "gain_at_768khz_db": -44.853157476871715
+    },
+    {
+      "inductance_per_leg_h": 1e-05,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 58192.81052331292,
+      "q": 0.8204876598706405,
+      "gain_at_20khz_db": 0.20828276585996136,
+      "gain_at_768khz_db": -44.80696985749439
+    },
+    {
+      "inductance_per_leg_h": 1.2e-05,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 58729.161128945525,
+      "q": 0.4516635916254486,
+      "gain_at_20khz_db": -1.3033218337694563,
+      "gain_at_768khz_db": -44.733523486339884
+    },
+    {
+      "inductance_per_leg_h": 1.2e-05,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 58729.161128945525,
+      "q": 0.677495387438173,
+      "gain_at_20khz_db": -0.14590982770981178,
+      "gain_at_768khz_db": -44.664979902696004
+    },
+    {
+      "inductance_per_leg_h": 1.2e-05,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 55715.374271548084,
+      "q": 0.4760952285695233,
+      "gain_at_20khz_db": -1.2299473735575335,
+      "gain_at_768khz_db": -45.630343363829446
+    },
+    {
+      "inductance_per_leg_h": 1.2e-05,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 55715.374271548084,
+      "q": 0.714142842854285,
+      "gain_at_20khz_db": -0.0498779751270147,
+      "gain_at_768khz_db": -45.57467059614705
+    },
+    {
+      "inductance_per_leg_h": 1.2e-05,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 53122.52501373749,
+      "q": 0.4993328882953068,
+      "gain_at_20khz_db": -1.1564171268506813,
+      "gain_at_768khz_db": -46.444978917682846
+    },
+    {
+      "inductance_per_leg_h": 1.2e-05,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 53122.52501373749,
+      "q": 0.7489993324429602,
+      "gain_at_20khz_db": 0.04686733556507027,
+      "gain_at_768khz_db": -46.39887885070458
+    }
+  ],
+  "audio_current_cases": [
+    {
+      "nominal_4ohm_electrical_w": 15,
+      "rms_a": 1.9364916731037085,
+      "sine_peak_a": 2.738612787525831,
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.15127500000000002
+    },
+    {
+      "nominal_4ohm_electrical_w": 20,
+      "rms_a": 2.23606797749979,
+      "sine_peak_a": 3.1622776601683795,
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.20170000000000005
+    },
+    {
+      "nominal_4ohm_electrical_w": 25,
+      "rms_a": 2.5,
+      "sine_peak_a": 3.5355339059327378,
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.252125
+    },
+    {
+      "nominal_4ohm_electrical_w": 30,
+      "rms_a": 2.7386127875258306,
+      "sine_peak_a": 3.872983346207417,
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.30255
+    }
+  ],
+  "limitations": [
+    "One amplifier with passive two-way crossover remains a proposal; actual complex load not measured",
+    "Ideal differential LC result excludes DCR/ESR, ferrite/core loss, capacitor bias, speaker impedance and layout",
+    "XAL7070-103 candidate requires >=8uH at peak current;7.5A typical30pct-drop Isat alone does not prove this",
+    "Startup/hard-clipping currents, amplifier startup and6ms normal shutdown timing require separate review/tests",
+    "TXU0104 disabled outputs require explicit low state on amp PDN; I2C/FAULT/SDOUT and Flex crossings remain separate checks",
+    "No automatic increase or decrease of the existing overall adapter allocation"
+  ],
+  "arithmetic_checks": {
+    "ldo_supply_in_device_range": true,
+    "ldo_output_in_amp_dvdd_range": true,
+    "load_switch_within_current_rating": true,
+    "supervisor_falling_max_below_cm_rail_min": true,
+    "filter_dc_unity": true,
+    "resonance_rounded_hand_check": true,
+    "copper_loss_proportional_to_power": true
+  }
+}

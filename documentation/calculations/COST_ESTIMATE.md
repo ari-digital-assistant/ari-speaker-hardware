@@ -44,6 +44,12 @@ Supplier UI prices were read on 25 November 2026 and transcribed in [the sourcin
 | [TAS5805MPWPR](https://www.lcsc.com/product-detail/C478472.html) | $1.8278 at 1+ | 2212 | Check required purchase quantity and assembly source |
 | [SN74AHCT125DR](https://www.lcsc.com/product-detail/C155176.html) | $0.3784 at 1+ | 4875 | Check required purchase quantity and assembly source |
 | [SN74LVC1G17DBVT](https://www.lcsc.com/product-detail/C2862344.html) | $0.3188 at 5+ | 215 | Check required purchase quantity and assembly source |
+| [TPS22975DSGR](https://www.lcsc.com/product-detail/C524777.html) | $0.4762 at 1+ | 1988 | Check required purchase quantity and assembly source |
+| [TPS7A2033PDBVR](https://www.lcsc.com/product-detail/C2862740.html) | $0.2050 at 5+ | 92045 | Check required purchase quantity and assembly source |
+| [TPS3808G33DBVR](https://www.lcsc.com/product-detail/C43698.html) | $0.3921 at 1+ | 25 | Check required purchase quantity and assembly source |
+| [TXU0104PWR](https://www.lcsc.com/product-detail/C2938871.html) | $0.7452 at 1+ | 4036 | Check required purchase quantity and assembly source |
+| [XAL7070-103MEC](https://www.lcsc.com/product-detail/C55598417.html) | $64.8730 at 1+ | 0 | Reference-only; out of stock |
+| [C0805C684K5RACTU](https://www.lcsc.com/product-detail/C22402009.html) | $0.0990 at 5+ | 4380 | Check required purchase quantity and assembly source |
 
 No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part. The original PWR/DBVR logic listings are out of stock; stocked DR/DBVT alternatives are separately recorded, with DBVT MOQ/multiple 5. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.
 
@@ -51,3 +57,9 @@ No FX conversion, shipping, tax or total-system sum is inferred from this partia
 ## Power support selection
 
 The [power support candidate list](../architecture/POWER_COMPONENT_CANDIDATES.csv) expands the existing BUCKSUP/REVERSE/EFUSE architectural bundles. Do not add the bundle and its child items twice. Exact inductor, output capacitors and two protection-transistor candidates now have manufacturer evidence; remaining support parts, current delivered prices and assembly costs are unresolved. Cached supplier leads in that list are explicitly older crawls and are separate from the live UI ledger. They are not quotations or a complete subtotal.
+
+The [auxiliary/amplifier candidate list](../architecture/AUXILIARY_AMP_CANDIDATES.csv) adds the peripheral switch, supervisor, separate amplifier LDO, domain buffer and reference passives. Six additional live LCSC tables are in the ledger. TPS7A2033PDBVR and the filter capacitors have MOQ/multiple5; the supervisor has only25 observed parts. XAL7070-103MEC is out of stock in the main LCSC listing and its USD64.873 one-off price is reference-only; a suitable actual source or qualified alternative is required. Do not add that unavailable price to a prototype total.
+
+## UK adapter observation
+
+Live Farnell UK UI on25 November2026 showed [GST90A19-P1M /2815920](https://uk.farnell.com/mean-well/gst90a19-p1m/adaptor-ac-dc-19v-4-74a/dp/2815920) at **GBP45.78 exVAT**,129 in stock. At assumed20% VAT this is **GBP54.936 (GBP54.94 rounded), adapter only**. The mains lead is sold separately. Advertised standard delivery is free overGBP40; final checkout/delivery conditions are not verified. This is a sourced component observation, not a complete project cost or purchase approval. [Recorded tiers and exclusions](../../reports/costs/adapter-live-price-2026-11-25.json).

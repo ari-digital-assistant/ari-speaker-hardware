@@ -356,6 +356,227 @@
           "unit_price": 0.1739
         }
       ]
+    },
+    {
+      "mpn": "TPS22975DSGR",
+      "lcsc": "C524777",
+      "url": "https://www.lcsc.com/product-detail/C524777.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 1988,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.4762
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.382
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.3423
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.2927
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.2695
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.2563
+        }
+      ]
+    },
+    {
+      "mpn": "TPS7A2033PDBVR",
+      "lcsc": "C2862740",
+      "url": "https://www.lcsc.com/product-detail/C2862740.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 92045,
+      "minimum_order_quantity": 5,
+      "order_multiple": 5,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 5,
+          "unit_price": 0.205
+        },
+        {
+          "minimum_quantity": 50,
+          "unit_price": 0.1567
+        },
+        {
+          "minimum_quantity": 150,
+          "unit_price": 0.1331
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.1121
+        },
+        {
+          "minimum_quantity": 3000,
+          "unit_price": 0.1063
+        },
+        {
+          "minimum_quantity": 6000,
+          "unit_price": 0.1028
+        }
+      ]
+    },
+    {
+      "mpn": "TPS3808G33DBVR",
+      "lcsc": "C43698",
+      "url": "https://www.lcsc.com/product-detail/C43698.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 25,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.3921
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.3
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.255
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.1902
+        },
+        {
+          "minimum_quantity": 600,
+          "unit_price": 0.1791
+        },
+        {
+          "minimum_quantity": 1200,
+          "unit_price": 0.1725
+        }
+      ]
+    },
+    {
+      "mpn": "TXU0104PWR",
+      "lcsc": "C2938871",
+      "url": "https://www.lcsc.com/product-detail/C2938871.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 4036,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.7452
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.6031
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.5338
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.4627
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.4214
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.3983
+        }
+      ]
+    },
+    {
+      "mpn": "XAL7070-103MEC",
+      "lcsc": "C55598417",
+      "url": "https://www.lcsc.com/product-detail/C55598417.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 0,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": true,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 64.873
+        },
+        {
+          "minimum_quantity": 200,
+          "unit_price": 25.8858
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 25.0213
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 24.5924
+        }
+      ],
+      "notes": "Reference-only out-of-stock main listing. Other-supplier listing:2666 availability,150MOQ,USD8.2727 at150+,23-25business days to LCSC. Farnell exact-MPN UI search found no exact match. Neither alternative establishes prototype orderability."
+    },
+    {
+      "mpn": "C0805C684K5RACTU",
+      "lcsc": "C22402009",
+      "url": "https://www.lcsc.com/product-detail/C22402009.html",
+      "observed_date": "2026-11-25",
+      "evidence": "Live supplier UI table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 4380,
+      "minimum_order_quantity": 5,
+      "order_multiple": 5,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 5,
+          "unit_price": 0.099
+        },
+        {
+          "minimum_quantity": 50,
+          "unit_price": 0.0799
+        },
+        {
+          "minimum_quantity": 150,
+          "unit_price": 0.0704
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.0632
+        },
+        {
+          "minimum_quantity": 2500,
+          "unit_price": 0.0574
+        },
+        {
+          "minimum_quantity": 5000,
+          "unit_price": 0.0546
+        }
+      ]
     }
   ],
   "limits": [

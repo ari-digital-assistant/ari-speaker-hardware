@@ -40,9 +40,22 @@ def main():
         rows = list(csv.DictReader(f))
     fields = ['item_id', 'manufacturer', 'mpn', 'selection_status', 'electrical_specification', 'package',
               'datasheet_or_primary_source', 'estimated_GBP_unit_inc_VAT', 'availability_and_assembly_status']
-    check('Architectural BOM fields', len(rows) == 32 and all(all(r.get(k) for k in fields) for r in rows),
+    core_ids = {'CM', 'MIC', 'AMP', 'BUCK', 'EFUSE', 'PRIVSIGNAL', 'RAIL3V3', 'PERIPH5V', 'RAILGOOD', 'AMPDOMAIN'}
+    check('Architectural BOM fields', core_ids.issubset({r['item_id'] for r in rows}) and all(all(r.get(k) for k in fields) for r in rows),
           f'{len(rows)} rows; TBD is explicit and not a verified part')
     check('BOM item IDs unique', len({r['item_id'] for r in rows}) == len(rows), 'No duplicate item IDs')
+    parent_ids = {r['item_id'] for r in rows}
+    child_failures = []
+    for name in ['POWER_COMPONENT_CANDIDATES.csv', 'AUXILIARY_AMP_CANDIDATES.csv']:
+        with (ROOT / 'documentation/architecture' / name).open(newline='') as f:
+            children = list(csv.DictReader(f))
+        if not children or len({r['item_id'] for r in children}) != len(children):
+            child_failures.append(name + ': missing or duplicate rows')
+        for r in children:
+            if r['parent_architectural_item'] not in parent_ids or any(not value for value in r.values()):
+                child_failures.append(name + ': invalid parent or empty field for ' + r['item_id'])
+    check('Expanded candidate BOM integrity', not child_failures,
+          '; '.join(child_failures) if child_failures else 'Parent bundles exist, candidate fields filled, child IDs unique; not an assembly BOM')
     cost = json.loads((ROOT / 'reports/costs/cost-results.json').read_text())
     check('Cost status disclosed', cost['status'] == 'total_cost_not_established' and
           cost['per_unit_totals'] == [None] * 4,
@@ -71,7 +84,7 @@ def main():
     lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. CM5 wireless / 4GB / 32GB component direction: **creator-approved 25 November 2026**; CM4-based reference circuits and power allocations require CM5 review. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
               'Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.']
     (ROOT / 'reports/STAGE1_CHECKS.md').write_text('\n'.join(lines) + '\n')
-    for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail)
+    for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail.rstrip())
     if failures: raise SystemExit(1)
 
 if __name__ == '__main__':

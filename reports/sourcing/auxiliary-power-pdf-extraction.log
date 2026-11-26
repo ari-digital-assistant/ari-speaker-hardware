@@ -1,0 +1,4 @@
+CoreGraphics PDF has logged an error. Set environment variable "CG_PDF_VERBOSE" to learn more.
+tps22975.pdf: 29 pages -> tps22975.txt
+tps3808.pdf: 39 pages -> tps3808.txt
+tps7a20.pdf: 63 pages -> tps7a20.txt

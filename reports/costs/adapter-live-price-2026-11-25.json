@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-25",
+  "status": "live_advertised_not_checkout_quote",
+  "manufacturer": "MEAN WELL",
+  "mpn": "GST90A19-P1M",
+  "supplier": "Farnell UK",
+  "order_code": "2815920",
+  "url": "https://uk.farnell.com/mean-well/gst90a19-p1m/adaptor-ac-dc-19v-4-74a/dp/2815920",
+  "evidence": "Live browser UI product heading,stock,price table and mains-lead exclusion observed",
+  "advertised_stock": 129,
+  "currency": "GBP",
+  "tax_basis": "Supplier displays exVAT; incVAT arithmetic assumes20%",
+  "prices": [
+    {
+      "minimum_quantity": 1,
+      "ex_vat": 45.78,
+      "inc_vat_calculated": 54.936
+    },
+    {
+      "minimum_quantity": 5,
+      "ex_vat": 43.49,
+      "inc_vat_calculated": 52.188
+    },
+    {
+      "minimum_quantity": 10,
+      "ex_vat": 41.21,
+      "inc_vat_calculated": 49.452
+    },
+    {
+      "minimum_quantity": 50,
+      "ex_vat": 37.63,
+      "inc_vat_calculated": 45.156
+    },
+    {
+      "minimum_quantity": 100,
+      "ex_vat": 36.88,
+      "inc_vat_calculated": 44.256
+    }
+  ],
+  "exclusions": [
+    "Mains lead sold separately",
+    "Delivery and checkout-specific conditions not finalized"
+  ],
+  "advertised_delivery": "Free standard delivery on orders GBP40+; accurate delivery times at checkout; Black Friday delay notice",
+  "manufacturer_dimension_mm": [
+    145,
+    60,
+    32
+  ],
+  "dimension_source": "Retained MEAN WELL GST90A-SPEC2026-04-03 original",
+  "purchase_authorized": false
+}

@@ -1,0 +1,11 @@
+# Power supply architecture decision: ADR-004
+
+25 November 2026. **Proposal awaiting creator approval.** Purchase/checkout remains unauthorized.
+
+Recommend designing around **MEAN WELL GST90A19-P1M**, external19V /4.74A /90W adapter. It is a separate desktop/laptop-style brick, **145×60×32mm**; it stays outside the preferred200×150×150mm speaker enclosure. The [manufacturer original](../../references/datasheets/meanwell-gst90a.pdf), GST90A-SPEC dated3 April2026, supplies dimensions, tolerance, electrical and certificate claims. Exact certification applicability/genuine supply and mating connector remain to qualify; the Ari product itself is not certified by choosing an adapter.
+
+The [updated CM5 allocation](../../reports/calculations/cm5-power-budget.json) gives62.04W adapter input for the30W electrical-audio scenario, or74.44W with the chosen20% margin. This supports a90W working baseline. It is an allocation using assumed loads/efficiencies, not a measured maximum, promise of30W safe full-band bass or proof of fanless operation. A65W adapter fits the20W scenario's chosen margin, but not the25/30W scenarios in that allocation. No claim that the speaker always consumes90W is implied.
+
+**Live supplier observation:** [Farnell UK2815920](https://uk.farnell.com/mean-well/gst90a19-p1m/adaptor-ac-dc-19v-4-74a/dp/2815920), viewed in browser25 November2026, displayed129 in stock at **£45.78 exVAT** for1+. At assumed20% VAT: **£54.936, rounded£54.94**. The mains lead is sold separately. The page advertised free standard delivery for orders£40+ and warned of Black Friday delays; checkout-specific delivery/tax conditions were not finalized. [Recorded tiers/exclusions](../../reports/costs/adapter-live-price-2026-11-25.json). This is the adapter price only, not a complete Ari cost.
+
+Requested creator decision: **use this19V/90W external-adapter architecture as the design baseline?** This selects the power envelope; it does not approve an order, final input-protection circuit, board layout or manufacturing release. The original brief's Stage1 instruction requires approval before committing significant architecture decisions. Record the actual response/date againstADR-004; never infer approval from silence or the existence of this file.

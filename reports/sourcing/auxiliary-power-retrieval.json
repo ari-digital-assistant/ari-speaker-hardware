@@ -1,0 +1,27 @@
+[
+  {
+    "path": "datasheets/tps22975.pdf",
+    "status": "downloaded",
+    "sha256": "5405dc9d901f39b4597c8c0d5e8e52d4caf43cd4e207dbc5be3be8aa9ca4af63"
+  },
+  {
+    "path": "datasheets/tps7a20.pdf",
+    "status": "downloaded",
+    "sha256": "3b7c1495906b88f48223f21a9bba1aad2f1d90a673fc3394aa6b5b5ece52ff53"
+  },
+  {
+    "path": "datasheets/tps3808.pdf",
+    "status": "downloaded",
+    "sha256": "b25476cfb25be6ec75733b5a468123cc01a57996e4d75981cef11523876b0c83"
+  },
+  {
+    "path": "datasheets/txu0104.pdf",
+    "status": "downloaded",
+    "sha256": "f331ba62c302c5921ffdc98082083438ef1c9b6821fdedb5f9be41f23af81545"
+  },
+  {
+    "path": "web/raspberry-pi-power-configuration.html",
+    "status": "failed",
+    "error": "HTTP Error 403: Forbidden"
+  }
+]

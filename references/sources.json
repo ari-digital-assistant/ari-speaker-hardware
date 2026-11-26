@@ -334,5 +334,33 @@
     "url": "https://www.onsemi.com/pdf/datasheet/bss138lt1-d.pdf",
     "retrieved_date": "2026-11-25",
     "purpose": "Rev15 September2026; exact BSS138LT1G gate-pulldown candidate"
+  },
+  {
+    "path": "datasheets/tps22975.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps22975.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Auxiliary5V rail switch"
+  },
+  {
+    "path": "datasheets/tps7a20.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps7a20.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Separate3V3 amplifier DVDD candidate"
+  },
+  {
+    "path": "datasheets/tps3808.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps3808.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "CM5 rail health supervisor candidate"
+  },
+  {
+    "path": "datasheets/txu0104.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/txu0104.pdf",
+    "retrieved_date": "2026-11-25",
+    "purpose": "Host-to-amplifier domain buffer candidate"
   }
 ]

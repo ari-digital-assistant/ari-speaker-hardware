@@ -19,6 +19,8 @@ Installed KiCad 10.0.8 exported the upstream schematic PDF successfully: [comman
 
 The subsequent [power-component study](../calculations/POWER_COMPONENT_STUDY.md) adds working **XAL7070-472MEC**, **2× GRM32ER71E226KE15L**, **CSD19537Q3** and **BSS138LT1G** candidates. It calculates feedback/current/threshold corners and distinguishes DC cutoff from unresolved fast-transient protection. The [support candidate list](POWER_COMPONENT_CANDIDATES.csv) expands the architectural bundles without counting them twice. Exact input protection, auxiliary-rail gating and remaining support parts are still open; no detailed circuit is approved.
 
+The [auxiliary and amplifier continuation](AUXILIARY_POWER_AND_AMPLIFIER.md) proposes TPS22975DSGR peripheral switching, TPS3808G33DBVR rail supervision, a separate TPS7A2033PDBVR amplifier DVDD supply and TXU0104PWR signal-domain buffering. These advance component selection; they do not close the sequencing, backfeed, transient, connector, thermal or sourcing gates. The external auxiliary rail is never tied to CM5_3.3V/GPIO_VREF. Normal shutdown and automatic outage restart still need the exact CM5 EEPROM/OS tests.
+
 ## Updated allocation calculation
 
 [Reproducible result](../../reports/calculations/cm5-power-budget.json): run `scripts/cm5_power_budget.py`. CM5 Appendix B.3 calls for a design accommodating 5V at up to 2.5A. Allocate 12.5W to the module, 3W to Flex, 7.2W to the comparison 24-LED ring and 2W to carrier/3V3/controls. The latter three remain unmeasured allocations; exact ring choice is not frozen. Removed external USB host allocation is zero. No independent Ethernet power saving is invented.
