@@ -1,6 +1,14 @@
 {
   "recorded_date": "2026-11-26",
   "files": {
+    "datasheets/bambu-petg-matte.pdf": {
+      "bytes": 2174320,
+      "sha256": "de3f989980fc583a7b2e0a287bb8972e03b503199189ef792dfed224320ece01"
+    },
+    "datasheets/bambu-petg-matte.txt": {
+      "bytes": 4863,
+      "sha256": "4be0cad4d9f9c7e873003d792b1b2394b629adff802a41b8a177cf7a413c2d39"
+    },
     "datasheets/bourns-pec11r.pdf": {
       "bytes": 834940,
       "sha256": "ac88f657e611bc82fe79b102426fb5abcb7f40740540f0c681727e2d74784491"
@@ -72,6 +80,14 @@
     "datasheets/dma105-pr.txt": {
       "bytes": 570,
       "sha256": "cf6e1daa1635732e9d4577ec61680987d8564521649d12c34a0205dd003e247d"
+    },
+    "datasheets/ecb-2026-11-23.pdf": {
+      "bytes": 4729,
+      "sha256": "69966dc6ff868b03926dcc6d6eb8759155c765d3960b91e7089639e73ff5fd49"
+    },
+    "datasheets/ecb-2026-11-23.txt": {
+      "bytes": 946,
+      "sha256": "b02fb82c26830aeeeb4a5a47c500b0f072d794ca844725f654317a06bfdf977d"
     },
     "datasheets/meanwell-gst90a.pdf": {
       "bytes": 987261,
@@ -630,8 +646,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 15777,
-      "sha256": "6d3d0303a148b359a33818bffc40588af28d58ace05004eae7e0ec54e45cb64e"
+      "bytes": 16412,
+      "sha256": "81f3c08448a05f0b2ffad764d05717e05abaedb1f53e35fba12ae82f76841625"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,

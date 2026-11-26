@@ -390,5 +390,19 @@
     "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
     "retrieved_date": "2026-11-26",
     "purpose": "USB-C protection comparison; SLVSFC9C revised May2026; TPS259470ARPWR exact variant, limits and sequencing"
+  },
+  {
+    "path": "datasheets/ecb-2026-11-23.pdf",
+    "publisher": "European Central Bank",
+    "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/11/20261123.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "23November2026 reference USD/EUR/GBP conversion; not payment quote"
+  },
+  {
+    "path": "datasheets/bambu-petg-matte.pdf",
+    "publisher": "Bambu Lab",
+    "url": "https://store.bblcdn.eu/s4/default/9c89daba69434080807ebff4024945fd/PETG_Matte.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "PETGMatte material comparator; density1.37g/cm3; not PETGHF or qualified Ari material"
   }
 ]

@@ -109,3 +109,5 @@ Current CM5 power/control selection: [CM5 carrier update](CM5_POWER_AND_CONTROL.
 26November power update: [compact USB-C review](COMPACT_USB_C_POWER.md) supersedes the large90W brick recommendation. Existing19V passives/protection calculations are conditional research, not a validated USB-C input.
 
 26November input detail: [USB-C input proposal](USB_C_INPUT_PROPOSAL.md). Default PD-controller attachment signaling must not energize full loads; valid20V contract plus detach-safe gating and independent voltage/fault checks are required. TPS259470ARPWR is a smaller protection comparison; previous19V external reverse-FET set is historical, not an additive USB-C BOM.
+
+26November consolidation: [closeout review](../review/STAGE1_CLOSEOUT.md) is the current bounded architecture/cost/gate summary. Passive crossover, acoustic finishing and printed geometry are explicit BOM bundles; SC1752 is a passive-cooler candidate, not proof of fanless operation. Missing Flex revision/clock evidence still blocks interface commitment.

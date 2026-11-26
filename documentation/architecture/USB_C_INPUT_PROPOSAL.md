@@ -62,3 +62,5 @@ The earlier amplifier-filter startup/current screen at19.76V does not cover a20V
 ## Concrete next gates
 
 Resolve the source/drawing archival gaps; compare the exact controller application topology and NVM procedure; qualify receptacle/CC protection and source tolerances; choose the current and inrush limits; include all protection-path losses; then present the charger/cable/behavior choice with coherent prototype costing. Existing audio-clock/privacy gates and the submitted Seeed inquiry remain independent work. No detailed Ari circuit, physical validation or complete cost results from this study.
+
+26November sourcing follow-through: live LCSC C2678061 showed5337STUSB4500QTR atUSD2.8683/1+; C3662799 showed3998TPS259470ARPWR atUSD1.3879/1+. Both MOQ/multiple1. This is separate from TI-direct inventory. The smaller eFuse is now the working USB-C proposal in the architectural BOM; no resistor/transient/current/assembly qualification is implied. A8757 is a costed100W-labelled cable comparison, pending exact5A/e-marker qualification. [Cost ledger](../../reports/costs/stage1-closeout-sources.json).

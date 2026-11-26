@@ -1,0 +1,22 @@
+[
+  {
+    "name": "stusb4500-lcsc",
+    "url": "https://www.lcsc.com/datasheet/C2678061.pdf",
+    "error": "HTTP Error 403: Forbidden"
+  },
+  {
+    "path": "references/datasheets/ecb-2026-11-23.pdf",
+    "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/11/20261123.pdf",
+    "bytes": 4729
+  },
+  {
+    "path": "references/datasheets/bambu-petg-matte.pdf",
+    "url": "https://store.bblcdn.eu/s4/default/9c89daba69434080807ebff4024945fd/PETG_Matte.pdf",
+    "bytes": 2174320
+  },
+  {
+    "name": "cm5-cooler",
+    "url": "https://pip-assets.raspberrypi.com/categories/1211-raspberry-pi-cooler/documents/RP-008184-DS-1-cooler-product-brief.pdf",
+    "error": "HTTP403 Forbidden; web-reviewed only"
+  }
+]

@@ -34,7 +34,7 @@ Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brie
 | MEC-01 | Serviceable PETG prototype, acoustic sealing/isolation, heat/RF and radiator clearance | Discreet rear/underside electronics vents approved 25 November 2026; separate sealed acoustic chamber; aim for fanless cooling subject to testing; no arbitrary PCB/enclosure dimensions fixed |
 | MEC-02 | Accurate drawings and STEP exports for subsequent enclosure design | Manufacturer reference STEP/DXF downloaded; Ari exports belong to Stage 3 after placement |
 | MFG-01 | Documented footprints, assembly-supported parts, sourcing/alternatives and cost | Preliminary architectural BOM only; no full assembly eligibility/stock claim; all final MPN/footprint checks in Stage 2 |
-| MFG-02 | Cost estimates at 1/5/10/100, target below prior £250 where practical | Previous totals withdrawn; costs TBD pending sourced parts/CAD/assembly quote |
+| MFG-02 | Cost estimates at 1/5/10/100, target below prior £250 where practical | Previous totals withdrawn; [sourced coverage](../calculations/STAGE1_COST_COVERAGE.md) now models priced subsets/fees at1/5/10/100; complete delivered totals remainTBD |
 | REV-01 | Editable design and independent professional review before manufacture | Stage gates in decision register; no manufacturing files released in Stage 1 |
 | ENG-01 | Primary sources, Git, honest ERC/DRC, no unapproved installation/spend | Initial milestone committed; raw reference diagnostics retained including violations |
 

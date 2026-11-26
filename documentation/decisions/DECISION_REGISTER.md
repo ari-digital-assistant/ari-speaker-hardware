@@ -50,3 +50,7 @@ Future approvals should name the ADR, choice, date and creator instruction. Pres
 26November2026 power correction: the creator expects a small wall-adapter/cable arrangement and objects to the large90W proposal. Research that product direction autonomously; do not infer approval of65W,30W, USB-C controller, dimmer lighting, lower audio performance or purchases. The original external-certified/no-internal-mains requirement remains compatible with this preference. See [compact USB-C review](../architecture/COMPACT_USB_C_POWER.md).
 
 26November technical follow-through to ADR-004: [USB-C input proposal](../architecture/USB_C_INPUT_PROPOSAL.md) records fixed20V3A/3.25A research profiles, autonomous startup/gating, cable requirements and smaller protection comparison. These remain proposals; no final wattage, reduced performance, circuit approval or spending is recorded.
+
+## 26 November research closeout status
+
+The creator instructed “Finish stage1”. This authorizes completing Stage1 research and consolidation, not inventing missing evidence, approving pending architecture or starting detailed schematics. The [closeout report](../review/STAGE1_CLOSEOUT.md) maps the original research deliverables and separates document completion from creator acceptance and engineering readiness. Complete prototype costing remains unresolved; the [cost coverage](../calculations/STAGE1_COST_COVERAGE.md) supplies reproducible partial figures without restoring arbitrary allowances. No new architectural acceptance is inferred.

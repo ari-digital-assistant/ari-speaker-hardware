@@ -1,0 +1,295 @@
+{
+  "date": "2026-11-26",
+  "status": "supplier_observations_and_calculator_scenarios_not_quotes",
+  "new_component_prices": [
+    {
+      "mpn": "STUSB4500QTR",
+      "supplier": "LCSC",
+      "url": "https://www.lcsc.com/product-detail/C2678061.html",
+      "stock": 5337,
+      "moq": 1,
+      "multiple": 1,
+      "tiers_usd": [
+        [
+          1,
+          2.8683
+        ],
+        [
+          10,
+          2.4337
+        ],
+        [
+          30,
+          2.1611
+        ],
+        [
+          100,
+          1.8836
+        ],
+        [
+          500,
+          1.7563
+        ],
+        [
+          1000,
+          1.7035
+        ]
+      ],
+      "evidence": "Live browser product table"
+    },
+    {
+      "mpn": "TPS259470ARPWR",
+      "supplier": "LCSC",
+      "url": "https://www.lcsc.com/product-detail/C3662799.html",
+      "stock": 3998,
+      "moq": 1,
+      "multiple": 1,
+      "tiers_usd": [
+        [
+          1,
+          1.3879
+        ],
+        [
+          10,
+          1.1566
+        ],
+        [
+          30,
+          1.0294
+        ],
+        [
+          100,
+          0.8856
+        ],
+        [
+          500,
+          0.8212
+        ],
+        [
+          1000,
+          0.7931
+        ]
+      ],
+      "evidence": "Live browser product table; TI-direct availability is a separate observation"
+    },
+    {
+      "mpn": "GRM32ER71E226KE15L",
+      "supplier": "LCSC",
+      "url": "https://www.lcsc.com/product-detail/C21397.html",
+      "stock": 19430,
+      "moq": 5,
+      "multiple": 5,
+      "tiers_usd": [
+        [
+          5,
+          0.3506
+        ],
+        [
+          50,
+          0.2596
+        ],
+        [
+          150,
+          0.215
+        ],
+        [
+          500,
+          0.1753
+        ],
+        [
+          2500,
+          0.1637
+        ],
+        [
+          5000,
+          0.1323
+        ]
+      ],
+      "evidence": "Live browser product table"
+    }
+  ],
+  "fabrication": {
+    "url": "https://cart.jlcpcb.com/quote",
+    "input_only_no_files_uploaded": true,
+    "no_cart_or_order": true,
+    "currency": "USD",
+    "carrier": {
+      "layers": 4,
+      "dimensions_mm": [
+        100,
+        100
+      ],
+      "finish": "ENIG",
+      "quantities_prices": [
+        [
+          5,
+          25.7
+        ],
+        [
+          10,
+          32.9
+        ],
+        [
+          100,
+          176.7
+        ]
+      ]
+    },
+    "daughterboard": {
+      "layers": 2,
+      "dimensions_mm": [
+        60,
+        60
+      ],
+      "finish": "LeadFree HASL",
+      "via": "Tented",
+      "quantities_prices": [
+        [
+          5,
+          5.2
+        ],
+        [
+          10,
+          6.3
+        ],
+        [
+          100,
+          42.7
+        ]
+      ]
+    },
+    "limits": "Planning bounding dimensions only; not Ari outlines or DFM acceptance. Web prices contain displayed offers; no coupon/desktop discount used. 100-carrier normal5-6day price176.70; earlier expedited251.90 and297.10 observations excluded. Earlier daughterboard plugged-via21.77/22.90 observations excluded after switching to tented vias. Shipping estimate destination not established, excluded."
+  },
+  "assembly_tariff": {
+    "url": "https://jlcpcb.com/help/article/pcb-assembly-price",
+    "page_updated": "2026-10-22",
+    "currency": "USD",
+    "economic_setup": 8.18,
+    "economic_stencil": 1.53,
+    "economic_extended_feeder": 3.07,
+    "standard_setup_single_side": 25.56,
+    "standard_stencil_single_side": 8.21,
+    "standard_feeder": 1.53,
+    "smt_per_joint": 0.0016,
+    "manual_per_joint": 0.0164,
+    "hand_labor_per_order": 3.58,
+    "standard_fixture_below30": 16.42,
+    "standard_fixture30to99": 24.63,
+    "standard_fixture100to199": 41.04,
+    "limits": "No Ari BOM/CPL quote or economic-process eligibility; x-ray, attrition, handling, sourcing, shipping and tax additional as applicable. Service minima not yet established for this design."
+  },
+  "external_parts": [
+    {
+      "item": "CM5",
+      "mpn": "CM5104032",
+      "currency": "GBP",
+      "price": 106.06,
+      "tax": "exVAT; add assumed20pct",
+      "date": "2026-11-25",
+      "url": "https://cpc.farnell.com/c/computer-office/computing/pi-computes/prl/results/31",
+      "availability": "Backorder observation retained; not currently buildable stock"
+    },
+    {
+      "item": "Flex",
+      "mpn": "100005504",
+      "currency": "USD",
+      "price": 54.9,
+      "tax": "Shipping/duties at checkout;20pct VAT modelling assumption",
+      "url": "https://www.seeedstudio.com/reSpeaker-Flex-XVF3800-Circular-4-p-6737.html"
+    },
+    {
+      "item": "Woofer",
+      "mpn": "ND105-4",
+      "currency": "EUR",
+      "price": 30.12,
+      "tax": "Displayed ex-tax; use assumed20pct destination VAT instead of adding VAT to21pct-inclusive price",
+      "url": "https://www.soundimports.eu/en/dayton-audio-nd105-4.html",
+      "availability": "Out of stock; expected11December2026 not guaranteed"
+    },
+    {
+      "item": "Tweeter",
+      "mpn": "ND20FA-6",
+      "currency": "EUR",
+      "price": 12.36,
+      "tax": "Displayed ex-tax; assumed20pct VAT",
+      "url": "https://www.soundimports.eu/en/dayton-audio-nd20fa-6.html",
+      "availability": "10+ in-stock indication"
+    },
+    {
+      "item": "Radiator",
+      "mpn": "DMA105-PR",
+      "currency": "EUR",
+      "price": 12.36,
+      "tax": "Displayed ex-tax; assumed20pct VAT",
+      "url": "https://www.soundimports.eu/en/dayton-audio-dma105-pr.html",
+      "availability": "10+ in-stock indication"
+    },
+    {
+      "item": "Charger comparison",
+      "mpn": "A2663",
+      "currency": "GBP",
+      "price": 24.99,
+      "tax": "Displayed UK consumer price assumed VAT included; checkout unverified",
+      "url": "https://www.anker.com/uk/products/a2663",
+      "availability": "No procurement stock verification;65W qualification candidate only"
+    },
+    {
+      "item": "Cable comparison",
+      "mpn": "A8757",
+      "currency": "GBP",
+      "price": 7.99,
+      "tax": "Displayed UK consumer price assumed VAT included; checkout unverified",
+      "url": "https://www.anker.com/uk/products/a8757",
+      "availability": "100W label; exact5A/e-marker behavior/certificate to qualify; no coupon used"
+    },
+    {
+      "item": "Cooler",
+      "mpn": "SC1752",
+      "currency": "GBP",
+      "price": 4.8,
+      "tax": "inclVAT",
+      "url": "https://thepihut.com/products/raspberry-pi-compute-module-5-passive-cooler",
+      "availability": "In-stock indication; enclosure thermal validation absent"
+    },
+    {
+      "item": "Optional antenna comparison",
+      "mpn": "SC0480",
+      "currency": "GBP",
+      "price": 4.8,
+      "tax": "inclVAT",
+      "url": "https://thepihut.com/products/raspberry-pi-compute-module-4-antenna-kit",
+      "availability": "In-stock indication; not additive to onboard-antenna baseline"
+    },
+    {
+      "item": "Enclosure material price comparator",
+      "mpn": "PETG Matte refill Black35101",
+      "currency": "GBP",
+      "price": 12.99,
+      "tax": "VAT included; displayed MSRP/single-roll price comparator",
+      "url": "https://uk.store.bambulab.com/products/petg-matte",
+      "availability": "HF URL redirected toMatte; not HF specification; promo10roll7.79 excluded; refill requires spool"
+    }
+  ],
+  "fx": {
+    "date": "2026-11-23",
+    "url": "https://www.ecb.europa.eu/stats/exchange/eurofxref/shared/pdf/2026/11/20261123.pdf",
+    "usd_per_eur": 1.0939,
+    "gbp_per_eur": 0.83673,
+    "limits": "Reference conversion, not payment rate; fees and FX drift excluded"
+  },
+  "unpriced_required": [
+    "USB-C receptacle, ESD/TVS/fuse and remaining PD power-path/gating parts",
+    "Precision resistors and unlisted decoupling/bulk capacitors",
+    "Revision-specific FPC connectors, extra ribbon and other internal harness/service connectors",
+    "Physical multipole privacy switch, independent red indicator and separate control switches",
+    "Complete passive crossover, driver gaskets and acoustic damping",
+    "Enclosure fasteners/inserts/feet/fabric/knob/diffusers",
+    "Any required clock-support parts after confirmed module interface",
+    "Assembly attrition/x-ray and actual quote conditions",
+    "Supplier shipping, import charges, payment FX, printer electricity and reprints"
+  ],
+  "sourcing_failures": [
+    "Exact Amphenol GSB1C411101DSHR had no LCSC search result; near-matchGSB1CA11101DSHR out-of-stock is not a substitute",
+    "ST primary PDF and schematic retrieval timed out; LCSC mirror403; no local ST-file hash claimed"
+  ]
+}

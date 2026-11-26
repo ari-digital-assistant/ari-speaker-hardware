@@ -1,10 +1,10 @@
 # Ari Speaker hardware
 
-**Stage 1 review in progress. ReSpeaker Flex component choice, rear power-button behavior, mono output and CM5 component choice approved; other major choices remain pending.**
+**Stage 1 consolidated for review; acceptance remains open. Exact Flex interface evidence, complete prototype costing and remaining architecture approvals are unresolved. Stage 2 has not started.**
 
 A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. No Ari schematic, PCB layout or manufacturing release exists yet. Independent electronics review and physical validation remain mandatory.
 
-Start with the [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md). It gives the recommendation, budget, technical blockers and the decisions needed before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
+Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md). It links the recommendation, cost limitations and gates before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
 
 ## Engineering documents
 
@@ -15,7 +15,7 @@ Start with the [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PA
 | [Audio and privacy](documentation/architecture/AUDIO_AND_PRIVACY.md) | Complete proposed music/AEC path, clocking, electrical privacy alternatives and blockers |
 | [Power and acoustics](documentation/calculations/POWER_AUDIO_ACOUSTICS.md) | Reproducible estimates, excursion warning, enclosure study and thermal limits |
 | [Preliminary BOM](documentation/architecture/PRELIMINARY_BOM.csv) | Candidate MPNs, specifications, sources, packages, costs and sourcing limitations |
-| [Cost model](documentation/calculations/COST_ESTIMATE.md) | Quantity 1/5/10/100 estimates, assumptions and exclusions |
+| [Cost model](documentation/calculations/COST_ESTIMATE.md) | Priced coverage at 1/5/10/100, explicit unknowns and fee assumptions |
 | [Decision register](documentation/decisions/DECISION_REGISTER.md) | Proposed choices and approval status |
 | [Risk register](documentation/review/RISK_REGISTER.md) | Engineering risks, owners, mitigations and release gates |
 | [Validation plan](documentation/testing/VALIDATION_PLAN.md) | Bench feasibility work and later bring-up, including equipment needs |
