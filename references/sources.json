@@ -383,5 +383,12 @@
     "url": "https://www.ti.com/lit/ds/symlink/txu0101.pdf",
     "retrieved_date": "2026-11-26",
     "purpose": "Powered-off-safe LED data-domain translator candidate"
+  },
+  {
+    "path": "datasheets/tps25947.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps25947.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "USB-C protection comparison; SLVSFC9C revised May2026; TPS259470ARPWR exact variant, limits and sequencing"
   }
 ]

@@ -165,6 +165,14 @@
       "bytes": 47462,
       "sha256": "63041463062e1d741d105fca9b854ebb6bd288ecfd1d2d624cc2b22773fb5e7f"
     },
+    "datasheets/tps25947.pdf": {
+      "bytes": 5316794,
+      "sha256": "8f96de389903091650d4f462dcfad3210071c3ae7093623a7978f34baf8a65b4"
+    },
+    "datasheets/tps25947.txt": {
+      "bytes": 122692,
+      "sha256": "b2ebfecf33524212c9bdda9587670e6d215142d69dfcc83550b3e3fb5f1ee95c"
+    },
     "datasheets/tps2663.pdf": {
       "bytes": 5728602,
       "sha256": "bb61314ace65ed37684bd07f541fc676081d7cf81cb24020e7c5c2065bfe16b2"
@@ -622,8 +630,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 15470,
-      "sha256": "087f9f8c0dc5fd4f707b80f55f40915befa43e348668b46acc71d324d70a5c25"
+      "bytes": 15777,
+      "sha256": "6d3d0303a148b359a33818bffc40588af28d58ace05004eae7e0ec54e45cb64e"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,

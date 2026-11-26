@@ -1,0 +1,13 @@
+19V/3A, 20W continuous audio: 48.76W source / 2.566A; with chosen margin 58.51W
+19V/3A, 25W continuous audio: 54.77W source / 2.883A; with chosen margin 65.73W
+19V/3A, 30W continuous audio: 60.83W source / 3.202A; with chosen margin 73.00W
+19V/3.25A, 20W continuous audio: 48.76W source / 2.566A; with chosen margin 58.51W
+19V/3.25A, 25W continuous audio: 54.77W source / 2.883A; with chosen margin 65.73W
+19V/3.25A, 30W continuous audio: 60.83W source / 3.202A; with chosen margin 73.00W
+20V/3A, 20W continuous audio: 48.62W source / 2.431A; with chosen margin 58.35W
+20V/3A, 25W continuous audio: 54.61W source / 2.730A; with chosen margin 65.53W
+20V/3A, 30W continuous audio: 60.63W source / 3.031A; with chosen margin 72.75W
+20V/3.25A, 20W continuous audio: 48.62W source / 2.431A; with chosen margin 58.35W
+20V/3.25A, 25W continuous audio: 54.61W source / 2.730A; with chosen margin 65.53W
+20V/3.25A, 30W continuous audio: 60.63W source / 3.031A; with chosen margin 72.75W
+PASS: 3 arithmetic checks; conditional estimates only

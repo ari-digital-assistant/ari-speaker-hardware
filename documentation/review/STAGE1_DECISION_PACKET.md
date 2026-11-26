@@ -67,3 +67,5 @@ Further continuation: [auxiliary power/amplifier domains](../architecture/AUXILI
 The26November [LED-ring selection](../architecture/LED_RING_SELECTION.md) adds current-variant and powered-off-safe-buffer candidates, five passing timing/allocation screens, a dated live price table and documented V1.4-versus-URL revision evidence. The converter's4.7µH inductor also moves to a stocked Bourns candidate. These are reversible research selections, not creator approval or physical validation. Complete prototype cost remains pending the unresolved parts, landed sourcing and fabrication/assembly evidence.
 
 Power recommendation reopened26November: the [compact USB-C review](../architecture/COMPACT_USB_C_POWER.md) supersedes the unchanged90W approval question. The creator objection is product steering, not approval of a replacement rating or reduced music/lighting capability.
+
+26November USB-C detail: [input proposal](../architecture/USB_C_INPUT_PROPOSAL.md) adds controller/disconnect behavior, protection comparison and loss-aware sizing. Compact format is feasible as a direction;60/65W sufficiency and exact input circuit remain unproven.

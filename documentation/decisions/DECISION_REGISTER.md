@@ -48,3 +48,5 @@ The creator approved sending the prepared Seeed technical inquiry with “yes fi
 Future approvals should name the ADR, choice, date and creator instruction. Preserve disagreements and technical blockers; do not mark an ADR accepted merely because a commit exists.
 
 26November2026 power correction: the creator expects a small wall-adapter/cable arrangement and objects to the large90W proposal. Research that product direction autonomously; do not infer approval of65W,30W, USB-C controller, dimmer lighting, lower audio performance or purchases. The original external-certified/no-internal-mains requirement remains compatible with this preference. See [compact USB-C review](../architecture/COMPACT_USB_C_POWER.md).
+
+26November technical follow-through to ADR-004: [USB-C input proposal](../architecture/USB_C_INPUT_PROPOSAL.md) records fixed20V3A/3.25A research profiles, autonomous startup/gating, cable requirements and smaller protection comparison. These remain proposals; no final wattage, reduced performance, circuit approval or spending is recorded.

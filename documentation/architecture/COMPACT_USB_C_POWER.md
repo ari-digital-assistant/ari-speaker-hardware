@@ -40,3 +40,5 @@ Before a USB-C design is committed:
 5. Preserve microphone hardware privacy, all audible-source AEC reference coverage, normal shutdown and the approved automatic restoration behavior.
 
 A final wattage, connector, input circuit and complete cost remain open. Compact wall format is the direction now being researched; the unapproved90W desktop adapter is not the current default and its£54.94 observation must not be charged into a new baseline total.
+
+Further work: [USB-C input proposal](USB_C_INPUT_PROPOSAL.md) records controller gating behavior, the TPS259470ARPWR comparison and cable/protection-loss calculations. It does not establish a final rating.

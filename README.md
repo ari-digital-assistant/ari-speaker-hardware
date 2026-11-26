@@ -61,3 +61,5 @@ Power support selection now includes a [component study](documentation/calculati
 26November selection update: stocked Bourns inductors replace the earlier converter/amplifier candidates. The [current LED-ring proposal](documentation/architecture/LED_RING_SELECTION.md) selects WS2812B-2020-V6 plus TXU0101DCKR, with manufacturer-table timing calculations and live supplier evidence. These do not establish a complete prototype cost or physical validation.
 
 Current power direction: [compact wall-adapter/USB-C review](documentation/architecture/COMPACT_USB_C_POWER.md). The90W request was not approved; no replacement rating or performance reduction is approved.
+
+[USB-C input proposal](documentation/architecture/USB_C_INPUT_PROPOSAL.md): autonomous negotiation, detach-safe gating, smaller protection comparison, cable requirements and loss-aware sizing. No replacement rating approved.
