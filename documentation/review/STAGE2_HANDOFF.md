@@ -1,6 +1,6 @@
 # Stage 2 handoff from accepted research
 
-26 November 2026. **Stage 1 complete and creator-accepted with alternatives. Stage 2 — schematic design is next and has not started.** This handoff records the accepted research framework and the checks required when implementing it. It does not claim physical validation or a complete prototype price.
+26 November 2026. **Stage 1 complete and creator-accepted with alternatives. Stage 2 — schematic design was explicitly authorized on 26 November 2026 and is in progress; see the [current draft review](../stage2/SCHEMATIC_REVIEW.md).** This handoff records the accepted research framework and the checks required when implementing it. It does not claim physical validation or a complete prototype price.
 
 ## Audio routes
 

@@ -1,0 +1,381 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-26T10:09:00",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_CFG_SCL'",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 109.22
+                            },
+                            "uuid": "309b11ff-877b-5cb3-9451-e95ea9fabbf1"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_CFG_SDA'",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 111.76
+                            },
+                            "uuid": "13d5a810-f680-5bdf-ab30-0313af4e9f90"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_ALERT_N'",
+                            "pos": {
+                                "x": 68.58,
+                                "y": 114.3
+                            },
+                            "uuid": "887f93ea-b395-5d7b-93f0-9c147f7ab41f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_VBUS_EN_N'",
+                            "pos": {
+                                "x": 109.22,
+                                "y": 93.98
+                            },
+                            "uuid": "48f41fea-ad44-5746-9446-98cb04e898d7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_OK3_N'",
+                            "pos": {
+                                "x": 109.22,
+                                "y": 101.6
+                            },
+                            "uuid": "1c66e4f2-1c40-50cb-869d-0da9834dd848"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_DISCH'",
+                            "pos": {
+                                "x": 109.22,
+                                "y": 104.14
+                            },
+                            "uuid": "734e5bff-0452-51f7-ae39-2753d95e9faa"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'PD_ATTACH_N'",
+                            "pos": {
+                                "x": 109.22,
+                                "y": 114.3
+                            },
+                            "uuid": "4c671278-f78c-5620-a928-f6e9e178e7a0"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'EFUSE_FAULT'",
+                            "pos": {
+                                "x": 281.94,
+                                "y": 104.14
+                            },
+                            "uuid": "fbea94e7-165c-5f01-b7a4-5c82623706ff"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                }
+            ]
+        },
+        {
+            "path": "/01_CM5/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/b2954e45-8f97-5cc8-9da7-d89e772bc6de",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U101 Pin 77 [+5v_(Input), Power input, Line]",
+                            "pos": {
+                                "x": 123.19,
+                                "y": 165.1
+                            },
+                            "uuid": "3a200583-5618-5ede-8487-4f6f2c94a803"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/02_5V_Converter/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/abe908e3-cb5a-58d0-a199-9daa1358e4dd",
+            "violations": []
+        },
+        {
+            "path": "/03_Domains/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/95c12864-1b5f-5f1a-a14a-fae10d6e2661",
+            "violations": [
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U301 Pin 7 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 78.74
+                            },
+                            "uuid": "da8cca6a-4c67-5c8f-bbe1-94e24fbfd8ba"
+                        },
+                        {
+                            "description": "Symbol U301 Pin 8 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 81.28
+                            },
+                            "uuid": "74da433b-bdb9-5833-b7b7-81e795c2b172"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/04_Audio_Domains/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/8bf57985-3795-526a-96ba-96dbdda6f418",
+            "violations": []
+        },
+        {
+            "path": "/05_Digital_Amplifier/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/eaab0ec3-5ae9-579f-a4b5-1d2685bb1ecf",
+            "violations": [
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U501 Pin 23 [OUT_A-, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 91.44
+                            },
+                            "uuid": "a5e4e346-d984-5fc6-ab28-95fcedde1c3a"
+                        },
+                        {
+                            "description": "Symbol U501 Pin 26 [OUT_A+, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 86.36
+                            },
+                            "uuid": "646d63c8-a3a2-556d-ab6f-c2bb525cc5ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U501 Pin 17 [OUT_B+, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 101.6
+                            },
+                            "uuid": "144752bb-405b-5d39-971f-de63f2d55ba7"
+                        },
+                        {
+                            "description": "Symbol U501 Pin 20 [OUT_B-, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 106.68
+                            },
+                            "uuid": "fa4e2177-b203-5290-a06b-fa7123a35d66"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/06_Controls_Lighting/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a",
+            "violations": []
+        },
+        {
+            "path": "/07_LED_Ring/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/1957a3f9-1657-5b89-bc5c-402ec404c3ab",
+            "violations": [
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol D701 Pin 2 [GND, Power input, Line]",
+                            "pos": {
+                                "x": 33.02,
+                                "y": 67.31
+                            },
+                            "uuid": "807a806d-e766-5394-80ca-4096dcf2c2af"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        },
+        {
+            "path": "/08_Privacy/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/9bdd34d0-c851-51d3-af32-70a9d94afb88",
+            "violations": []
+        },
+        {
+            "path": "/09_Privacy_Power/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/719610e2-2d36-509d-a096-dd115315b3e9",
+            "violations": [
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U901 Pin 6 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 73.66
+                            },
+                            "uuid": "91afeec0-1b7b-5540-95d3-b9359d71b966"
+                        },
+                        {
+                            "description": "Symbol U902 Pin 6 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 73.66
+                            },
+                            "uuid": "6cd115f1-f54b-5b59-ad92-ed65e67aeb9a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/10_USB_C_Power/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/1f35c3ae-fe7d-5676-a89a-b7d8bf12b47c",
+            "violations": [
+                {
+                    "description": "Input pin not driven by any Output pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1001 Pin 7 [SCL, Input, Line]",
+                            "pos": {
+                                "x": 73.66,
+                                "y": 109.22
+                            },
+                            "uuid": "2555e759-92e1-5909-8284-bdb7b4ec1534"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1001 Pin 24 [VDD, Power input, Line]",
+                            "pos": {
+                                "x": 86.36,
+                                "y": 78.74
+                            },
+                            "uuid": "33b5c894-6ff8-5a30-889d-272f0be7e0a8"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                },
+                {
+                    "description": "Input Power pin not driven by any Output Power pins",
+                    "items": [
+                        {
+                            "description": "Symbol U1002 Pin 5 [IN, Power input, Line]",
+                            "pos": {
+                                "x": 287.02,
+                                "y": 106.68
+                            },
+                            "uuid": "8db2cb66-f97a-5db7-9e0b-4c9bafc5353e"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "power_pin_not_driven"
+                }
+            ]
+        }
+    ],
+    "source": "Ari-Speaker.kicad_sch"
+}

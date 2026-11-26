@@ -1,0 +1,1141 @@
+(kicad_symbol_lib
+  (version 20241209)
+  (generator kicad_symbol_editor)
+  (symbol "TPS56838RPAR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TPS56838RPAR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps56837.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" "TI SLVSGM3B table4-1; exactRPA footprint stillTBD"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TPS56838RPAR_0_1"
+      (rectangle
+        (start -10.16 7.62)
+        (end 10.16 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS56838RPAR_1_1"
+      (pin input line
+        (at -15.24 5.08 0)
+        (length 5.08)
+        (name "EN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "FB"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "AGND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin open_collector line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "PG"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin output line
+        (at -15.24 -5.08 0)
+        (length 5.08)
+        (name "SS"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_out line
+        (at 15.24 5.08 180)
+        (length 5.08)
+        (name "SW"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "6"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "BOOT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "7"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "VIN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "8"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 -2.54 180)
+        (length 5.08)
+        (name "PGND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "9"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at 15.24 -5.08 180)
+        (length 5.08)
+        (name "MODE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "10"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "TPS7A2033PDBVR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TPS7A2033PDBVR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps7a20.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TPS7A2033PDBVR_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS7A2033PDBVR_1_1"
+      (pin power_in line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "IN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "EN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin no_connect line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "NC"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_out line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "OUT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "TPS22975DSGR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TPS22975DSGR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps22975.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TPS22975DSGR_0_1"
+      (rectangle
+        (start -10.16 7.62)
+        (end 10.16 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS22975DSGR_1_1"
+      (pin power_in line
+        (at -15.24 5.08 0)
+        (length 5.08)
+        (name "VIN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "VIN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "ON"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "VBIAS"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 -5.08 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 15.24 5.08 180)
+        (length 5.08)
+        (name "CT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "6"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_out line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "7"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_out line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "VOUT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "8"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 -2.54 180)
+        (length 5.08)
+        (name "EP"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "9"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "TXU0104PWR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TXU0104PWR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" "Package_SO:TSSOP-14_4.4x5mm_P0.65mm"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/txu0104.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TXU0104PWR_0_1"
+      (rectangle
+        (start -10.16 10.16)
+        (end 10.16 -10.16)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TXU0104PWR_1_1"
+      (pin power_in line
+        (at -15.24 7.62 0)
+        (length 5.08)
+        (name "VCCA"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 5.08 0)
+        (length 5.08)
+        (name "A1"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "A2"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "A3"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "A4"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin no_connect line
+        (at -15.24 -5.079999999999999 0)
+        (length 5.08)
+        (name "NC"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "6"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 -7.62 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "7"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at 15.24 7.62 180)
+        (length 5.08)
+        (name "OE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "8"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin no_connect line
+        (at 15.24 5.08 180)
+        (length 5.08)
+        (name "NC"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "9"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin output line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "B4Y"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "10"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin output line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "B3Y"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "11"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin output line
+        (at 15.24 -2.54 180)
+        (length 5.08)
+        (name "B2Y"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "12"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin output line
+        (at 15.24 -5.079999999999999 180)
+        (length 5.08)
+        (name "B1Y"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "13"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 -7.62 180)
+        (length 5.08)
+        (name "VCCB"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "14"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "TXU0101DCKR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TXU0101DCKR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/txu0101.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TXU0101DCKR_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TXU0101DCKR_1_1"
+      (pin power_in line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "VCCA"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "A"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin output line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "BY"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "OE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 -2.54 180)
+        (length 5.08)
+        (name "VCCB"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "6"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "WS2812B_2020_V6"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "WS2812B_2020_V6"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" "WorldsemiV1.4 page2 visually verified:1DO2GND3DI4VDD; footprint stillTBD"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "WS2812B_2020_V6_0_1"
+      (rectangle
+        (start -10.16 3.81)
+        (end 10.16 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "WS2812B_2020_V6_1_1"
+      (pin output line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "DOUT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "DIN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 -1.27 180)
+        (length 5.08)
+        (name "VDD"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "Physical_4PDT_Functional"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "Physical_4PDT_Functional"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" "Ganged break-before-make required; semantic terminals are NOT physical pin numbers"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "Physical_4PDT_Functional_0_1"
+      (rectangle
+        (start -25.4 8.89)
+        (end 25.4 -8.89)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "Physical_4PDT_Functional_1_1"
+      (pin passive line
+        (at -30.479999999999997 6.35 0)
+        (length 5.08)
+        (name "PWR_COM"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "PWR_COM"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at -30.479999999999997 3.8099999999999996 0)
+        (length 5.08)
+        (name "PWR_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "PWR_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at -30.479999999999997 1.2699999999999996 0)
+        (length 5.08)
+        (name "PWR_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "PWR_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at -30.479999999999997 -1.2700000000000005 0)
+        (length 5.08)
+        (name "ISO_COM"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "ISO_COM"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at -30.479999999999997 -3.8100000000000005 0)
+        (length 5.08)
+        (name "ISO_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "ISO_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at -30.479999999999997 -6.35 0)
+        (length 5.08)
+        (name "ISO_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "ISO_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 30.479999999999997 6.35 180)
+        (length 5.08)
+        (name "LED_COM"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "LED_COM"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 30.479999999999997 3.8099999999999996 180)
+        (length 5.08)
+        (name "LED_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "LED_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 30.479999999999997 1.2699999999999996 180)
+        (length 5.08)
+        (name "LED_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "LED_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 30.479999999999997 -1.2700000000000005 180)
+        (length 5.08)
+        (name "SENSE_COM"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "SENSE_COM"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 30.479999999999997 -3.8100000000000005 180)
+        (length 5.08)
+        (name "SENSE_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "SENSE_LIVE"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 30.479999999999997 -6.35 180)
+        (length 5.08)
+        (name "SENSE_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "SENSE_MUTE"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "TPS259470ARPWR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TPS259470ARPWR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" ""
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps25947.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" "SLVSFC9C table5-1; exactHotRod footprintTBD"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TPS259470ARPWR_0_1"
+      (rectangle
+        (start -10.16 7.62)
+        (end 10.16 -7.62)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS259470ARPWR_1_1"
+      (pin input line
+        (at -15.24 5.08 0)
+        (length 5.08)
+        (name "EN_UVLO"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "OVLO"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin open_collector line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "AUXOFF"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin open_collector line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "FAULT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 -5.08 0)
+        (length 5.08)
+        (name "IN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_out line
+        (at 15.24 5.08 180)
+        (length 5.08)
+        (name "OUT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "6"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "DVDT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "7"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "8"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 15.24 -2.54 180)
+        (length 5.08)
+        (name "ILM"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "9"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at 15.24 -5.08 180)
+        (length 5.08)
+        (name "ITIMER"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "10"
+          (effects
+            (font
+              (size 1.0 1.0))))))))

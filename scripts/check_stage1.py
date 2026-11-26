@@ -74,8 +74,9 @@ def main():
     check('PDF/STEP file signatures', (ROOT / 'reports/tooling/reference-cm4io-schematic.pdf').read_bytes().startswith(b'%PDF-') and
           (ROOT / 'reports/tooling/reference-cm4io-board-only.step').read_bytes().startswith(b'ISO-10303-21;'),
           'Basic file identity only; no claim of geometric/electrical correctness')
-    check('Stage 1 scope retained', not list((ROOT / 'hardware').rglob('*.kicad_sch')) and not list((ROOT / 'hardware').rglob('*.kicad_pcb')),
-          'No unapproved Ari schematic/PCB created')
+    stage_status = json.loads((ROOT / 'reports/stage1/exit-status.json').read_text())
+    check('Current authorized design scope', (stage_status.get('stage2_authorized') or not list((ROOT / 'hardware').rglob('*.kicad_sch'))) and not list((ROOT / 'hardware').rglob('*.kicad_pcb')),
+          'Stage2 schematics explicitly authorized26November2026; no Ari PCB/routing created')
     proc = subprocess.run([sys.executable, str(ROOT / 'scripts/reference_inventory.py')], cwd=ROOT, text=True, capture_output=True)
     check('Reference integrity', proc.returncode == 0, (proc.stdout + proc.stderr).strip())
     run_date = datetime.now(ZoneInfo('Europe/London')).strftime('%d %B %Y')
@@ -84,13 +85,13 @@ def main():
              '| Check | Result | Evidence / limit |', '| --- | --- | --- |']
     for name, success, detail in results:
         lines.append(f'| {name} | {"PASS" if success else "FAIL"} | {detail} |')
-    lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. CM5 wireless / 4GB / 32GB component direction: **creator-approved 25 November 2026**; CM4-based reference circuits and power allocations require CM5 review. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
+    lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. CM5 wireless / 4GB / 32GB component direction: **creator-approved 25 November 2026**; CM4-based reference circuits and power allocations require CM5 review. Ari schematic ERC: **now retained in reports/stage2; not a Stage1 validation result**. No Ari PCB/DRC. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
               'Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.']
     status_path = ROOT / 'reports/stage1/exit-status.json'
     if status_path.exists():
         stage_status = json.loads(status_path.read_text())
         if stage_status.get('stage1_accepted'):
-            lines += ['', 'Creator status update26November2026: **Stage1 requirements/research complete and accepted with primary/fallback alternatives**. Stage2 is next, not started. Exact circuit/performance/privacy checks and complete cost remain open; acceptance is not a hardware test result. See `../documentation/review/STAGE2_HANDOFF.md`.']
+            lines += ['', 'Creator status update26November2026: **Stage1 requirements/research complete and accepted with primary/fallback alternatives**. Stage2 schematic work is explicitly authorized and in progress; see the Stage2 review. Exact circuit/performance/privacy checks and complete cost remain open; acceptance is not a hardware test result. See `../documentation/review/STAGE2_HANDOFF.md`.']
     (ROOT / 'reports/STAGE1_CHECKS.md').write_text('\n'.join(lines) + '\n')
     for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail.rstrip())
     if failures: raise SystemExit(1)

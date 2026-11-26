@@ -3,7 +3,7 @@
 ## Scope and authority
 
 - Read `documentation/requirements/ORIGINAL_BRIEF.md` and the current `README.md` before engineering work.
-- Current authorized scope: Stage 1 research, calculations, repository setup, and architecture proposals. Detailed Ari schematics, routing and manufacturing release require the creator's approval of the significant architectural decisions.
+- Current authorized scope: Stage 1 is complete and creator-accepted. On 26 November 2026 the creator authorized Stage 2 schematic design with “Do it. In the mean time, if they reply, I'll paste any reply I get”. Continue editable schematics, calculations, reference checks and review artifacts within the accepted framework. Material architectural changes still require a concrete creator decision; PCB routing and manufacturing release are not authorized by this instruction.
 - Preserve the distinction between a proposal, a documented manufacturer fact, a calculated estimate, an observed tool result, and physical validation. Record the evidence and date.
 - This is an engineering prototype pending independent professional electronics review and physical testing. ERC/DRC success is not electrical, acoustic, safety or regulatory validation.
 

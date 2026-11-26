@@ -1,6 +1,6 @@
 # Stage 1 — consolidated decision packet
 
-26 November 2026. **Stage 1 complete and creator-accepted26November2026 with primary/fallback alternatives; Stage 2 is next and has not started.** Read the [closeout review](STAGE1_CLOSEOUT.md) for the deliverable audit, consolidated proposal, cost evidence and the exact remaining gates. The earlier incremental packet is preserved in Git history; its outdated CM4/Hirose and large-brick assumptions are not the current recommendation.
+26 November 2026. **Stage 1 complete and creator-accepted26November2026 with primary/fallback alternatives; Stage 2 schematic design is now explicitly authorized and in progress; see the [draft review](../stage2/SCHEMATIC_REVIEW.md).** Read the [closeout review](STAGE1_CLOSEOUT.md) for the deliverable audit, consolidated proposal, cost evidence and the exact remaining gates. The earlier incremental packet is preserved in Git history; its outdated CM4/Hirose and large-brick assumptions are not the current recommendation.
 
 | Area | Current position |
 | --- | --- |

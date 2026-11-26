@@ -41,7 +41,7 @@ The creator approved sending the prepared Seeed technical inquiry with “yes fi
 
 ## Stage gates
 
-- **Stage 1 → Stage 2:** Stage1 research accepted26November with digital and USB/analogue alternatives and a physical microphone interposer. Carry verification into the [Stage2 handoff](../review/STAGE2_HANDOFF.md); confirm exact electrical facts before committing affected wiring. Complete costing remains owed. Stage2 has not started.
+- **Stage 1 → Stage 2:** Stage1 research accepted26November with digital and USB/analogue alternatives and a physical microphone interposer. Carry verification into the [Stage2 handoff](../review/STAGE2_HANDOFF.md); confirm exact electrical facts before committing affected wiring. Complete costing remains owed. Stage2 was explicitly authorized on26November2026 and is in progress.
 - **Stage 2 → Stage 3:** pin-verified hierarchical schematic, calculations, documented ERC results and reviewed schematic PDF; creator/reviewer acceptance before routing per brief.
 - **Stage 3 → Stage 4:** visually reviewed layout/layers, current stack-up/impedance rules, DRC results with each exception justified, complete 3D/mechanical checks.
 - **Stage 4 → manufacture:** independent engineer review package and release approval; verified BOM/CPL/rotation and source stock; explicit separate approval to place orders/incur costs. Never treat an export as approval.
@@ -62,3 +62,7 @@ The creator instructed “Finish stage1”. This authorizes completing Stage1 re
 After discussion of the built-in10W amplifier, physical microphone-ribbon interposer and the Flex headphone-output/external-amplifier alternative, the creator said: “In which case, I think the pendinjg questions from stage 1 have been suitable answered, with various alternativeis”. Record Stage1 as complete and accepted on that basis. This supersedes the earlier research-stage not-ready disposition; it is not an assertion that the unanswered support inquiry has been answered.
 
 Accepted research approaches: retain the shared digital audio/reference route; retain USB through Flex's headphone output into a stronger analogue-input amplifier as a fallback; use a physically controlled power/signal interposer between core and microphone board. Exact branch selection, 48kHz/music/AEC performance, connector orientation, backfeed and power restoration remain implementation/validation tasks. No decision to rely solely on10W, change the target sound, accept65W as proven sufficient, approve a complete price or incur costs is recorded. No repeated signoff of Stage1 is needed.
+
+## Creator authorization of Stage 2 —26November2026
+
+The creator instructed: “Do it. In the mean time, if they reply, I'll paste any reply I get”. This authorizes starting editable schematic design within the accepted framework while the Seeed reply remains pending. No repeated Stage1 approval is required. This is not approval of an unresolved circuit, a final power rating, PCB routing, manufacturing or spending. Current artifacts and holds: [Stage2 review](../stage2/SCHEMATIC_REVIEW.md).

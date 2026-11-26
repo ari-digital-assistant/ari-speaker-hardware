@@ -1,6 +1,6 @@
 # Stage 1 closeout review
 
-26 November 2026. **Stage 1 complete and creator-accepted with researched alternatives. Stage 2 is next and has not started.**
+26 November 2026. **Stage 1 complete and creator-accepted with researched alternatives. Stage 2 schematic design is now explicitly authorized and in progress; see the [draft review](../stage2/SCHEMATIC_REVIEW.md).**
 
 The creator subsequently stated: “In which case, I think the pendinjg questions from stage 1 have been suitable answered, with various alternativeis”. This accepts the research-stage resolution through primary/fallback approaches. The earlier not-ready audit is retained as historical evidence; unresolved implementation checks now follow the [Stage 2 handoff](STAGE2_HANDOFF.md). Complete prototype costing remains an outstanding obligation, not an approved price or an item silently priced at zero. The creator requested completion of Stage 1. This report replaces repeated incremental milestone summaries with one bounded review of what exists, what is recommended and what genuinely remains unresolved. It does not label unresolved electrical, acoustic, privacy or cost verification as passed.
 

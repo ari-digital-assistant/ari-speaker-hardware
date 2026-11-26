@@ -1,5 +1,5 @@
 # control-board
 
-Planned scope: Encoder, buttons and dial LED ring.
+Controls and the24LED ring are drawn on sheets06/07 of `../mainboard/Ari-Speaker.kicad_sch`. Physical board split, interconnect footprints and placement remain to determine.
 
-Stage 1 only. No Ari schematic/layout/library is created or approved yet. See `../../documentation/review/STAGE1_DECISION_PACKET.md` and the repository AGENTS.md. Manufacturer reference files remain under `../../references/`.
+See the [Stage2 review](../../documentation/stage2/SCHEMATIC_REVIEW.md). Draft only; no routing, manufacturing approval or physical validation.

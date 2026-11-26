@@ -404,5 +404,21 @@
     "url": "https://store.bblcdn.eu/s4/default/9c89daba69434080807ebff4024945fd/PETG_Matte.pdf",
     "retrieved_date": "2026-11-26",
     "purpose": "PETGMatte material comparator; density1.37g/cm3; not PETGHF or qualified Ari material"
+  },
+  {
+    "path": "datasheets/lm66100.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/lm66100.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "Stage2 reverse blocking / hardware control pin and power-domain review",
+    "sha256": "83c17370a97b85ecebe20605da0b955d4ff6f9a474e9692b611a6685d7ad0f00"
+  },
+  {
+    "path": "datasheets/sn74lvc1g04.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "Stage2 reverse blocking / hardware control pin and power-domain review",
+    "sha256": "c28f9d8af54478823d2eb6f8eb2f9f6b691ee4f9f8beef8aac8f987f3110a79d"
   }
 ]

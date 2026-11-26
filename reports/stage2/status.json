@@ -1,0 +1,23 @@
+{
+  "date": "2026-11-26",
+  "stage1_complete": true,
+  "stage1_accepted": true,
+  "stage2_authorized": true,
+  "stage2_complete": false,
+  "stage2_status": "in_progress_first_editable_draft",
+  "stage3_authorized": false,
+  "buildable": false,
+  "physical_tests_performed": false,
+  "report": "documentation/stage2/SCHEMATIC_REVIEW.md",
+  "latest_check_directory": "reports/stage2/checks/20261126T101131615274",
+  "open_work": [
+    "USB-C contract-gated entry, protection and NVM",
+    "Flex clock/pad/domain verification or accepted analogue fallback",
+    "Qualified physical privacy switch/FPC parts and all-path testing",
+    "Exact passive/connector/footprint and decoupling review",
+    "DSP/PBTL startup/fault/rail sequencing",
+    "Driver crossover/load and mechanical/thermal/RF constraints",
+    "Complete prototype cost",
+    "Independent schematic review and routing approval"
+  ]
+}

@@ -89,6 +89,14 @@
       "bytes": 946,
       "sha256": "b02fb82c26830aeeeb4a5a47c500b0f072d794ca844725f654317a06bfdf977d"
     },
+    "datasheets/lm66100.pdf": {
+      "bytes": 2105188,
+      "sha256": "83c17370a97b85ecebe20605da0b955d4ff6f9a474e9692b611a6685d7ad0f00"
+    },
+    "datasheets/lm66100.txt": {
+      "bytes": 32881,
+      "sha256": "f0b1195e247e3ad48068d7c87b13fbaff2fd99fd17a2cf25564cf67fef7b8ad1"
+    },
     "datasheets/meanwell-gst90a.pdf": {
       "bytes": 987261,
       "sha256": "572ee01314f71e280303f86f11da3faadcfa44580701c527e9a16b3e8f35dc59"
@@ -140,6 +148,14 @@
     "datasheets/sn74ahct125.txt": {
       "bytes": 46397,
       "sha256": "88acd3ff90d4283b38c3da84a49e4e3407757cff32528c83244bccc5c5bfa382"
+    },
+    "datasheets/sn74lvc1g04.pdf": {
+      "bytes": 2749639,
+      "sha256": "c28f9d8af54478823d2eb6f8eb2f9f6b691ee4f9f8beef8aac8f987f3110a79d"
+    },
+    "datasheets/sn74lvc1g04.txt": {
+      "bytes": 57297,
+      "sha256": "a49d49181727b3823e974e0400e1db965715398d66567b32fa767f87366a4821"
     },
     "datasheets/sn74lvc1g17.pdf": {
       "bytes": 3016272,
@@ -646,8 +662,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 16412,
-      "sha256": "81f3c08448a05f0b2ffad764d05717e05abaedb1f53e35fba12ae82f76841625"
+      "bytes": 17122,
+      "sha256": "d014d48b865bd9cc8b4db4b44647583c2bde7ff6335350ae220583b59418d2dc"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,

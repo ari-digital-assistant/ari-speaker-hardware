@@ -1,10 +1,12 @@
 # Ari Speaker hardware
 
-**Stage 1 — requirements and research: complete and creator-accepted on 26 November 2026, with primary and fallback approaches recorded. Stage 2 — schematic design: next, not started. Detailed verification and complete prototype costing remain open work.**
+**Stage 1 — requirements and research: complete and creator-accepted on 26 November 2026, with primary and fallback approaches recorded. Stage 2 — schematic design: authorized and in progress. Detailed verification and complete prototype costing remain open work.**
 
-A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. No Ari schematic, PCB layout or manufacturing release exists yet. Independent electronics review and physical validation remain mandatory.
+A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. An editable 11-sheet Ari schematic draft now exists; its USB-C input and Flex interfaces have explicit unresolved holds. No PCB layout or manufacturing release exists. Independent electronics review and physical validation remain mandatory.
 
 Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md) links the recommendation, cost limitations and gates before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
+
+Open the [Stage 2 draft review](documentation/stage2/SCHEMATIC_REVIEW.md) for the current KiCad project, checks, source evidence and unresolved work.
 
 ## Engineering documents
 
@@ -65,3 +67,13 @@ Power support selection now includes a [component study](documentation/calculati
 Current power direction: [compact wall-adapter/USB-C review](documentation/architecture/COMPACT_USB_C_POWER.md). The90W request was not approved; no replacement rating or performance reduction is approved.
 
 [USB-C input proposal](documentation/architecture/USB_C_INPUT_PROPOSAL.md): autonomous negotiation, detach-safe gating, smaller protection comparison, cable requirements and loss-aware sizing. No replacement rating approved.
+
+## Reproduce the Stage 2 draft
+
+```sh
+python3 scripts/build_stage2_schematic.py
+python3 scripts/run_stage2_checks.py
+python3 scripts/check_stage2_netlist.py
+```
+
+The generator rewrites the editable draft sheets. Preserve manual edits before regenerating. Each KiCad check run is retained separately, including nonzero ERC reports. These are review artifacts, not manufacturing outputs.

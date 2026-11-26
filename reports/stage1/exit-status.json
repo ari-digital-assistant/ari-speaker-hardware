@@ -5,8 +5,8 @@
   "original_stage1_deliverables": 11,
   "stage1_complete": true,
   "stage1_accepted": true,
-  "stage2_authorized": false,
-  "stage2_ready": false,
+  "stage2_authorized": true,
+  "stage2_ready": true,
   "physical_tests_performed": false,
   "outstanding": [
     {
@@ -33,9 +33,9 @@
     {
       "id": "G4",
       "requirement": "Schematic entry",
-      "state": "next_stage_not_started",
-      "evidence": "No detailed Ari CAD; G1/G3 open",
-      "next_action": "Stage2 schematics are next; implement within accepted framework and verify each affected interface before wiring commitment"
+      "state": "stage2_in_progress",
+      "evidence": "Editable hierarchical Ari draft under hardware/mainboard; checks under reports/stage2",
+      "next_action": "Resolve documented schematic holds and qualify interfaces before routing review"
     }
   ],
   "completed_this_turn": [
@@ -46,12 +46,12 @@
     "README,requirements,decisions,risks,cost generator and packet made consistent"
   ],
   "no_actions": [
-    "No Ari schematic or PCB",
     "No purchase/cart saved",
     "No supplier follow-up",
     "No manufacturer upload",
     "No dependency installation",
-    "No remote Git push"
+    "No remote Git push",
+    "No Ari PCB/routing or manufacturing release"
   ],
   "reports": [
     "documentation/review/STAGE1_CLOSEOUT.md",
@@ -59,9 +59,11 @@
     "reports/costs/stage1-cost-coverage.json",
     "reports/stage1/package-check.log"
   ],
-  "stage2_status": "next_not_started; branch-specific detailed-design checks remain",
+  "stage2_status": "in_progress_editable_draft",
   "creator_acceptance": "In which case, I think the pendinjg questions from stage 1 have been suitable answered, with various alternativeis",
   "acceptance_scope": "Research stage accepted with primary/fallback routes; no electrical validation, complete cost, final power rating or spending inferred",
   "handoff": "documentation/review/STAGE2_HANDOFF.md",
-  "stage2_entry_status": "Accepted research handoff; Stage2 not started; confirm exact facts before committing each affected circuit"
+  "stage2_entry_status": "Creator explicitly authorized Stage2 on26November2026; branch-specific wiring holds remain",
+  "stage2_authorization": "Do it. In the mean time, if they reply, I'll paste any reply I get",
+  "stage2_ready_meaning": "Authorized to proceed with schematic work; not electrically validated or ready for routing"
 }

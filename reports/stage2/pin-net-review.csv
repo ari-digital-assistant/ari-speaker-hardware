@@ -1,0 +1,827 @@
+sheet,reference,unit,pin,pin_name,net,source,status
+01_CM5,U101,1,2,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,4,Ethernet_Pair1_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,6,Ethernet_Pair1_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,8,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,10,Ethernet_Pair0_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,12,Ethernet_Pair0_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,14,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,16,FAN_TACHO,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,18,Ethernet_SYNC_OUT(3.3v),NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,20,EEPROM_nWP,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,22,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,24,GPIO26,CM_RAIL_GOOD,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,26,GPIO19,I2S_LRCLK_HOST,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,28,GPIO13,ARI_BUTTON,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,30,GPIO6,ENC_B,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,32,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,34,GPIO5,ENC_A,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,36,ID_SD,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,38,GPIO11,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,40,GPIO9,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,42,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,44,GPIO10,LED_SPI_DATA,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,46,GPIO22,PRIVACY_STATUS_HOST,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,48,GPIO27,AMP_FAULT_HOST,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,50,GPIO17,FACTORY_RESET_BUTTON,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,52,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,54,GPIO4,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,56,GPIO3,HOST_I2C_SCL,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,58,GPIO2,HOST_I2C_SDA,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,60,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,62,SD_CMD,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,64,SD_DAT5,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,66,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,68,SD_DAT4,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,70,SD_DAT7,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,72,SD_DAT6,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,74,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,76,VBAT,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,78,GPIO_VREF(1.8v/3.3v_Input),CM_3V3,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,80,SCL0,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,82,SDA0,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,84,+3.3v_(Output),CM_3V3,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,86,+3.3v_(Output),CM_3V3,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,88,+1.8v_(Output),CM_1V8,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,90,+1.8v_(Output),CM_1V8,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,92,PWR_BUT,PWR_BUT,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,94,CC1,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,96,CC2,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,98,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,100,CAM_GPIO1,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,1,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,3,Ethernet_Pair3_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,5,Ethernet_Pair3_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,7,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,9,Ethernet_Pair2_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,11,Ethernet_Pair2_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,13,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,15,Ethernet_nLED3(3.3v),NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,17,Ethernet_nLED2(3.3v),NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,19,FAN_PWM,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,21,LED_nACT,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,23,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,25,GPIO21,I2S_TX_HOST,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,27,GPIO20,I2S_RX_HOST,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,29,GPIO16,SW_MUTE_BUTTON,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,31,GPIO12,ENC_PUSH,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,33,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,35,ID_SC,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,37,GPIO7,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,39,GPIO8,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,41,GPIO25,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,43,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,45,GPIO24,PERIPH_EN,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,47,GPIO23,AMP_PDN_CMD,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,49,GPIO18,I2S_BCLK_HOST,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,51,GPIO15,UART_RX,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,53,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,55,GPIO14,UART_TX,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,57,SD_CLK,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,59,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,61,SD_DAT3,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,63,SD_DAT0,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,65,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,67,SD_DAT1,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,69,SD_DAT2,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,71,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,73,SD_VDD_Override,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,75,SD_PWR_ON,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,77,+5v_(Input),5V_SYS,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,79,+5v_(Input),5V_SYS,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,81,+5v_(Input),5V_SYS,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,83,+5v_(Input),5V_SYS,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,85,+5v_(Input),5V_SYS,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,87,+5v_(Input),5V_SYS,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,89,WiFi_nDisable,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,91,BT_nDisable,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,93,nRPIBOOT,N_RPIBOOT,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,95,LED_nPWR,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,97,CAM_GPIO0,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,1,99,PMIC_ENABLE,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,102,PCIe_nCLKREQ,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,104,PCIE_nWAKE,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,106,PCIE_PWR_EN,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,108,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,110,PCIe_CLK_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,112,PCIe_CLK_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,114,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,116,PCIe_RX_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,118,PCIe_RX_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,120,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,122,PCIe_TX_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,124,PCIe_TX_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,126,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,128,USB3-0-RX_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,130,USB3-0-RX_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,132,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,134,USB3-0-D_P,FLEX_USB_DP,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,136,USB3-0-D_N,FLEX_USB_DM,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,138,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,140,USB3-0-TX_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,142,USB3-0-TX_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,144,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,146,HDMI1_TX2_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,148,HDMI1_TX2_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,150,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,152,HDMI1_TX1_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,154,HDMI1_TX1_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,156,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,158,HDMI1_TX0_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,160,HDMI1_TX0_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,162,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,164,HDMI1_CLK_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,166,HDMI1_CLK_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,168,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,170,HDMI0_TX2_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,172,HDMI0_TX2_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,174,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,176,HDMI0_TX1_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,178,HDMI0_TX1_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,180,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,182,HDMI0_TX0_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,184,HDMI0_TX0_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,186,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,188,HDMI0_CLK_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,190,HDMI0_CLK_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,192,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,194,MIPI1_D3_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,196,MIPI1_D3_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,198,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,200,HDMI0_SCL,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,101,USB_OTG_ID,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,103,USB2_N,RECOVERY_USB_DM,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,105,USB2_P,RECOVERY_USB_DP,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,107,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,109,PCIe_nRST,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,111,VBUS_EN,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,113,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,115,MIPI0_D0_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,117,MIPI0_D0_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,119,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,121,MIPI0_D1_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,123,MIPI0_D1_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,125,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,127,MIPI0_C_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,129,MIPI0_C_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,131,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,133,MIPI0_D2_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,135,MIPI0_D2_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,137,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,139,MIPI0_D3_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,141,MIPI0_D3_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,143,HDMI1_HOTPLUG,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,145,HDMI1_SDA,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,147,HDMI1_SCL,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,149,HDMI1_CEC,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,151,HDMI0_CEC,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,153,HDMI0_HOTPLUG,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,155,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,157,USB3-1-RX_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,159,USB3-1-RX_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,161,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,163,USB3-1-D_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,165,USB3-1-D_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,167,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,169,USB3-1-TX_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,171,USB3-1-TX_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,173,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,175,MIPI1_D0_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,177,MIPI1_D0_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,179,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,181,MIPI1_D1_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,183,MIPI1_D1_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,185,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,187,MIPI1_C_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,189,MIPI1_C_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,191,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,193,MIPI1_D2_N,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,195,MIPI1_D2_P,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,197,GND,GND,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,U101,2,199,HDMI0_SDA,NC,https://datasheets.raspberrypi.com/cm5/cm5-datasheet.pdf; official CM5IOrev2 reference,official_reference_symbol; selected_connections_review
+01_CM5,C101,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+01_CM5,C101,1,2,,GND,,value_candidate; exact_MPN_TBD
+01_CM5,C102,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+01_CM5,C102,1,2,,GND,,value_candidate; exact_MPN_TBD
+01_CM5,C103,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+01_CM5,C103,1,2,,GND,,value_candidate; exact_MPN_TBD
+01_CM5,C104,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+01_CM5,C104,1,2,,GND,,value_candidate; exact_MPN_TBD
+01_CM5,J101,1,1,Pin_1,GND,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,J101,1,2,Pin_2,UART_TX,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,J101,1,3,Pin_3,UART_RX,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,J101,1,4,Pin_4,CM_3V3,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,J102,1,1,Pin_1,GND,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,J102,1,2,Pin_2,RECOVERY_USB_DM,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,J102,1,3,Pin_3,RECOVERY_USB_DP,,Ari_defined_harness_pin_order; mating_parts_TBD
+01_CM5,SW101,1,1,1,N_RPIBOOT,,functional_switch; exact_MPN_TBD
+01_CM5,SW101,1,2,2,GND,,functional_switch; exact_MPN_TBD
+02_5V_Converter,U201,1,1,EN,BUCK_EN,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,2,FB,BUCK_FB,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,3,AGND,GND,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,4,PG,BUCK_PG,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,5,SS,NC,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,6,SW,BUCK_SW,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,7,BOOT,BUCK_BOOT,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,8,VIN,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,9,PGND,GND,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,U201,1,10,MODE,BUCK_MODE,https://www.ti.com/lit/ds/symlink/tps56837.pdf,pin_table_checked; EN_voltage_review_REQUIRED
+02_5V_Converter,R201,1,1,,HV_PROTECTED,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R201,1,2,,BUCK_EN,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R202,1,1,,BUCK_EN,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R202,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,L201,1,1,1,BUCK_SW,,value_candidate; exact_MPN_TBD
+02_5V_Converter,L201,1,2,2,5V_SYS,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C201,1,1,,BUCK_BOOT,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C201,1,2,,BUCK_SW,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C202,1,1,,HV_PROTECTED,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C202,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C203,1,1,,HV_PROTECTED,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C203,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C204,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C204,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C205,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C205,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R203,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R203,1,2,,BUCK_FB,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R204,1,1,,BUCK_FB,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R204,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C206,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C206,1,2,,BUCK_FB,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R205,1,1,,BUCK_MODE,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R205,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R206,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+02_5V_Converter,R206,1,2,,BUCK_PG,,value_candidate; exact_MPN_TBD
+02_5V_Converter,U202,1,1,IN,5V_SYS,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,SBVS338H_SOT23_pin_table_checked; thermal_review
+02_5V_Converter,U202,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,SBVS338H_SOT23_pin_table_checked; thermal_review
+02_5V_Converter,U202,1,3,EN,5V_SYS,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,SBVS338H_SOT23_pin_table_checked; thermal_review
+02_5V_Converter,U202,1,4,NC,NC,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,SBVS338H_SOT23_pin_table_checked; thermal_review
+02_5V_Converter,U202,1,5,OUT,AMP_3V3_AUX,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,SBVS338H_SOT23_pin_table_checked; thermal_review
+02_5V_Converter,C207,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C207,1,2,,GND,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C208,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+02_5V_Converter,C208,1,2,,GND,,value_candidate; exact_MPN_TBD
+03_Domains,U301,1,1,VIN,5V_SYS,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,2,VIN,5V_SYS,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,3,ON,PERIPH_EN,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,4,VBIAS,5V_SYS,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,5,GND,GND,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,6,CT,PERIPH_CT,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,7,VOUT,5V_PERIPH,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,8,VOUT,5V_PERIPH,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,U301,1,9,EP,GND,https://www.ti.com/lit/ds/symlink/tps22975.pdf,review_draft
+03_Domains,R301,1,1,,PERIPH_EN,,value_candidate; exact_MPN_TBD
+03_Domains,R301,1,2,,GND,,value_candidate; exact_MPN_TBD
+03_Domains,C301,1,1,,PERIPH_CT,,value_candidate; exact_MPN_TBD
+03_Domains,C301,1,2,,GND,,value_candidate; exact_MPN_TBD
+03_Domains,C302,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+03_Domains,C302,1,2,,GND,,value_candidate; exact_MPN_TBD
+03_Domains,U302,1,1,VIN,5V_PERIPH,https://www.ti.com/lit/ds/symlink/lm66100.pdf,SLVSEZ8A_pin_table_checked; load/voltage/inrush_review
+03_Domains,U302,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,SLVSEZ8A_pin_table_checked; load/voltage/inrush_review
+03_Domains,U302,1,3,~{CE},FLEX_5V_PORT,https://www.ti.com/lit/ds/symlink/lm66100.pdf,SLVSEZ8A_pin_table_checked; load/voltage/inrush_review
+03_Domains,U302,1,4,NC,NC,https://www.ti.com/lit/ds/symlink/lm66100.pdf,SLVSEZ8A_pin_table_checked; load/voltage/inrush_review
+03_Domains,U302,1,5,ST,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,SLVSEZ8A_pin_table_checked; load/voltage/inrush_review
+03_Domains,U302,1,6,VOUT,FLEX_5V_PORT,https://www.ti.com/lit/ds/symlink/lm66100.pdf,SLVSEZ8A_pin_table_checked; load/voltage/inrush_review
+03_Domains,J301,1,1,Pin_1,FLEX_5V_PORT,,Ari_defined_harness_pin_order; mating_parts_TBD
+03_Domains,J301,1,2,Pin_2,FLEX_USB_DM,,Ari_defined_harness_pin_order; mating_parts_TBD
+03_Domains,J301,1,3,Pin_3,FLEX_USB_DP,,Ari_defined_harness_pin_order; mating_parts_TBD
+03_Domains,J301,1,4,Pin_4,GND,,Ari_defined_harness_pin_order; mating_parts_TBD
+03_Domains,U303,1,1,~{RESET},CM_RAIL_GOOD,http://www.ti.com/lit/ds/symlink/tps3808.pdf,review_draft
+03_Domains,U303,1,2,GND,GND,http://www.ti.com/lit/ds/symlink/tps3808.pdf,review_draft
+03_Domains,U303,1,3,~{MR},5V_SYS,http://www.ti.com/lit/ds/symlink/tps3808.pdf,review_draft
+03_Domains,U303,1,4,CT,NC,http://www.ti.com/lit/ds/symlink/tps3808.pdf,review_draft
+03_Domains,U303,1,5,SENSE,CM_3V3,http://www.ti.com/lit/ds/symlink/tps3808.pdf,review_draft
+03_Domains,U303,1,6,VDD,5V_SYS,http://www.ti.com/lit/ds/symlink/tps3808.pdf,review_draft
+03_Domains,R302,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+03_Domains,R302,1,2,,CM_RAIL_GOOD,,value_candidate; exact_MPN_TBD
+03_Domains,R303,1,1,,CM_RAIL_GOOD,,value_candidate; exact_MPN_TBD
+03_Domains,R303,1,2,,GND,,value_candidate; exact_MPN_TBD
+03_Domains,C303,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+03_Domains,C303,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,U401,1,1,VCCA,CM_3V3,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,2,A1,I2S_BCLK_HOST,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,3,A2,I2S_LRCLK_HOST,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,4,A3,I2S_TX_HOST,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,5,A4,AMP_PDN_CMD,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,6,NC,NC,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,7,GND,GND,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,8,OE,CM_RAIL_GOOD,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,9,NC,NC,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,10,B4Y,AMP_PDN,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,11,B3Y,AMP_SDIN,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,12,B2Y,AMP_LRCLK,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,13,B1Y,AMP_SCLK,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,U401,1,14,VCCB,AMP_3V3_AUX,https://www.ti.com/lit/ds/symlink/txu0104.pdf,review_draft
+04_Audio_Domains,R401,1,1,,AMP_PDN,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R401,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C401,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C401,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C402,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C402,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,U402,1,1,SEL,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,2,S1A,HOST_I2C_SCL,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,3,S1B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,4,D1,AMP_I2C_SCL,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,5,S2A,HOST_I2C_SDA,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,6,S2B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,7,D2,AMP_I2C_SDA,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,9,D3,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,10,S3B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,11,S3A,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,12,D4,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,13,S4B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,14,S4A,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,15,~{EN},AMP_BUS_ISOLATE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U402,1,16,VDD,AMP_3V3_AUX,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,review_draft
+04_Audio_Domains,U403,1,1,NC,NC,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,SCES214AF_DBV_pin_table_checked; rail_state_review
+04_Audio_Domains,U403,1,2,,CM_RAIL_GOOD,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,SCES214AF_DBV_pin_table_checked; rail_state_review
+04_Audio_Domains,U403,1,3,GND,GND,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,SCES214AF_DBV_pin_table_checked; rail_state_review
+04_Audio_Domains,U403,1,4,,AMP_BUS_ISOLATE,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,SCES214AF_DBV_pin_table_checked; rail_state_review
+04_Audio_Domains,U403,1,5,VCC,AMP_3V3_AUX,https://www.ti.com/lit/ds/symlink/sn74lvc1g04.pdf,SCES214AF_DBV_pin_table_checked; rail_state_review
+04_Audio_Domains,R402,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R402,1,2,,AMP_BUS_ISOLATE,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R403,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R403,1,2,,HOST_I2C_SCL,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R404,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R404,1,2,,HOST_I2C_SDA,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R405,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R405,1,2,,AMP_I2C_SCL,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R406,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R406,1,2,,AMP_I2C_SDA,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,U404,1,1,NC,NC,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,one_way_fault_sense;ADR_strap_loading_review
+04_Audio_Domains,U404,1,2,,AMP_FAULT,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,one_way_fault_sense;ADR_strap_loading_review
+04_Audio_Domains,U404,1,3,GND,GND,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,one_way_fault_sense;ADR_strap_loading_review
+04_Audio_Domains,U404,1,4,,AMP_FAULT_BUFFERED,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,one_way_fault_sense;ADR_strap_loading_review
+04_Audio_Domains,U404,1,5,VCC,CM_3V3,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,one_way_fault_sense;ADR_strap_loading_review
+04_Audio_Domains,R407,1,1,,AMP_FAULT_BUFFERED,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,R407,1,2,,AMP_FAULT_HOST,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C403,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C403,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C404,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C404,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C405,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,C405,1,2,,GND,,value_candidate; exact_MPN_TBD
+04_Audio_Domains,J401,1,1,Pin_1,I2S_BCLK_HOST,,LOGICAL_INTERFACE_ONLY; DO_NOT_WIRE_TO_FLEX_UNTIL_PAD_CLOCK_MAP_VERIFIED
+04_Audio_Domains,J401,1,2,Pin_2,I2S_LRCLK_HOST,,LOGICAL_INTERFACE_ONLY; DO_NOT_WIRE_TO_FLEX_UNTIL_PAD_CLOCK_MAP_VERIFIED
+04_Audio_Domains,J401,1,3,Pin_3,I2S_TX_HOST,,LOGICAL_INTERFACE_ONLY; DO_NOT_WIRE_TO_FLEX_UNTIL_PAD_CLOCK_MAP_VERIFIED
+04_Audio_Domains,J401,1,4,Pin_4,I2S_RX_HOST,,LOGICAL_INTERFACE_ONLY; DO_NOT_WIRE_TO_FLEX_UNTIL_PAD_CLOCK_MAP_VERIFIED
+04_Audio_Domains,J401,1,5,Pin_5,GND,,LOGICAL_INTERFACE_ONLY; DO_NOT_WIRE_TO_FLEX_UNTIL_PAD_CLOCK_MAP_VERIFIED
+05_Digital_Amplifier,U501,1,9,SDOUT,NC,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,22,BST_A-,BST_AM,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,23,OUT_A-,AMP_A_RAW,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,25,BST_A+,BST_AP,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,1,DGND,GND,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,2,DVDD,AMP_3V3_AUX,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,3,ADR/~{FAULT},AMP_FAULT,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,4,VR_DIG,AMP_VRDIG,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,5,DGND,GND,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,6,LRCLK,AMP_LRCLK,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,7,SCLK,AMP_SCLK,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,8,SDIN,AMP_SDIN,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,10,SDA,AMP_I2C_SDA,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,11,SCL,AMP_I2C_SCL,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,12,~{PDN},AMP_PDN,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,13,AVDD,AMP_AVDD,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,14,AGND,GND,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,15,PVDD,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,16,PVDD,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,17,OUT_B+,AMP_B_RAW,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,18,BST_B+,BST_BP,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,19,PGND,GND,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,20,OUT_B-,AMP_B_RAW,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,21,BST_B-,BST_BM,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,24,PGND,GND,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,26,OUT_A+,AMP_A_RAW,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,27,PVDD,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,28,PVDD,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,U501,1,29,EP,GND,https://www.ti.com/lit/ds/symlink/tas5805m.pdf,TI_pin_table_and_PBTL_pairing_checked; DSP_config/load_pending
+05_Digital_Amplifier,C501,1,1,,BST_AP,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C501,1,2,,AMP_A_RAW,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C502,1,1,,BST_AM,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C502,1,2,,AMP_A_RAW,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C503,1,1,,BST_BP,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C503,1,2,,AMP_B_RAW,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C504,1,1,,BST_BM,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C504,1,2,,AMP_B_RAW,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,L501,1,1,1,AMP_A_RAW,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,L501,1,2,2,SPK_A_FILTERED,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,L502,1,1,1,AMP_B_RAW,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,L502,1,2,2,SPK_B_FILTERED,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C505,1,1,,SPK_A_FILTERED,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C505,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C506,1,1,,SPK_B_FILTERED,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C506,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,J501,1,1,Pin_1,SPK_A_FILTERED,,Ari_defined_harness_pin_order; mating_parts_TBD
+05_Digital_Amplifier,J501,1,2,Pin_2,SPK_B_FILTERED,,Ari_defined_harness_pin_order; mating_parts_TBD
+05_Digital_Amplifier,C507,1,1,,AMP_VRDIG,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C507,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C508,1,1,,AMP_AVDD,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C508,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C509,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C509,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C510,1,1,,HV_PROTECTED,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C510,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C511,1,1,,HV_PROTECTED,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,C511,1,2,,GND,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,R501,1,1,,AMP_3V3_AUX,,value_candidate; exact_MPN_TBD
+05_Digital_Amplifier,R501,1,2,,AMP_FAULT,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,SW601,1,A,A,ENC_A,,Bourns functional terminals; physical footprint verification pending
+06_Controls_Lighting,SW601,1,B,B,ENC_B,,Bourns functional terminals; physical footprint verification pending
+06_Controls_Lighting,SW601,1,C,C,GND,,Bourns functional terminals; physical footprint verification pending
+06_Controls_Lighting,SW601,1,S1,S1,ENC_PUSH,,Bourns functional terminals; physical footprint verification pending
+06_Controls_Lighting,SW601,1,S2,S2,GND,,Bourns functional terminals; physical footprint verification pending
+06_Controls_Lighting,R601,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R601,1,2,,ENC_A,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R602,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R602,1,2,,ENC_B,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R603,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R603,1,2,,ENC_PUSH,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R604,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R604,1,2,,ARI_BUTTON,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R605,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R605,1,2,,SW_MUTE_BUTTON,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R606,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R606,1,2,,FACTORY_RESET_BUTTON,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,SW602,1,1,1,ARI_BUTTON,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW602,1,2,2,GND,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW603,1,1,1,SW_MUTE_BUTTON,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW603,1,2,2,GND,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW604,1,1,1,FACTORY_RESET_BUTTON,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW604,1,2,2,GND,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW605,1,1,1,PWR_BUT,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,SW605,1,2,2,GND,,functional_switch; exact_MPN_TBD
+06_Controls_Lighting,U601,1,1,VCCA,CM_3V3,https://www.ti.com/lit/ds/symlink/txu0101.pdf,review_draft
+06_Controls_Lighting,U601,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/txu0101.pdf,review_draft
+06_Controls_Lighting,U601,1,3,A,LED_SPI_DATA,https://www.ti.com/lit/ds/symlink/txu0101.pdf,review_draft
+06_Controls_Lighting,U601,1,4,BY,LED_DATA_5V,https://www.ti.com/lit/ds/symlink/txu0101.pdf,review_draft
+06_Controls_Lighting,U601,1,5,OE,CM_RAIL_GOOD,https://www.ti.com/lit/ds/symlink/txu0101.pdf,review_draft
+06_Controls_Lighting,U601,1,6,VCCB,5V_PERIPH,https://www.ti.com/lit/ds/symlink/txu0101.pdf,review_draft
+06_Controls_Lighting,R607,1,1,,LED_DATA_5V,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R607,1,2,,LED_DIN_01,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R608,1,1,,LED_DIN_01,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,R608,1,2,,GND,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,C601,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,C601,1,2,,GND,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,C602,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,C602,1,2,,GND,,value_candidate; exact_MPN_TBD
+06_Controls_Lighting,J601,1,1,Pin_1,5V_PERIPH,,Ari_defined_harness_pin_order; mating_parts_TBD
+06_Controls_Lighting,J601,1,2,Pin_2,GND,,Ari_defined_harness_pin_order; mating_parts_TBD
+06_Controls_Lighting,J601,1,3,Pin_3,LED_DIN_01,,Ari_defined_harness_pin_order; mating_parts_TBD
+07_LED_Ring,D701,1,1,DOUT,LED_DIN_02,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D701,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D701,1,3,DIN,LED_DIN_01,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D701,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C701,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C701,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D702,1,1,DOUT,LED_DIN_03,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D702,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D702,1,3,DIN,LED_DIN_02,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D702,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C702,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C702,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D703,1,1,DOUT,LED_DIN_04,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D703,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D703,1,3,DIN,LED_DIN_03,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D703,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C703,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C703,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D704,1,1,DOUT,LED_DIN_05,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D704,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D704,1,3,DIN,LED_DIN_04,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D704,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C704,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C704,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D705,1,1,DOUT,LED_DIN_06,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D705,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D705,1,3,DIN,LED_DIN_05,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D705,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C705,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C705,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D706,1,1,DOUT,LED_DIN_07,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D706,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D706,1,3,DIN,LED_DIN_06,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D706,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C706,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C706,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D707,1,1,DOUT,LED_DIN_08,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D707,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D707,1,3,DIN,LED_DIN_07,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D707,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C707,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C707,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D708,1,1,DOUT,LED_DIN_09,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D708,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D708,1,3,DIN,LED_DIN_08,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D708,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C708,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C708,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D709,1,1,DOUT,LED_DIN_10,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D709,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D709,1,3,DIN,LED_DIN_09,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D709,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C709,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C709,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D710,1,1,DOUT,LED_DIN_11,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D710,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D710,1,3,DIN,LED_DIN_10,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D710,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C710,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C710,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D711,1,1,DOUT,LED_DIN_12,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D711,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D711,1,3,DIN,LED_DIN_11,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D711,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C711,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C711,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D712,1,1,DOUT,LED_DIN_13,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D712,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D712,1,3,DIN,LED_DIN_12,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D712,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C712,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C712,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D713,1,1,DOUT,LED_DIN_14,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D713,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D713,1,3,DIN,LED_DIN_13,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D713,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C713,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C713,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D714,1,1,DOUT,LED_DIN_15,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D714,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D714,1,3,DIN,LED_DIN_14,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D714,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C714,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C714,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D715,1,1,DOUT,LED_DIN_16,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D715,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D715,1,3,DIN,LED_DIN_15,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D715,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C715,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C715,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D716,1,1,DOUT,LED_DIN_17,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D716,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D716,1,3,DIN,LED_DIN_16,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D716,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C716,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C716,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D717,1,1,DOUT,LED_DIN_18,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D717,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D717,1,3,DIN,LED_DIN_17,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D717,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C717,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C717,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D718,1,1,DOUT,LED_DIN_19,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D718,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D718,1,3,DIN,LED_DIN_18,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D718,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C718,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C718,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D719,1,1,DOUT,LED_DIN_20,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D719,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D719,1,3,DIN,LED_DIN_19,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D719,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C719,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C719,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D720,1,1,DOUT,LED_DIN_21,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D720,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D720,1,3,DIN,LED_DIN_20,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D720,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C720,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C720,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D721,1,1,DOUT,LED_DIN_22,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D721,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D721,1,3,DIN,LED_DIN_21,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D721,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C721,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C721,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D722,1,1,DOUT,LED_DIN_23,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D722,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D722,1,3,DIN,LED_DIN_22,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D722,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C722,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C722,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D723,1,1,DOUT,LED_DIN_24,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D723,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D723,1,3,DIN,LED_DIN_23,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D723,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C723,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C723,1,2,,GND,,value_candidate; exact_MPN_TBD
+07_LED_Ring,D724,1,1,DOUT,NC,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D724,1,2,GND,GND,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D724,1,3,DIN,LED_DIN_24,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,D724,1,4,VDD,5V_PERIPH,https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf,V1.4_page2_pin_drawing_visually_checked;footprint_HOLD
+07_LED_Ring,C724,1,1,,5V_PERIPH,,value_candidate; exact_MPN_TBD
+07_LED_Ring,C724,1,2,,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,J801,1,1,Pin_1,MIC_VDD_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,2,Pin_2,MIC_VDD_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,3,Pin_3,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,4,Pin_4,MIC_CLK_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,5,Pin_5,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,6,Pin_6,MIC_D1_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,7,Pin_7,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,8,Pin_8,MIC_D2_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,9,Pin_9,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,10,Pin_10,MIC_D3_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,11,Pin_11,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,12,Pin_12,MIC_D4_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,13,Pin_13,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,14,Pin_14,MIC_D5_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,15,Pin_15,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,16,Pin_16,MIC_D6_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,17,Pin_17,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,18,Pin_18,MIC_D7_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,19,Pin_19,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,20,Pin_20,MIC_D8_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,21,Pin_21,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,22,Pin_22,MIC_GPIO1_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,23,Pin_23,MIC_GPIO2_CORE,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J801,1,24,Pin_24,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,1,Pin_1,MIC_VDD_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,2,Pin_2,MIC_VDD_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,3,Pin_3,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,4,Pin_4,MIC_CLK_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,5,Pin_5,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,6,Pin_6,MIC_D1_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,7,Pin_7,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,8,Pin_8,MIC_D2_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,9,Pin_9,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,10,Pin_10,MIC_D3_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,11,Pin_11,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,12,Pin_12,MIC_D4_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,13,Pin_13,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,14,Pin_14,MIC_D5_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,15,Pin_15,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,16,Pin_16,MIC_D6_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,17,Pin_17,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,18,Pin_18,MIC_D7_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,19,Pin_19,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,20,Pin_20,MIC_D8_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,21,Pin_21,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,22,Pin_22,MIC_GPIO1_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,23,Pin_23,MIC_GPIO2_ARRAY,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,J802,1,24,Pin_24,GND,,manufacturer_table_ONLY;orientation/mating/HW_revision_HOLD
+08_Privacy,U801,1,1,SEL,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,2,S1A,MIC_CLK_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,3,S1B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,4,D1,MIC_CLK_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,5,S2A,MIC_D1_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,6,S2B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,7,D2,MIC_D1_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,9,D3,MIC_D2_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,10,S3B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,11,S3A,MIC_D2_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,12,D4,MIC_D3_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,13,S4B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,14,S4A,MIC_D3_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,15,~{EN},PRIVACY_ISOLATE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U801,1,16,VDD,PRIV_3V3_HW,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,C801,1,1,,PRIV_3V3_HW,,value_candidate; exact_MPN_TBD
+08_Privacy,C801,1,2,,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,U802,1,1,SEL,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,2,S1A,MIC_D4_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,3,S1B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,4,D1,MIC_D4_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,5,S2A,MIC_D5_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,6,S2B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,7,D2,MIC_D5_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,9,D3,MIC_D6_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,10,S3B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,11,S3A,MIC_D6_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,12,D4,MIC_D7_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,13,S4B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,14,S4A,MIC_D7_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,15,~{EN},PRIVACY_ISOLATE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U802,1,16,VDD,PRIV_3V3_HW,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,C802,1,1,,PRIV_3V3_HW,,value_candidate; exact_MPN_TBD
+08_Privacy,C802,1,2,,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,U803,1,1,SEL,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,2,S1A,MIC_D8_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,3,S1B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,4,D1,MIC_D8_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,5,S2A,MIC_GPIO1_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,6,S2B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,7,D2,MIC_GPIO1_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,9,D3,MIC_GPIO2_ARRAY,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,10,S3B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,11,S3A,MIC_GPIO2_CORE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,12,D4,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,13,S4B,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,14,S4A,NC,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,15,~{EN},PRIVACY_ISOLATE,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,U803,1,16,VDD,PRIV_3V3_HW,https://www.ti.com/lit/ds/symlink/tmux1574.pdf,pin_table_checked;switch_logic_and_FPC_qualification_pending
+08_Privacy,C803,1,1,,PRIV_3V3_HW,,value_candidate; exact_MPN_TBD
+08_Privacy,C803,1,2,,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,SW801,1,PWR_COM,PWR_COM,MIC_VDD_ARRAY,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,PWR_LIVE,PWR_LIVE,MIC_VDD_CORE,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,PWR_MUTE,PWR_MUTE,MIC_DISCHARGE,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,ISO_COM,ISO_COM,PRIVACY_ISOLATE,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,ISO_LIVE,ISO_LIVE,GND,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,ISO_MUTE,ISO_MUTE,PRIV_3V3_HW,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,LED_COM,LED_COM,5V_PRIVACY_HW,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,LED_LIVE,LED_LIVE,NC,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,LED_MUTE,LED_MUTE,PRIV_RED_SUPPLY,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,SENSE_COM,SENSE_COM,PRIV_SENSE_RAW,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,SENSE_LIVE,SENSE_LIVE,GND,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,SW801,1,SENSE_MUTE,SENSE_MUTE,PRIV_3V3_HW,Stage2 functional ganged-switch requirement; exactMPN/contact numberingTBD,FUNCTIONAL_ONLY;MPN_and_contact_order_TBD
+08_Privacy,R801,1,1,,PRIV_3V3_HW,,value_candidate; exact_MPN_TBD
+08_Privacy,R801,1,2,,PRIVACY_ISOLATE,,value_candidate; exact_MPN_TBD
+08_Privacy,R802,1,1,,MIC_DISCHARGE,,value_candidate; exact_MPN_TBD
+08_Privacy,R802,1,2,,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,R803,1,1,,PRIV_RED_SUPPLY,,value_candidate; exact_MPN_TBD
+08_Privacy,R803,1,2,,PRIV_RED_ANODE,,value_candidate; exact_MPN_TBD
+08_Privacy,D801,1,1,K,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,D801,1,2,A,PRIV_RED_ANODE,,value_candidate; exact_MPN_TBD
+08_Privacy,U804,1,1,NC,NC,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,review_draft
+08_Privacy,U804,1,2,,PRIV_SENSE_RAW,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,review_draft
+08_Privacy,U804,1,3,GND,GND,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,review_draft
+08_Privacy,U804,1,4,,PRIV_STATUS_BUFFERED,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,review_draft
+08_Privacy,U804,1,5,VCC,CM_3V3,https://www.ti.com/lit/ds/symlink/sn74lvc1g17.pdf,review_draft
+08_Privacy,C804,1,1,,CM_3V3,,value_candidate; exact_MPN_TBD
+08_Privacy,C804,1,2,,GND,,value_candidate; exact_MPN_TBD
+08_Privacy,R804,1,1,,PRIV_STATUS_BUFFERED,,value_candidate; exact_MPN_TBD
+08_Privacy,R804,1,2,,PRIVACY_STATUS_HOST,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,U901,1,1,VIN,5V_SYS,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U901,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U901,1,3,~{CE},5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U901,1,4,NC,NC,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U901,1,5,ST,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U901,1,6,VOUT,5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U902,1,1,VIN,FLEX_5V_PORT,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U902,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U902,1,3,~{CE},5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U902,1,4,NC,NC,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U902,1,5,ST,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U902,1,6,VOUT,5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
+09_Privacy_Power,U903,1,1,IN,5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,review_draft
+09_Privacy_Power,U903,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,review_draft
+09_Privacy_Power,U903,1,3,EN,5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,review_draft
+09_Privacy_Power,U903,1,4,NC,NC,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,review_draft
+09_Privacy_Power,U903,1,5,OUT,PRIV_3V3_HW,https://www.ti.com/lit/ds/symlink/tps7a20.pdf,review_draft
+09_Privacy_Power,C901,1,1,,5V_SYS,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C901,1,2,,GND,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C902,1,1,,FLEX_5V_PORT,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C902,1,2,,GND,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C903,1,1,,5V_PRIVACY_HW,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C903,1,2,,GND,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C904,1,1,,PRIV_3V3_HW,,value_candidate; exact_MPN_TBD
+09_Privacy_Power,C904,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,U1001,1,1,CC1DB,PD_CC1,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,2,CC1,PD_CC1,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,3,NC,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,4,CC2,PD_CC2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,5,CC2DB,PD_CC2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,6,RESET,PD_RESET,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,7,SCL,PD_CFG_SCL,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,8,SDA,PD_CFG_SDA,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,9,DISCH,PD_DISCH,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,10,GND,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,11,ATTACH,PD_ATTACH_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,12,ADDR0,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,13,ADDR1,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,14,POWER_OK3,PD_OK3_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,15,GPIO,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,16,VBUS_EN_SNK,PD_VBUS_EN_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,17,A_B_SIDE,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,18,VBUS_VS_DISCH,USB_C_VBUS_RAW,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,19,ALERT,PD_ALERT_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,20,POWER_OK2,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,21,VREG_1V2,PD_VREG1V2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,22,VSYS,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,23,VREG_2V7,PD_VREG2V7,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,24,VDD,USB_C_VBUS_RAW,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,U1001,1,25,GND,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
+10_USB_C_Power,R1001,1,1,,PD_RESET,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1001,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1001,1,1,,PD_VREG1V2,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1001,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1002,1,1,,PD_VREG2V7,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1002,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1003,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1003,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,J1001,1,1,Pin_1,USB_C_VBUS_RAW,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
+10_USB_C_Power,J1001,1,2,Pin_2,GND,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
+10_USB_C_Power,J1001,1,3,Pin_3,PD_CC1,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
+10_USB_C_Power,J1001,1,4,Pin_4,PD_CC2,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
+10_USB_C_Power,U1002,1,1,EN_UVLO,EFUSE_EN_HOLD,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,2,OVLO,EFUSE_OVLO,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,3,AUXOFF,NC,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,4,FAULT,EFUSE_FAULT,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,5,IN,PD_GATED_VBUS_PENDING,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,6,OUT,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,7,DVDT,EFUSE_DVDT,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,9,ILM,EFUSE_ILM,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,U1002,1,10,ITIMER,NC,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
+10_USB_C_Power,R1002,1,1,,EFUSE_EN_HOLD,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1002,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1003,1,1,,EFUSE_ILM,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1003,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1004,1,1,,PD_GATED_VBUS_PENDING,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1004,1,2,,EFUSE_OVLO,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1005,1,1,,EFUSE_OVLO,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1005,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1004,1,1,,EFUSE_DVDT,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,C1004,1,2,,GND,,value_candidate; exact_MPN_TBD

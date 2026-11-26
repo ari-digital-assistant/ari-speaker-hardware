@@ -1,0 +1,46 @@
+{
+  "date": "2026-11-26",
+  "review_type": "visual_layout_only",
+  "pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+  ],
+  "render_command": [
+    "/Users/keith/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/pdftoppm",
+    "-scale-to",
+    "1800",
+    "-png",
+    "reports/stage2/checks/20261126T101131615274/Ari-Speaker-review.pdf",
+    "reports/stage2/checks/20261126T101131615274/rendered/page"
+  ],
+  "pdf_sha256": "4e93c9f3080e7078a0cf98563e440a14b2fe7b4a67278a411a496af1367a27ca",
+  "page_png_sha256": {
+    "page-01.png": "1f39ddbea0c642041eef9a6a9002866988af6d074905632ec718646ac6c40332",
+    "page-02.png": "900fca58daf655b6de6b4056cf84cc6e208f1fa940de9596824e33cc17c08227",
+    "page-03.png": "625f1b00fffa26ed9fb5d0efd24ea90b7ea076d8f6fbdc710f196e59298ba4b3",
+    "page-04.png": "7ef3ae537f8e6da1848b4191087e1db232827ecb6682772688f4fddab37d4835",
+    "page-05.png": "c9c4452f730842234063eae4da0e5762d1e314b4cde2a791cf228d56b493e1e5",
+    "page-06.png": "c7357009477788ae40665301fdcf2f52d9a75dba72247e49328dd9b83f149bfc",
+    "page-07.png": "38c337226bbc18051eeee1c17042822a1629f32a59a17998d9c8172aabd87826",
+    "page-08.png": "af9781ed20f3b60d211f5338297d6b949d9eab63ac263c08ab9a735f7e89ed94",
+    "page-09.png": "9597ecbccf08a2c6b3de0f4457ad332977a6c0df47bc4a44fef051ac7f3d7aaa",
+    "page-10.png": "18384a28cd52648d10bff8022de2a1f85bbe2d1720c49d6d92e6bc83e75c9b7f",
+    "page-11.png": "4b59a6149e00e8c6a9b6228796c6a649e28f5f2e56696a95de0df6a7eba81acb"
+  },
+  "observations": [
+    "All11 pages rendered and inspected using view_image",
+    "Corrected property/net-label collisions, off-border values and privacy circuitry near title block",
+    "LED schematic uses6columns x4rows for readability, not physical placement",
+    "Large white space retained around labels for review; use zoom for small net/pin text"
+  ],
+  "limitations": "Visual layout review only; not circuit correctness, dimensional fit or independent electronics review."
+}

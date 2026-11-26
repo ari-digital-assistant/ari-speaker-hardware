@@ -1,0 +1,2722 @@
+(kicad_sch
+  (version 20250114)
+  (generator eeschema)
+  (generator_version "10.0")
+  (uuid "c758b39a-9faa-5ac6-b464-92b74a8cf75a")
+  (paper "A3")
+  (title_block
+    (title "06_Controls_Lighting — Ari Speaker")
+    (date "2026-11-26")
+    (rev "0.2.0-draft")
+    (company "Ari Speaker — engineering prototype")
+    (comment 1 "Review draft; unresolved items remain explicit"))
+  (lib_symbols
+    (symbol "Ari:TXU0101DCKR"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Value" "TXU0101DCKR"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/txu0101.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Description" ""
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (symbol "TXU0101DCKR_0_1"
+        (rectangle
+          (start -10.16 5.08)
+          (end 10.16 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "TXU0101DCKR_1_1"
+        (pin power_in line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "VCCA"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin power_in line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "2"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin input line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "A"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "3"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin output line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "BY"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "4"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin input line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "OE"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "5"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin power_in line
+          (at 15.24 -2.54 180)
+          (length 5.08)
+          (name "VCCB"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "6"
+            (effects
+              (font
+                (size 1.0 1.0)))))))
+    (symbol "Connector_Generic:Conn_01x03"
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "J"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "Conn_01x03"
+        (at 0 -5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Generic connector, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "connector"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "Connector*:*_1x??_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "Conn_01x03_1_1"
+        (rectangle
+          (start -1.27 3.81)
+          (end 1.27 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (rectangle
+          (start -1.27 2.667)
+          (end 0 2.413)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 0.127)
+          (end 0 -0.127)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (rectangle
+          (start -1.27 -2.413)
+          (end 0 -2.667)
+          (stroke
+            (width 0.1524)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 2.54 0)
+          (length 3.81)
+          (name "Pin_1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 3.81)
+          (name "Pin_2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -5.08 -2.54 0)
+          (length 3.81)
+          (name "Pin_3"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "3"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:RotaryEncoder_Switch"
+      (pin_names
+        (offset 0.254)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "SW"
+        (at 0 6.604 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "RotaryEncoder_Switch"
+        (at 0 -6.604 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -3.81 4.064 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 6.604 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Rotary encoder, dual channel, incremental quadrate outputs, with switch"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "rotary switch encoder switch push button"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "RotaryEncoder*Switch*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "RotaryEncoder_Switch_0_1"
+        (rectangle
+          (start -5.08 5.08)
+          (end 5.08 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background)))
+        (polyline
+          (pts
+            (xy -5.08 2.54)
+            (xy -3.81 2.54)
+            (xy -3.81 2.032))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 0)
+            (xy -3.81 0)
+            (xy -3.81 -1.016)
+            (xy -3.302 -2.032))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -5.08 -2.54)
+            (xy -3.81 -2.54)
+            (xy -3.81 -2.032))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -4.318 0)
+            (xy -3.81 0)
+            (xy -3.81 1.016)
+            (xy -3.302 2.032))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center -3.81 0)
+          (radius 0.254)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type outline)))
+        (polyline
+          (pts
+            (xy -0.635 -1.778)
+            (xy -0.635 1.778))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center -0.381 0)
+          (radius 1.905)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -0.381 -1.778)
+            (xy -0.381 1.778))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (arc
+          (start -0.381 -2.794)
+          (mid -3.0988 -0.0635)
+          (end -0.381 2.667)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -0.127 1.778)
+            (xy -0.127 -1.778))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.254 2.921)
+            (xy -0.508 2.667)
+            (xy 0.127 2.286))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0.254 -3.048)
+            (xy -0.508 -2.794)
+            (xy 0.127 -2.413))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 3.81 1.016)
+            (xy 3.81 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 3.81 0)
+            (xy 3.429 0))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 4.318 1.016)
+          (radius 0.127)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 4.318 -1.016)
+          (radius 0.127)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 5.08 2.54)
+            (xy 4.318 2.54)
+            (xy 4.318 1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 5.08 -2.54)
+            (xy 4.318 -2.54)
+            (xy 4.318 -1.016))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "RotaryEncoder_Switch_1_1"
+        (pin passive line
+          (at -7.62 2.54 0)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "A"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 -2.54 0)
+          (length 2.54)
+          (name "B"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "B"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at -7.62 0 0)
+          (length 2.54)
+          (name "C"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "C"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 7.62 2.54 180)
+          (length 2.54)
+          (name "S1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "S1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 7.62 -2.54 180)
+          (length 2.54)
+          (name "S2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "S2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Switch:SW_Push"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "SW"
+        (at 1.27 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "SW_Push"
+        (at 0 -1.524 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Push button switch, generic, two pins"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "switch normally-open pushbutton push-button"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "SW_Push_0_1"
+        (circle
+          (center -2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 0 1.27)
+            (xy 0 3.048))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (circle
+          (center 2.032 0)
+          (radius 0.508)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 2.54 1.27)
+            (xy -2.54 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none)))
+        (pin passive line
+          (at -5.08 0 0)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 5.08 0 180)
+          (length 2.54)
+          (name "2"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no)))
+  (text "Controls, native power button and individually addressable ring"
+    (at 15.24 15.24 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left))
+    (uuid "9d9b1a7f-e8c3-5499-bc0d-d728f8d04d81"))
+  (text "STAGE 2 REVIEW DRAFT — NOT FOR ASSEMBLY / NO PCB ROUTING"
+    (at 12.7 20.32 0)
+    (effects
+      (font
+        (size 1.15 1.15))
+      (justify left))
+    (uuid "c74b8beb-51b1-54ab-92a5-78dab4e02bb1"))
+  (wire
+    (pts
+      (xy 48.26 68.58)
+      (xy 43.18 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f11fba1b-9ae9-5631-b365-d6f8fbf7448f"))
+  (global_label "ENC_A"
+    (shape bidirectional)
+    (at 43.18 68.58 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "1429b23f-44a7-580a-b909-7f96ab1366ae")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 68.58 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 48.26 73.66)
+      (xy 43.18 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2f4605b0-a07f-5750-aba0-32355c4af9ec"))
+  (global_label "ENC_B"
+    (shape bidirectional)
+    (at 43.18 73.66 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "d49f72ad-b1f2-5b16-83bc-4847e77c4203")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 48.26 71.12)
+      (xy 43.18 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0afa9c06-ce04-5c40-8413-dc47cdef396b"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 43.18 71.12 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "620e97d8-fdbc-5261-b534-afc1e1def62a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 43.18 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 63.5 68.58)
+      (xy 68.58 68.58))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2a063dc1-f6bc-5b2a-aaa3-8022f3df8fa8"))
+  (global_label "ENC_PUSH"
+    (shape bidirectional)
+    (at 68.58 68.58 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "eb20c32a-33df-5ef2-ab96-8ebabc8d8c89")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 68.58 68.58 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 63.5 73.66)
+      (xy 68.58 73.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c56e1376-dc28-5a96-9fca-240cd79396db"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 68.58 73.66 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "f8d946a8-77b3-50a5-9ef3-d4cc446323c6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 68.58 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:RotaryEncoder_Switch")
+    (at 55.88 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "253c0726-ecef-5649-8834-e876e02d3370")
+    (property "Reference" "SW601"
+      (at 55.88 53.34 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "PEC11R-4215F-S0024"
+      (at 55.88 57.15 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 55.88 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 55.88 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 55.88 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "Bourns functional terminals; physical footprint verification pending"
+      (at 55.88 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "SW601")
+          (unit 1))))
+    (pin "A"
+      (uuid "6789173c-9ef3-5ddd-95c7-5f81287ed1bb"))
+    (pin "B"
+      (uuid "71a63b79-05ea-57dd-b850-5a1d41ba65b3"))
+    (pin "C"
+      (uuid "772b586f-ad37-5fa3-b4fa-b57d29d483b5"))
+    (pin "S1"
+      (uuid "5aa3ce47-d491-5eb9-8bb5-4820214d7346"))
+    (pin "S2"
+      (uuid "a7ff0873-5025-5a25-a5cc-174718338142")))
+  (wire
+    (pts
+      (xy 35.56 130.81)
+      (xy 35.56 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "00e6d51c-6e40-5912-b306-533659290298"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 35.56 125.73 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "5c77f789-aed1-594e-bb42-3d68f7ceb171")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 125.73 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 35.56 138.43)
+      (xy 35.56 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "24a435fb-eedb-5c18-85c8-16349ffa8cd6"))
+  (global_label "ENC_A"
+    (shape bidirectional)
+    (at 35.56 143.51 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "ae6cea76-a97d-5886-b0b5-08d8d18b1f7a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 143.51 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 35.56 134.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "2e14ead6-f725-5001-bc0f-ee4325efeea0")
+    (property "Reference" "R601"
+      (at 35.56 115.57 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k pullup"
+      (at 35.56 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 35.56 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 35.56 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 35.56 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 35.56 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R601")
+          (unit 1))))
+    (pin "1"
+      (uuid "96b15d10-e5e3-5140-93d3-af1766cf762a"))
+    (pin "2"
+      (uuid "3298e472-169c-5099-87f0-644f4b0d534c")))
+  (wire
+    (pts
+      (xy 91.44 130.81)
+      (xy 91.44 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bbbc5ce0-f366-58a3-9447-93639bbde74c"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 91.44 125.73 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "36d470a5-ee0a-55eb-bc0f-4a69f9baa88c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 91.44 125.73 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 91.44 138.43)
+      (xy 91.44 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fc8b33ad-a630-5b3b-8aac-e5bcc6cdaa87"))
+  (global_label "ENC_B"
+    (shape bidirectional)
+    (at 91.44 143.51 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "e7ee4b6d-9bdb-5a59-8976-c7c6d76fa852")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 91.44 143.51 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 91.44 134.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7c7569b3-a90d-5d0a-90cb-11bfd7df5aa5")
+    (property "Reference" "R602"
+      (at 91.44 115.57 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k pullup"
+      (at 91.44 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 91.44 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 91.44 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 91.44 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 91.44 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R602")
+          (unit 1))))
+    (pin "1"
+      (uuid "0725e243-d2d1-5f79-8045-8f446fc6abdb"))
+    (pin "2"
+      (uuid "bd2732db-b980-5346-a96c-69e13e131015")))
+  (wire
+    (pts
+      (xy 147.32 130.81)
+      (xy 147.32 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "740e1efe-98b7-5a63-8344-8df6befd40a5"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 147.32 125.73 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "784f7160-4771-58dc-80e4-a40a7a27058f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 147.32 125.73 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 147.32 138.43)
+      (xy 147.32 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4d0fec93-ea08-50ca-8817-e0b6b5b0d1cb"))
+  (global_label "ENC_PUSH"
+    (shape bidirectional)
+    (at 147.32 143.51 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "132a647f-c325-5ab1-b35b-f1294dcaf8d7")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 147.32 143.51 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 147.32 134.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "dbb2da9e-49b2-5e77-8f29-7bb4e9cbd3a9")
+    (property "Reference" "R603"
+      (at 147.32 115.57 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k pullup"
+      (at 147.32 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 147.32 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 147.32 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 147.32 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 147.32 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R603")
+          (unit 1))))
+    (pin "1"
+      (uuid "d3bedcd0-a22a-5be6-8d2f-893e2fa18f63"))
+    (pin "2"
+      (uuid "b8b8c7ed-d7bc-5567-806d-563018df88dc")))
+  (wire
+    (pts
+      (xy 203.2 130.81)
+      (xy 203.2 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6cc87f49-8b5d-5256-950d-721948fb9dbb"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 203.2 125.73 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "7643bc52-c70e-5eda-8d30-4184e3e94136")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 203.2 125.73 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 203.2 138.43)
+      (xy 203.2 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "bc7d9008-e45e-55a2-8f57-a262aad98ab4"))
+  (global_label "ARI_BUTTON"
+    (shape bidirectional)
+    (at 203.2 143.51 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "d4d307f8-6a18-5c93-9508-eef35333c35e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 203.2 143.51 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 203.20000000000002 134.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "cd09e14d-e0d3-5b4e-ab0f-1986dee24fb3")
+    (property "Reference" "R604"
+      (at 203.20000000000002 115.57 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k pullup"
+      (at 203.20000000000002 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 203.20000000000002 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 203.20000000000002 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 203.20000000000002 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 203.20000000000002 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R604")
+          (unit 1))))
+    (pin "1"
+      (uuid "d8f1617f-679f-5d3a-b6ee-54f91f871c6c"))
+    (pin "2"
+      (uuid "e35654ef-eab8-5729-a477-5df1d1e7ee1a")))
+  (wire
+    (pts
+      (xy 259.08 130.81)
+      (xy 259.08 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f207eba9-fdc4-5d5c-a1ce-6d7852759f3a"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 259.08 125.73 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "66a5bdad-5309-5314-8cab-466c8549dd4b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 259.08 125.73 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 259.08 138.43)
+      (xy 259.08 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "8e85c5b2-f565-5e80-8214-7f5ca42bf4a7"))
+  (global_label "SW_MUTE_BUTTON"
+    (shape bidirectional)
+    (at 259.08 143.51 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "7ef3b77f-5ae8-555b-8535-0c2bde853900")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 259.08 143.51 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 259.08000000000004 134.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7c584296-2f9c-5486-9636-96ba8e201361")
+    (property "Reference" "R605"
+      (at 259.08000000000004 115.57 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k pullup"
+      (at 259.08000000000004 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 259.08000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 259.08000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 259.08000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 259.08000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R605")
+          (unit 1))))
+    (pin "1"
+      (uuid "eb55bf24-8ebd-5632-9b5f-5f3a44c525c4"))
+    (pin "2"
+      (uuid "81312e42-e466-588e-85ab-447a2afd285f")))
+  (wire
+    (pts
+      (xy 314.96 130.81)
+      (xy 314.96 125.73))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "cb417dec-aa51-58c5-ba3f-4582ff0a4dbe"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 314.96 125.73 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "ed59b4a6-f41c-56a3-8acb-032c24e94978")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 314.96 125.73 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 314.96 138.43)
+      (xy 314.96 143.51))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1c5b0b85-3bc4-562e-9a13-8bf5813a0e48"))
+  (global_label "FACTORY_RESET_BUTTON"
+    (shape bidirectional)
+    (at 314.96 143.51 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "c23d6bd5-b18f-5f22-b8ef-ae675471f2eb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 314.96 143.51 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 314.96000000000004 134.62 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3c9ea1d0-e8dd-5ed1-b937-dd8969637a98")
+    (property "Reference" "R606"
+      (at 314.96000000000004 115.57 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k pullup"
+      (at 314.96000000000004 119.38 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 314.96000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 314.96000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 314.96000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 314.96000000000004 134.62 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R606")
+          (unit 1))))
+    (pin "1"
+      (uuid "196ba0b6-f484-5888-b8d5-56219823ac85"))
+    (pin "2"
+      (uuid "12185dfc-f5b3-5875-9794-50a4fcf68a89")))
+  (wire
+    (pts
+      (xy 139.7 71.12)
+      (xy 134.62 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5d73fba1-e0f5-54a3-8f8e-c34d37ba8f15"))
+  (global_label "ARI_BUTTON"
+    (shape bidirectional)
+    (at 134.62 71.12 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "163dd937-e534-5c5d-817c-40b1ce0cde18")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 134.62 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 149.86 71.12)
+      (xy 154.94 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "69ba3553-1793-5a7f-a616-d689270c3164"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 154.94 71.12 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "685ae140-7f23-559d-b740-1ee589a67f0f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 154.94 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 144.78 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "29685bab-6372-5fe6-b1a7-c485b101b896")
+    (property "Reference" "SW602"
+      (at 144.78 55.88000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "ARI_BUTTON"
+      (at 144.78 59.690000000000005 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 144.78 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 144.78 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 144.78 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "functional_switch; exact_MPN_TBD"
+      (at 144.78 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "SW602")
+          (unit 1))))
+    (pin "1"
+      (uuid "091c85b2-9d68-5583-938f-2d090d8a197a"))
+    (pin "2"
+      (uuid "dd846cee-35d3-5215-9fdc-a415a708ca73")))
+  (wire
+    (pts
+      (xy 205.74 71.12)
+      (xy 200.66 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fa7dc9ba-f8e9-5bc2-b6ed-df9455ef4139"))
+  (global_label "SW_MUTE_BUTTON"
+    (shape bidirectional)
+    (at 200.66 71.12 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "b8e1c611-4371-57fe-92eb-94f8a7357c88")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 200.66 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 215.9 71.12)
+      (xy 220.98 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1790ee09-e270-53b8-b753-9fd3f68d05a2"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 220.98 71.12 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "9046f2d3-126d-5df6-b77e-36f0bd0ac86f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 220.98 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 210.82 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "67c3e575-1207-5e39-9f36-244f921a5cd7")
+    (property "Reference" "SW603"
+      (at 210.82 55.88000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "SW_MUTE_BUTTON"
+      (at 210.82 59.690000000000005 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 210.82 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 210.82 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 210.82 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "functional_switch; exact_MPN_TBD"
+      (at 210.82 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "SW603")
+          (unit 1))))
+    (pin "1"
+      (uuid "4e11cfde-c5a6-5416-80cb-614efc9378fe"))
+    (pin "2"
+      (uuid "b1d9c479-44b5-5f6b-9e57-0200b4cdac18")))
+  (wire
+    (pts
+      (xy 271.78 71.12)
+      (xy 266.7 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4c0c1c5b-4473-5939-b6d0-8b757e930cdc"))
+  (global_label "FACTORY_RESET_BUTTON"
+    (shape bidirectional)
+    (at 266.7 71.12 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "790c1fb8-dbb1-5d5e-ba65-e1c338b6f099")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 266.7 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 281.94 71.12)
+      (xy 287.02 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "6f11747a-3e78-5fee-a73e-08bbea1ad544"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 287.02 71.12 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "fffe6331-2ab2-590f-832f-7486b766e768")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 287.02 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 276.86 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e296c82a-1984-5e3a-bb86-8e9a2679e447")
+    (property "Reference" "SW604"
+      (at 276.86 55.88000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "FACTORY_RESET_BUTTON"
+      (at 276.86 59.690000000000005 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 276.86 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 276.86 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 276.86 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "functional_switch; exact_MPN_TBD"
+      (at 276.86 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "SW604")
+          (unit 1))))
+    (pin "1"
+      (uuid "e5e50e6b-c88c-502e-a4b5-18ea3893fdd9"))
+    (pin "2"
+      (uuid "da8eda1b-b943-584a-8492-19e79c13a81f")))
+  (wire
+    (pts
+      (xy 337.82 71.12)
+      (xy 332.74 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "63519b1a-c39e-5084-8ed1-58450abe8735"))
+  (global_label "PWR_BUT"
+    (shape bidirectional)
+    (at 332.74 71.12 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "ce1031aa-671e-5995-832b-e924a2ca430d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 332.74 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 347.98 71.12)
+      (xy 353.06 71.12))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1419ee12-8ee0-5614-8928-3107ddf4dd10"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 353.06 71.12 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "42be2f62-e6cc-5015-abc3-40dc8f5abbd0")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 353.06 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Switch:SW_Push")
+    (at 342.9 71.12 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7b33c568-791d-5335-833a-bc6baef43900")
+    (property "Reference" "SW605"
+      (at 342.9 55.88000000000001 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "PWR_BUT"
+      (at 342.9 59.690000000000005 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 342.9 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 342.9 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 342.9 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "functional_switch; exact_MPN_TBD"
+      (at 342.9 71.12 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "SW605")
+          (unit 1))))
+    (pin "1"
+      (uuid "08b83b82-ef25-5e75-856e-ed444a558e9d"))
+    (pin "2"
+      (uuid "15cc42c7-0505-5865-a804-f96699e0f91f")))
+  (wire
+    (pts
+      (xy 55.88 205.74)
+      (xy 50.8 205.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fdfb5dc4-aaeb-55df-8dbb-b4eced095f73"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 50.8 205.74 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "20a03483-60e4-52bb-b49f-c6a5bf010d9d")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 50.8 205.74 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 55.88 208.28)
+      (xy 50.8 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5ba87801-f0bc-5537-8d2d-d5952e81002f"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 50.8 208.28 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "2e64381e-95ea-5513-977b-784bf588fd2b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 50.8 208.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 55.88 210.82)
+      (xy 50.8 210.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "fadbd3e1-1ad7-5956-bd6b-42021407e1cd"))
+  (global_label "LED_SPI_DATA"
+    (shape bidirectional)
+    (at 50.8 210.82 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "a4179710-0a4d-5b34-9641-e5c0bc8fb1af")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 50.8 210.82 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 86.36 205.74)
+      (xy 91.44 205.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "de2ac05c-9800-53c5-8857-1695f19a2082"))
+  (global_label "LED_DATA_5V"
+    (shape bidirectional)
+    (at 91.44 205.74 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "99435777-fe7f-5878-9d0c-2cfb84e19c5c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 91.44 205.74 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 86.36 208.28)
+      (xy 91.44 208.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4e1286ce-07da-5dd6-95a6-7d522f34d343"))
+  (global_label "CM_RAIL_GOOD"
+    (shape bidirectional)
+    (at 91.44 208.28 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "70594e22-c157-5b1b-ae80-19995546baca")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 91.44 208.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 86.36 210.82)
+      (xy 91.44 210.82))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d3125964-be64-5619-9720-e20363925f2a"))
+  (global_label "5V_PERIPH"
+    (shape bidirectional)
+    (at 91.44 210.82 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "9df23c32-a1b6-58ee-8beb-386f2dd204a4")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 91.44 210.82 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Ari:TXU0101DCKR")
+    (at 71.12 208.28 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "b8118c72-d317-54ef-9811-ff3eb747ebd2")
+    (property "Reference" "U601"
+      (at 71.12 190.5 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "TXU0101DCKR"
+      (at 71.12 194.31 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-363_SC-70-6"
+      (at 71.12 208.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/txu0101.pdf"
+      (at 71.12 208.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TXU0101DCKR"
+      (at 71.12 208.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "review_draft"
+      (at 71.12 208.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "U601")
+          (unit 1))))
+    (pin "1"
+      (uuid "f508e70a-931e-58de-94fe-b4b236f98997"))
+    (pin "2"
+      (uuid "0fe8650b-8e70-5ad1-89b2-5557a2286a48"))
+    (pin "3"
+      (uuid "dadad0d0-6e4a-5979-b94a-b369478d9728"))
+    (pin "4"
+      (uuid "1b12a56a-fa48-5b92-9efd-5cb421ba3828"))
+    (pin "5"
+      (uuid "518b5aa9-6506-5d8b-8639-2360a0835c16"))
+    (pin "6"
+      (uuid "64329919-8b85-56b7-a90e-06a9d3d03253")))
+  (wire
+    (pts
+      (xy 129.54 199.39)
+      (xy 129.54 194.31))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4f377409-addf-548b-91e1-3fced971abc3"))
+  (global_label "LED_DATA_5V"
+    (shape bidirectional)
+    (at 129.54 194.31 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "cb0e45be-d134-527f-a573-a0855874aeaa")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 129.54 194.31 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 129.54 207.01)
+      (xy 129.54 212.09))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "68a9379e-4839-5668-aada-20e3e86f6242"))
+  (global_label "LED_DIN_01"
+    (shape bidirectional)
+    (at 129.54 212.09 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "51890758-3ca0-5146-a607-efcfa729a6bc")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 129.54 212.09 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 129.54 203.2 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "7a03c810-e98f-59e0-a50a-2ea0eecb4758")
+    (property "Reference" "R607"
+      (at 129.54 184.14999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "330R edge damping candidate"
+      (at 129.54 187.95999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 129.54 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 129.54 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 129.54 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 129.54 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R607")
+          (unit 1))))
+    (pin "1"
+      (uuid "178bf050-bfc1-5b9f-b145-9907fdef0047"))
+    (pin "2"
+      (uuid "d47c561c-5dfc-5fee-8877-62da35dd194c")))
+  (wire
+    (pts
+      (xy 129.54 245.11)
+      (xy 129.54 240.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "e6c8ae7e-7ed7-59c1-a881-f6493af92aac"))
+  (global_label "LED_DIN_01"
+    (shape bidirectional)
+    (at 129.54 240.03 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "66ac382e-5518-5f32-8056-3814da06b840")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 129.54 240.03 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 129.54 252.73)
+      (xy 129.54 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1ed2d073-5da3-5301-b888-fcc7cb271ea4"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 129.54 257.81 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "fb7f3da2-5ffa-547f-ae01-95f8e1f55a46")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 129.54 257.81 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 129.54 248.92 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "bef3a7dd-f40b-50cf-a78b-e120976af3e6")
+    (property "Reference" "R608"
+      (at 129.54 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "100k inputidle"
+      (at 129.54 233.67999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 129.54 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 129.54 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 129.54 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 129.54 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "R608")
+          (unit 1))))
+    (pin "1"
+      (uuid "9455597e-594a-566f-aae3-2de784df2585"))
+    (pin "2"
+      (uuid "e147ed43-e2e0-5e17-b708-0e43d186dbf8")))
+  (wire
+    (pts
+      (xy 35.56 245.11)
+      (xy 35.56 240.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3f6f844d-6480-597b-a08d-6ad5bbdb543c"))
+  (global_label "CM_3V3"
+    (shape bidirectional)
+    (at 35.56 240.03 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "91330ba4-230d-5ad9-8320-a1633440ca8b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 240.03 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 35.56 252.73)
+      (xy 35.56 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9032a28f-29c3-5e57-a757-c95c3f59635f"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 35.56 257.81 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "dca80bf9-4d3f-5c40-ba34-146a2b0d9357")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 257.81 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C")
+    (at 35.56 248.92 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "9989d7c4-b3c2-5ecd-898a-d25f3fa57c98")
+    (property "Reference" "C601"
+      (at 35.56 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "100nF"
+      (at 35.56 233.67999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 35.56 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 35.56 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 35.56 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 35.56 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "C601")
+          (unit 1))))
+    (pin "1"
+      (uuid "a47ef25c-942e-5db3-a8fb-3c46699a4541"))
+    (pin "2"
+      (uuid "31c5d971-ef1d-58a6-a4d3-f8ef561aaf9d")))
+  (wire
+    (pts
+      (xy 71.12 245.11)
+      (xy 71.12 240.03))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "63d05025-41cd-5c1a-809e-d25ccead5f1a"))
+  (global_label "5V_PERIPH"
+    (shape bidirectional)
+    (at 71.12 240.03 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "e56691ad-3e59-568b-9ccc-7f0aa38f8e30")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 71.12 240.03 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 71.12 252.73)
+      (xy 71.12 257.81))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "38a16fc4-c813-562a-b969-da464b192650"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 71.12 257.81 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "0031fe4a-ec0e-5bcc-a93d-95753edadd46")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 71.12 257.81 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C")
+    (at 71.12 248.92 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "6027a967-c487-561d-a288-4d76c436d135")
+    (property "Reference" "C602"
+      (at 71.12 229.86999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "100nF"
+      (at 71.12 233.67999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 71.12 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 71.12 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 71.12 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 71.12 248.92 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "C602")
+          (unit 1))))
+    (pin "1"
+      (uuid "1927eacb-808b-5b3e-8767-9442e8f8d444"))
+    (pin "2"
+      (uuid "19b6e340-0a2f-5b02-8f67-2d0136489871")))
+  (wire
+    (pts
+      (xy 215.9 200.66)
+      (xy 210.82 200.66))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "c8e2750b-fb8f-5d67-8d1f-56bf12cffc58"))
+  (global_label "5V_PERIPH"
+    (shape bidirectional)
+    (at 210.82 200.66 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "1d5e9150-ee82-5e17-abfa-3fab5d8b244b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 200.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 215.9 203.2)
+      (xy 210.82 203.2))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b5a3e8c8-91c3-5a01-824e-a4bef7b5791e"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 210.82 203.2 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "e93e9587-5a23-5d22-9c42-f3802337f6eb")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 215.9 205.74)
+      (xy 210.82 205.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0dac3677-98dd-5334-bbc7-b2b3a1cbf43b"))
+  (global_label "LED_DIN_01"
+    (shape bidirectional)
+    (at 210.82 205.74 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "b8d20f48-a293-5a27-9023-fd4ed0dd7fb2")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 210.82 205.74 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector_Generic:Conn_01x03")
+    (at 220.98 203.2 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3fc25391-a381-53ca-afff-f2351cf57f7e")
+    (property "Reference" "J601"
+      (at 215.89999999999998 185.42 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "RING:5V/GND/DATA carrier end"
+      (at 215.89999999999998 189.23 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 220.98 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 220.98 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 220.98 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "Ari_defined_harness_pin_order; mating_parts_TBD"
+      (at 220.98 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+          (reference "J601")
+          (unit 1))))
+    (pin "1"
+      (uuid "6d37e034-e555-5f44-8341-a7adb61474eb"))
+    (pin "2"
+      (uuid "b9d059d5-c9cc-5caf-a75b-b40a7ed40158"))
+    (pin "3"
+      (uuid "fa4a8ba7-c747-5dba-b763-45549a1e3f68")))
+  (text "Hardware privacy red indicator is on privacy sheet, never this software ring.\nButton and encoder debounce/software behavior per requirements.\nNative CM5 PWR_BUT normal press/long hold; no battery backup.\nRing uses24LEDs on separate sheet; same-board J601 can be DNP header/testpoints."
+    (at 12.7 269.24 0)
+    (effects
+      (font
+        (size 0.9 0.9))
+      (justify left))
+    (uuid "c33f95e0-b473-5dbd-9773-ea4df1f6913c"))
+  (sheet_instances
+    (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a"
+      (page "7"))))

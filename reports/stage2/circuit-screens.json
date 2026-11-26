@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-26",
+  "status": "conditional_DC_arithmetic_only",
+  "buck_enable": {
+    "resistors_ohm": [
+      100000,
+      22000
+    ],
+    "nominal_input_V": 20,
+    "nominal_EN_V": 3.6065573770491803,
+    "at_28V_VIN_and_1pct_resistor_extremes_EN_V": 5.132486388384755,
+    "EN_absolute_max_V": 6,
+    "source": "TI SLVSGM3B sections5.1/5.5; references/datasheets/tps56837.pdf",
+    "limits": "Excludes EN internal bias/current, transients and source tolerance; 28V is VIN absolute max, not approved operation. Divider is not PD contract qualification."
+  },
+  "buck_feedback": {
+    "resistors_ohm": [
+      74200,
+      10000
+    ],
+    "nominal_reference_V": 0.6,
+    "nominal_output_V": 5.052,
+    "reference_min_V": 0.591,
+    "reference_max_V": 0.609,
+    "min_with_0p1pct_resistors_V": 4.967458321678323,
+    "max_with_0p1pct_resistors_V": 5.136826606606607,
+    "source": "TI SLVSGM3B electrical characteristics, full-temperature VFB",
+    "limits": "Excludes feedback loading, dynamic regulation, ripple, layout and distribution drop; not a guaranteed CM5 input envelope."
+  },
+  "rail_good_divider": {
+    "pullup_ohm": 10000,
+    "pulldown_ohm": 100000,
+    "rail_V_assumed": 3.3,
+    "nominal_high_V": 3.0,
+    "limits": "Ignores leakage and tolerance; verify all receiving thresholds and rail-collapse waveforms."
+  },
+  "flex_reverse_blocker": {
+    "assumed_load_W": 3,
+    "assumed_voltage_V": 5,
+    "assumed_current_A": 0.6,
+    "screen_Ron_ohm": 0.12,
+    "DC_drop_V": 0.072,
+    "conduction_W": 0.043199999999999995,
+    "source": "TI SLVSEZ8A electrical characteristics; 5V Ron bound under stated test conditions",
+    "limits": "3W is a prior allocation, not a measured maximum. Does not cover startup, USB voltage limits, leakage or reverse-current transients."
+  }
+}

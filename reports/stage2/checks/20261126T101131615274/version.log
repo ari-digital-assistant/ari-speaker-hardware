@@ -1,0 +1,12 @@
+{
+  "check": "version",
+  "command": [
+    "/opt/homebrew/bin/kicad-cli",
+    "version",
+    "--format",
+    "about"
+  ],
+  "exit_code": 0,
+  "stdout": "Application: kicad-cli arm64 on arm64\n\nVersion: 10.0.8, release build\n\nLibraries:\n\twxWidgets 3.2.8 \n\tFreeType 2.14.3\n\tHarfBuzz 14.1.0\n\tFontConfig 2.17.1\n\tlibcurl/8.7.1 (SecureTransport) LibreSSL/3.3.6 zlib/1.2.12 nghttp2/1.69.0\n\nPlatform: macOS Version 27.2.1 (Build 26B131), 64 bit, Little endian, wxBase\n\nBuild Info:\n\tDate: Oct 29 2026 12:31:04\n\twxWidgets: 3.2.8 (wchar_t,wx containers)\n\tBoost: 1.90.0\n\tOCC: 7.9.3\n\tCurl: 8.7.1\n\tngspice: 45.2\n\tCompiler: Clang 16.0.0 with C++ ABI 1002\n\tKICAD_IPC_API=ON\n\tKICAD_USE_PCH=OFF\n\n",
+  "stderr": ""
+}
