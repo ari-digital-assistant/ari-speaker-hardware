@@ -6,15 +6,16 @@ Date: 25 November 2026. Status: **CM5 component direction approved; detailed arc
 
 ## Feasibility conclusion
 
-The overall platform is plausible. The original suggestions cannot yet be combined into a verified design: the stock circular ReSpeaker's host-controllable mute is insufficient evidence for physical privacy; a 16kHz playback path is inadequate for music; a single 65W supply lacks margin in the conservative simultaneous-load case; and the DMA105-4's thermal wattage rating does not establish its bass output capability.
+The overall platform is plausible. The original suggestions cannot yet be combined into a verified design: the stock circular ReSpeaker's host-controllable mute is insufficient evidence for physical privacy; a 16kHz playback path is inadequate for music; the supply must be sized from a verified operating envelope rather than treating the conservative continuous-load case as normal use; and the DMA105-4's thermal wattage rating does not establish its bass output capability.
 
-The recommendation addresses these separately: CM5 carrier, with the archived official CM4IO retained as research and the official CM5IO revision 2 archive now obtained and its pinout review still required, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and 19V/90W power. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
+The recommendation addresses these separately: CM5 carrier, with the archived official CM4IO retained as research and the official CM5IO revision 2 archive now obtained and its pinout review still required, direct 48kHz I2S digital amplifier, a split XVF3800 microphone system with physical isolation, and a compact wall-adapter/USB-C PD direction with final rating and input circuit under review. Confirm the exact Flex clock/interface and privacy circuits before schematic commitment. Retain acoustic selection as an explicit decision, not an incidental enclosure choice.
 
 ## Block diagram
 
 ```mermaid
 flowchart LR
-    PSU[Certified external 19V / 90W adapter] --> PROT[Input fuse / TVS / eFuse / reverse FET]
+    PSU[Compact certified wall adapter - rating TBD] --> PD[USB-C PD negotiation / load gating - proposal]
+    PD --> PROT[Input protection - topology and limits under review]
     PROT --> PWR[Soft power and sequencing]
     PWR --> AMP[Integrated TAS5805M PBTL + LC filter]
     PWR --> BUCK[8A-class 5V buck]
@@ -70,7 +71,7 @@ The following CM4IO sections are earlier research inputs requiring CM5-specific 
 | CM4_GPIO / module symbol and footprint | Connector arrangement, rails, GPIO_VREF, activity and boot signals | Exact socket suffix/stack height, signal budget, sequencing and independent power domains |
 | CM4_HighSpeed | USB pair and recovery, integrated GbE PHY magnetics interface | Port selection, ESD, connector placement, return paths and cable/shield termination |
 | USB2-HUB | USB2514B family, crystal, straps, reset and USB topology | Downstream power limits, unused ports, exclusive recovery path, no VBUS backfeed |
-| PSUs | Reference for enable/control concepts only | Replace 12V-derived architecture with protected 19V/90W input and appropriate converters |
+| PSUs | Reference for enable/control concepts only | Protected input/converters must be reviewed for the selected USB-C PD contract; earlier19V/90W direction is historical |
 | RTC / PCIe / HDMI / cameras / HAT / SD | Read for pin context | Omit unneeded features, do not blindly copy their pins/pull-ups or board area |
 
 The reference has many ERC/DRC findings under current rules, fully retained in [the tooling report](../../reports/tooling/TOOLCHAIN.md). They are **not accepted exceptions for Ari**. Reused nets, symbols, footprints and layout must be checked against current manufacturer documents and current stack-up. In particular, the proposed Hirose socket's per-contact current and maximum reflow profile need qualification against CM4 load and the chosen assembler; the reference design's use of a socket does not approve a new current budget or process. See the connector gate in the power calculations.
@@ -104,3 +105,5 @@ No Ari PCB outline, mounting pattern or acoustic enclosure geometry is frozen. R
 Hardware supports standard Linux audio/network/GPIO paths; it does not establish Spotify authorization/certification, Bluetooth profile behavior, multi-room synchronization, latency or API implementation. All network/Bluetooth/assistant sources must enter one final software render graph. Multi-room clocks may need rate correction in software before this graph. Prevent applications from opening an alternate physical audio route that bypasses the AEC reference. Basic operation must survive loss of WAN without relying on a mandatory vendor cloud.
 
 Current CM5 power/control selection: [CM5 carrier update](CM5_POWER_AND_CONTROL.md). Native PWR_BUT is the working approach; the separate LTC2954 is no longer in the baseline. The updated no-USB-host allocation supersedes old CM4 power totals for current selection.
+
+26November power update: [compact USB-C review](COMPACT_USB_C_POWER.md) supersedes the large90W brick recommendation. Existing19V passives/protection calculations are conditional research, not a validated USB-C input.

@@ -1,0 +1,12 @@
+PASS Required research documents - 17 required files
+PASS Local document links - 204 local links checked;
+PASS Architectural BOM fields - 36 rows; TBD is explicit and not a verified part
+PASS BOM item IDs unique - No duplicate item IDs
+PASS Expanded candidate BOM integrity - Parent bundles exist, candidate fields filled, child IDs unique; not an assembly BOM
+PASS Cost status disclosed - Current totals are TBD; unverified allowance model withdrawn
+PASS Power budget internally consistent - Allocated 5V loads agree with current; not a measured worst-case limit
+PASS Recorded KiCad execution - Reference PDF/STEP exports exit 0; warnings retained
+PASS Reference violations retained - Nonzero ERC/DRC is disclosed, not changed to a pass
+PASS PDF/STEP file signatures - Basic file identity only; no claim of geometric/electrical correctness
+PASS Stage 1 scope retained - No unapproved Ari schematic/PCB created
+PASS Reference integrity - PASS: 169 reference artifacts verified; extracted CM4IO and CM5IO are byte-identical to their archives.

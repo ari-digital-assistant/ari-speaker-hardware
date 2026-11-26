@@ -30,6 +30,8 @@ Date: 25 November 2026. Ratings are qualitative engineering judgments, not calcu
 
 No risk is closed by this register. Detailed schematic/PCB work must turn each applicable item into traceable evidence, an accepted residual limitation or a design change.
 
+26November compact-power reopening: [USB-C review](../architecture/COMPACT_USB_C_POWER.md) withdraws the large90W brick default. R06/R07/R09/R15 require PD-contract/default5V load gating, negotiated-current/cable/connector limits, inrush/renegotiation/fault protection and boot/shutdown/restoration review. Existing19V protection values are not qualified20V-PD values. Lower-power scenarios are conditional calculations, not measured maxima or approved performance reductions.
+
 Power continuation: [support-component study](../calculations/POWER_COMPONENT_STUDY.md) narrows candidates for R06/R07. DC divider windows accept the adapter tolerance; the eFuse's specified up-to-14µs OVP turnoff delay leaves fast overvoltage coordination open. Both reverse-protection support transistors are now explicit. Neither risk is closed by the calculation. Inductor fault saturation, effective capacitance, module-connector qualification and rail sequencing remain gates.
 
 Auxiliary/amplifier continuation: [domain and filter proposal](../architecture/AUXILIARY_POWER_AND_AMPLIFIER.md) records a separate standby amplifier DVDD supply, host isolation, peripheral-rail switching and two-inductor pre-filter PBTL arrangement. R09/R10/R15 remain open: supervisor delay is not a bounded arbitrary-collapse guarantee; TPS22975 lacks branch current limiting/reverse blocking; chosen inductor Isat does not by itself prove80% inductance at peak. Complete domain/fault/shutdown testing is still required.

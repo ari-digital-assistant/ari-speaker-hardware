@@ -4,6 +4,8 @@
 
 **Total project cost is TBD. The previous allowance model is withdrawn.**
 
+**26 November power correction:** the large19V/90W brick is withdrawn as the default after the creator objected to size/capacity. A compact wall-adapter/USB-C PD direction is under review; no replacement rating is approved. The historical adapter price below is comparison evidence and must not be charged into a new baseline total. See [compact power review](../architecture/COMPACT_USB_C_POWER.md).
+
 The previous £647/£447/£399/£314 totals, assumed discounts and contingency figures lacked a defensible pricing basis. They must not be used as the project budget. The original figures remain only for provenance in [withdrawn allowances](../../reports/costs/WITHDRAWN_ALLOWANCES.json) and Git history.
 
 | Quantity | Credible current unit estimate |
@@ -60,7 +62,7 @@ The [power support candidate list](../architecture/POWER_COMPONENT_CANDIDATES.cs
 
 The [auxiliary/amplifier candidate list](../architecture/AUXILIARY_AMP_CANDIDATES.csv) adds the peripheral switch, supervisor, separate amplifier LDO, domain buffer and reference passives. Six additional live LCSC tables are in the25November ledger. TPS7A2033PDBVR and the filter capacitors have MOQ/multiple5; the supervisor had only25 observed parts. Historical XAL7070-103MEC was out of stock in the main LCSC listing and its USD64.873 one-off tier is reference-only; it is superseded by Bourns SRP1038A-100M in the working filter proposal. Do not add the unavailable historical price to a prototype total.
 
-## UK adapter observation
+## Historical UK 90W adapter observation
 
 Live Farnell UK UI on25 November2026 showed [GST90A19-P1M /2815920](https://uk.farnell.com/mean-well/gst90a19-p1m/adaptor-ac-dc-19v-4-74a/dp/2815920) at **GBP45.78 exVAT**,129 in stock. At assumed20% VAT this is **GBP54.936 (GBP54.94 rounded), adapter only**. The mains lead is sold separately. Advertised standard delivery is free overGBP40; final checkout/delivery conditions are not verified. This is a sourced component observation, not a complete project cost or purchase approval. [Recorded tiers and exclusions](../../reports/costs/adapter-live-price-2026-11-25.json).
 

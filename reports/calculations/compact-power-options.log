@@ -1,0 +1,12 @@
+original_comparison_allocation 15 W audio: 44.99W input; 53.99W with chosen margin
+original_comparison_allocation 20 W audio: 50.67W input; 60.81W with chosen margin
+original_comparison_allocation 25 W audio: 56.35W input; 67.62W with chosen margin
+original_comparison_allocation 30 W audio: 62.04W input; 74.44W with chosen margin
+published_v6_working_full_white 15 W audio: 41.79W input; 50.15W with chosen margin
+published_v6_working_full_white 20 W audio: 47.47W input; 56.97W with chosen margin
+published_v6_working_full_white 25 W audio: 53.15W input; 63.78W with chosen margin
+published_v6_working_full_white 30 W audio: 58.84W input; 70.60W with chosen margin
+illustrative_capped_lighting 15 W audio: 38.66W input; 46.39W with chosen margin
+illustrative_capped_lighting 20 W audio: 44.34W input; 53.21W with chosen margin
+illustrative_capped_lighting 25 W audio: 50.02W input; 60.02W with chosen margin
+illustrative_capped_lighting 30 W audio: 55.70W input; 66.84W with chosen margin

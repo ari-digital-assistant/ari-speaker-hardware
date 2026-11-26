@@ -7,8 +7,8 @@ Date: 26 November 2026.
 | Check | Result | Evidence / limit |
 | --- | --- | --- |
 | Required research documents | PASS | 17 required files |
-| Local document links | PASS | 193 local links checked;  |
-| Architectural BOM fields | PASS | 35 rows; TBD is explicit and not a verified part |
+| Local document links | PASS | 204 local links checked;  |
+| Architectural BOM fields | PASS | 36 rows; TBD is explicit and not a verified part |
 | BOM item IDs unique | PASS | No duplicate item IDs |
 | Expanded candidate BOM integrity | PASS | Parent bundles exist, candidate fields filled, child IDs unique; not an assembly BOM |
 | Cost status disclosed | PASS | Current totals are TBD; unverified allowance model withdrawn |
