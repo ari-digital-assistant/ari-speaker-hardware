@@ -1,6 +1,6 @@
 # Stage 1 — consolidated decision packet
 
-26 November 2026. **Stage 1 acceptance remains open; Stage 2 has not started.** Read the [closeout review](STAGE1_CLOSEOUT.md) for the deliverable audit, consolidated proposal, cost evidence and the exact remaining gates. The earlier incremental packet is preserved in Git history; its outdated CM4/Hirose and large-brick assumptions are not the current recommendation.
+26 November 2026. **Stage 1 complete and creator-accepted26November2026 with primary/fallback alternatives; Stage 2 is next and has not started.** Read the [closeout review](STAGE1_CLOSEOUT.md) for the deliverable audit, consolidated proposal, cost evidence and the exact remaining gates. The earlier incremental packet is preserved in Git history; its outdated CM4/Hirose and large-brick assumptions are not the current recommendation.
 
 | Area | Current position |
 | --- | --- |
@@ -12,8 +12,8 @@
 | Boards | Four-layer carrier plus controls/ring board and privacy interposer proposed; no Ari circuit/layout exists |
 | Cost | [Sourced coverage](../calculations/STAGE1_COST_COVERAGE.md): one-prototype priced subset£330.94 before assembly and missing required items; **complete total remainsTBD**. Fee sensitivities are not all-in prices |
 
-The remaining work is explicitly gated: revision-specific Flex evidence; a coherent complete cost; creator acceptance of significant architecture; then schematic entry. The [decision register](../decisions/DECISION_REGISTER.md) retains every actual approval. The instruction “Finish stage1” does not approve unresolved circuits, purchases, a substituted microphone fallback or Stage2.
+The [Stage 2 handoff](STAGE2_HANDOFF.md) carries exact interface/privacy checks, branch selection and complete costing forward. These no longer prevent the accepted research stage from closing. The [decision register](../decisions/DECISION_REGISTER.md) retains every actual approval. The subsequent creator statement accepting the answered questions with alternatives closes Stage1; it does not establish tested performance, a final rating/price or purchase approval.
 
-The original brief requires approval before commitment to significant architecture. There is no new approval question in this packet: the creator requested parts/cost first, and a misleading incomplete total is not a sound basis for that decision. Do not ask the creator to choose routine resistors, packages or protection-chip details.
+The original brief requires approval before commitment to significant architecture. No repeated Stage1 approval is requested. Complete cost remains owed; the partial subtotal is not presented as the finished price. Do not ask the creator to choose routine resistors, packages or protection-chip details.
 
 Research [calculations](../calculations/POWER_AUDIO_ACOUSTICS.md), [architecture](../architecture/SYSTEM_ARCHITECTURE.md), [audio/privacy](../architecture/AUDIO_AND_PRIVACY.md), [BOM](../architecture/PRELIMINARY_BOM.csv), [risk register](RISK_REGISTER.md), [validation plan](../testing/VALIDATION_PLAN.md) and genuine [tool diagnostics](../../reports/tooling/TOOLCHAIN.md) remain linked engineering evidence. No physical validation or complete assembly quotation exists.

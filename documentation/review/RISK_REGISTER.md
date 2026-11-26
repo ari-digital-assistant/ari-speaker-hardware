@@ -43,3 +43,5 @@ CM5 source update: official CM5IO revision 2 uses Amphenol 10164227-1001A1RLF in
 26November USB-C risk update: [input proposal](../architecture/USB_C_INPUT_PROPOSAL.md) identifies sticky POWER_OK on detach, default5V/full-load gating,3A-vs5A cable limits, eFuse transient blanking and23V operating headroom. No source-current or hot-plug compliance result is established.
 
 Closeout26November: [consolidated review](STAGE1_CLOSEOUT.md) separates research document coverage from unsatisfied interface/cost/approval gates. [Priced cost coverage](../calculations/STAGE1_COST_COVERAGE.md) is not a complete total; economic assembly eligibility is unproven and100unit buck/supervisor sourcing exceeds observed stock.
+
+26November subsequent creator acceptance closes Stage1 research with alternatives. Risk severity is unchanged: R01/R02/R04/R09 remain wiring-commitment, prototype and release checks, not blanket research-completion holds. USB/Flex-headphone/analogue-amplifier fallback requires bandwidth/level/AEC qualification; the physical interposer requires every-path/backfeed testing. See [Stage2 handoff](STAGE2_HANDOFF.md).

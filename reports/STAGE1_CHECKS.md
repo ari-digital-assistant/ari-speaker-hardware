@@ -7,8 +7,8 @@ Date: 26 November 2026.
 | Check | Result | Evidence / limit |
 | --- | --- | --- |
 | Required research documents | PASS | 17 required files |
-| Local document links | PASS | 234 local links checked;  |
-| Architectural BOM fields | PASS | 41 rows; TBD is explicit and not a verified part |
+| Local document links | PASS | 242 local links checked;  |
+| Architectural BOM fields | PASS | 42 rows; TBD is explicit and not a verified part |
 | BOM item IDs unique | PASS | No duplicate item IDs |
 | Expanded candidate BOM integrity | PASS | Parent bundles exist, candidate fields filled, child IDs unique; not an assembly BOM |
 | Cost status disclosed | PASS | Current totals are TBD; unverified allowance model withdrawn |
@@ -22,3 +22,5 @@ Date: 26 November 2026.
 Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. CM5 wireless / 4GB / 32GB component direction: **creator-approved 25 November 2026**; CM4-based reference circuits and power allocations require CM5 review. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.
 
 Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.
+
+Creator status update26November2026: **Stage1 requirements/research complete and accepted with primary/fallback alternatives**. Stage2 is next, not started. Exact circuit/performance/privacy checks and complete cost remain open; acceptance is not a hardware test result. See `../documentation/review/STAGE2_HANDOFF.md`.

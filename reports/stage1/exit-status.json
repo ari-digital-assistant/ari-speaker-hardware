@@ -3,8 +3,8 @@
   "requested_objective": "Finish Stage1",
   "research_deliverables_documented": 11,
   "original_stage1_deliverables": 11,
-  "stage1_complete": false,
-  "stage1_accepted": false,
+  "stage1_complete": true,
+  "stage1_accepted": true,
   "stage2_authorized": false,
   "stage2_ready": false,
   "physical_tests_performed": false,
@@ -12,30 +12,30 @@
     {
       "id": "G1",
       "requirement": "Revision-specific Flex interface/clock/privacy-boundary evidence",
-      "state": "open",
+      "state": "carried_forward_to_implementation_and_validation",
       "evidence": "Current firmware README matches retained blob74aeceac961c324a31af2a06cc5503e15b115b67; publicWiki no board schematic; submitted authorized inquiry no reply evidenced",
       "next_action": "Use supplier response or explicitly agreed documented alternative; do not infer wiring"
     },
     {
       "id": "G2",
       "requirement": "Complete sourced/defensible prototype cost",
-      "state": "open",
+      "state": "open_cost_obligation_not_stage1_completion_hold",
       "evidence": "Priced-subset model exists at1/5/10/100; required cost gaps listed explicitly; complete totalsNone",
       "next_action": "Complete preliminary cost bundles and later actual BOM/CPL quotation; no invented allowances"
     },
     {
       "id": "G3",
       "requirement": "Remaining major architecture decisions",
-      "state": "not_approved",
-      "evidence": "Decision register retains actual component/product approvals only",
-      "next_action": "One concrete creator decision at a time after evidence/cost presentation"
+      "state": "stage1_framework_accepted_detailed_changes_still_reviewed",
+      "evidence": "Creator26November accepts Stage1 answers with alternatives; see ADR-017",
+      "next_action": "No repeated Stage1 signoff; discuss only material implementation changes as concrete single decisions"
     },
     {
       "id": "G4",
       "requirement": "Schematic entry",
-      "state": "not_ready",
+      "state": "next_stage_not_started",
       "evidence": "No detailed Ari CAD; G1/G3 open",
-      "next_action": "Continue only within approved Stage1 authority"
+      "next_action": "Stage2 schematics are next; implement within accepted framework and verify each affected interface before wiring commitment"
     }
   ],
   "completed_this_turn": [
@@ -58,5 +58,10 @@
     "documentation/calculations/STAGE1_COST_COVERAGE.md",
     "reports/costs/stage1-cost-coverage.json",
     "reports/stage1/package-check.log"
-  ]
+  ],
+  "stage2_status": "next_not_started; branch-specific detailed-design checks remain",
+  "creator_acceptance": "In which case, I think the pendinjg questions from stage 1 have been suitable answered, with various alternativeis",
+  "acceptance_scope": "Research stage accepted with primary/fallback routes; no electrical validation, complete cost, final power rating or spending inferred",
+  "handoff": "documentation/review/STAGE2_HANDOFF.md",
+  "stage2_entry_status": "Accepted research handoff; Stage2 not started; confirm exact facts before committing each affected circuit"
 }

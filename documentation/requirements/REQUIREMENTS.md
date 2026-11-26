@@ -64,3 +64,5 @@ These are test proposals, not achieved specifications. A meaningful listening co
 | OQ-10 | Exact microphone hardware revision, schematic and MCLK requirements? | Technical blocker: obtain evidence or verify a sample before committing the carrier interface |
 
 Questions are recorded together for review after completing the Stage 1 work; no purchases or supplier messages are authorized by this document.
+
+26November2026 Stage1 acceptance: the creator considers the pending research questions suitably answered through primary/fallback alternatives. [Stage2 handoff](../review/STAGE2_HANDOFF.md) carries exact interface/privacy/performance checks forward. Original music/privacy goals and the obligation to supply a complete cost remain; no10W-only performance compromise, final65W qualification or spending is approved.

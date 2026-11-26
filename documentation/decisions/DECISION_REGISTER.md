@@ -1,6 +1,6 @@
 # Architecture decision register
 
-Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button behavior, mono output and CM5 component choice approved on 25 November 2026; other major choices remain pending.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
+Updated26November2026. **Stage1 requirements/research complete and creator-accepted with primary/fallback approaches. Earlier component/product approvals remain recorded; detailed implementation, cost and physical validation remain open.** Research commits preserve proposals; they do not approve component purchase or schematic commitment.
 
 | ID | Proposed decision | Reason / alternatives | Status |
 | --- | --- | --- | --- |
@@ -21,6 +21,8 @@ Date: 25 November 2026. **ReSpeaker Flex component choice, rear power-button beh
 | ADR-015 | Preferred overall maximum 200mm high × 150mm wide × 150mm deep; aim smaller | Creator wants a compact home speaker and says “Try not to exceed those dimensions” | Accepted 2026-11-25 as a preferred size ceiling; actual shape, placement, PCB outline, fit, cooling and acoustic performance remain to verify. Discuss any required exceedance before changing the target |
 | ADR-016 | Prefer broad 360-degree horizontal listening coverage | Creator says “Ideally omni-directional (just like the microphone array)” | Preferred acoustic target recorded 2026-11-25; not a measured result or requirement for perfect uniformity at every frequency. Exact driver count, radial/waveguide arrangement, amplifier channels and cost remain open; retain compact-size constraint |
 
+| ADR-017 | Close Stage1 requirements/research with digital primary, USB/headphone/analogue-amplifier fallback and physical microphone interposer | Creator considers the pending research questions answered through alternatives; exact implementation and verification follow in later stages | Research-stage acceptance approved26November2026; no tested performance, final rating/total cost or spending implied |
+
 ## Recorded creator instruction — 25 November 2026
 
 The creator approved the proposed change from the original circular ReSpeaker XVF3800 to ReSpeaker Flex Circular-4, without XIAO, with: “Fair enough, change approved. next?” This accepts the component direction subject to the previously explained verification. It does not approve purchases, the detailed privacy circuit, other architectural choices or starting Stage 2.
@@ -39,7 +41,7 @@ The creator approved sending the prepared Seeed technical inquiry with “yes fi
 
 ## Stage gates
 
-- **Stage 1 → Stage 2:** record explicit creator decisions above; close exact microphone interface/MCLK and privacy-boundary evidence gaps, or record an agreed alternative. Check exact BOM availability and acoustic topology. Research/review may continue without implying approval to commit an unresolved interface.
+- **Stage 1 → Stage 2:** Stage1 research accepted26November with digital and USB/analogue alternatives and a physical microphone interposer. Carry verification into the [Stage2 handoff](../review/STAGE2_HANDOFF.md); confirm exact electrical facts before committing affected wiring. Complete costing remains owed. Stage2 has not started.
 - **Stage 2 → Stage 3:** pin-verified hierarchical schematic, calculations, documented ERC results and reviewed schematic PDF; creator/reviewer acceptance before routing per brief.
 - **Stage 3 → Stage 4:** visually reviewed layout/layers, current stack-up/impedance rules, DRC results with each exception justified, complete 3D/mechanical checks.
 - **Stage 4 → manufacture:** independent engineer review package and release approval; verified BOM/CPL/rotation and source stock; explicit separate approval to place orders/incur costs. Never treat an export as approval.
@@ -54,3 +56,9 @@ Future approvals should name the ADR, choice, date and creator instruction. Pres
 ## 26 November research closeout status
 
 The creator instructed “Finish stage1”. This authorizes completing Stage1 research and consolidation, not inventing missing evidence, approving pending architecture or starting detailed schematics. The [closeout report](../review/STAGE1_CLOSEOUT.md) maps the original research deliverables and separates document completion from creator acceptance and engineering readiness. Complete prototype costing remains unresolved; the [cost coverage](../calculations/STAGE1_COST_COVERAGE.md) supplies reproducible partial figures without restoring arbitrary allowances. No new architectural acceptance is inferred.
+
+## Creator acceptance of Stage 1 —26November2026
+
+After discussion of the built-in10W amplifier, physical microphone-ribbon interposer and the Flex headphone-output/external-amplifier alternative, the creator said: “In which case, I think the pendinjg questions from stage 1 have been suitable answered, with various alternativeis”. Record Stage1 as complete and accepted on that basis. This supersedes the earlier research-stage not-ready disposition; it is not an assertion that the unanswered support inquiry has been answered.
+
+Accepted research approaches: retain the shared digital audio/reference route; retain USB through Flex's headphone output into a stronger analogue-input amplifier as a fallback; use a physically controlled power/signal interposer between core and microphone board. Exact branch selection, 48kHz/music/AEC performance, connector orientation, backfeed and power restoration remain implementation/validation tasks. No decision to rely solely on10W, change the target sound, accept65W as proven sufficient, approve a complete price or incur costs is recorded. No repeated signoff of Stage1 is needed.

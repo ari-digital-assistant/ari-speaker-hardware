@@ -86,6 +86,11 @@ def main():
         lines.append(f'| {name} | {"PASS" if success else "FAIL"} | {detail} |')
     lines += ['', 'Physical tests: **not performed**. ReSpeaker Flex component choice: **creator-approved 25 November 2026**, subject to interface/privacy checks. Rear power-button behavior: **creator-approved 25 November 2026**; exact circuit/timing and other architectural choices pending. Mono output: **creator-approved 25 November 2026**; amplifier/driver/interface choices remain proposed. CM5 wireless / 4GB / 32GB component direction: **creator-approved 25 November 2026**; CM4-based reference circuits and power allocations require CM5 review. Ari ERC/DRC: **not applicable yet; no Ari design exists**. Reference ERC/DRC contain violations and inherited ignored categories as documented in `tooling/TOOLCHAIN.md`.', '',
               'Reproduce: `/usr/bin/python3 scripts/check_stage1.py`.']
+    status_path = ROOT / 'reports/stage1/exit-status.json'
+    if status_path.exists():
+        stage_status = json.loads(status_path.read_text())
+        if stage_status.get('stage1_accepted'):
+            lines += ['', 'Creator status update26November2026: **Stage1 requirements/research complete and accepted with primary/fallback alternatives**. Stage2 is next, not started. Exact circuit/performance/privacy checks and complete cost remain open; acceptance is not a hardware test result. See `../documentation/review/STAGE2_HANDOFF.md`.']
     (ROOT / 'reports/STAGE1_CHECKS.md').write_text('\n'.join(lines) + '\n')
     for name, success, detail in results: print(('PASS' if success else 'FAIL'), name, '-', detail.rstrip())
     if failures: raise SystemExit(1)

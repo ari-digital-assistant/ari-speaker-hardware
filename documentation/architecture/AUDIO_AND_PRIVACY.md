@@ -2,7 +2,13 @@
 
 **CM5 migration status — 25 November 2026:** CM5104032 wireless / 4GB / 32GB component direction is approved. CM4-specific interfaces, power/current allocations and tests retained below are earlier research requiring CM5 review. They do not establish CM5 pin compatibility, supply sizing or thermal performance.
 
-Status: **ReSpeaker Flex component choice approved 25 November 2026; proposed circuit architecture is not an electrically validated implementation**. Manufacturer interface evidence is available; exact module connector/MCLK details and the isolation circuit remain blocking verification work.
+Status: **ReSpeaker Flex component choice approved 25 November 2026; proposed circuit architecture is not an electrically validated implementation**. Manufacturer interface evidence is available; exact module connector/MCLK details and the isolation circuit require verification before committing affected wiring and before privacy release; these are no longer Stage1 completion holds.
+
+## Stage 1 acceptance update —26November2026
+
+The creator accepted the research-stage answers and alternatives. The digital route below remains the primary proposal. A second supported integration approach is now explicitly carried forward: hostUSB → Flex playback/headphone output → appropriately matched analogue-input power amplifier → passive two-way loudspeaker. The headphone output does not feed TAS5805M directly; a different analogue-input amplifier is needed. Do not use the built-in10W Class-D speaker terminals as a normal line input. See [Stage2 handoff](../review/STAGE2_HANDOFF.md).
+
+The physical microphone interposer is accepted as the research solution: disconnect microphone power and relevant non-ground signals through hardware independent of host/XMOS control, with a separate physical red indicator. The public24-contact table is a design starting point, with connector/orientation/every-path checks before detailed wiring and bench evidence before a privacy guarantee. Seeed confirmation remains useful; it is not a Stage1 completion hold. No alternate circuit is claimed validated.
 
 ## Music and AEC signal path
 

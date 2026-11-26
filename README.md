@@ -1,10 +1,10 @@
 # Ari Speaker hardware
 
-**Stage 1 consolidated for review; acceptance remains open. Exact Flex interface evidence, complete prototype costing and remaining architecture approvals are unresolved. Stage 2 has not started.**
+**Stage 1 — requirements and research: complete and creator-accepted on 26 November 2026, with primary and fallback approaches recorded. Stage 2 — schematic design: next, not started. Detailed verification and complete prototype costing remain open work.**
 
 A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. No Ari schematic, PCB layout or manufacturing release exists yet. Independent electronics review and physical validation remain mandatory.
 
-Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md). It links the recommendation, cost limitations and gates before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
+Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md) links the recommendation, cost limitations and gates before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
 
 ## Engineering documents
 
@@ -35,6 +35,8 @@ Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md
 These scripts use the existing Python standard library. `scripts/extract_pdf_text.swift` uses installed macOS PDFKit. No additional dependencies were installed. To repeat the **reference-only** KiCad diagnostics, run `/usr/bin/python3 scripts/check_toolchain.py`; its outputs belong in `reports/tooling`, never `manufacturing/`.
 
 ## Current recommendation
+
+Stage 1 acceptance covers the researched architecture and alternatives. The [Stage 2 handoff](documentation/review/STAGE2_HANDOFF.md) records the digital playback route, the Flex USB/headphone-to-analogue-amplifier fallback and the physical microphone interposer. Waiting for Seeed confirmation is not a condition of completing Stage 1. This acceptance does not establish missing electrical facts or a complete cost.
 
 Use the approved CM5 wireless 4GB/32GB (CM5104032) component direction, subject to carrier/power/thermal verification. The remaining architecture is provisional: a dedicated 48kHz I2S music path to a TI TAS5805M in mono PBTL; a ReSpeaker Flex circular array with a custom microphone isolation interposer; and a compact USB-C PD wall-adapter direction under review, with final rating/input circuitry still to determine. A bass/midrange driver plus tweeter is now conditionally approved, subject to compact home-speaker size and cost checks; exact parts and dimensions remain open. The original DMA105-4/PR combination is a useful acoustic evaluation baseline, but is **not accepted as meeting the music-quality requirement**. The bass model predicts excursion limits well before a continuous 25W full-band signal is safe.
 

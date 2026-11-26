@@ -1,6 +1,8 @@
 # Stage 1 closeout review
 
-26 November 2026. **Research deliverables assembled; Stage 1 acceptance and Stage 2 entry are NOT complete.** The creator requested completion of Stage 1. This report replaces repeated incremental milestone summaries with one bounded review of what exists, what is recommended and what genuinely remains unresolved. It does not label unresolved requirements as passed.
+26 November 2026. **Stage 1 complete and creator-accepted with researched alternatives. Stage 2 is next and has not started.**
+
+The creator subsequently stated: “In which case, I think the pendinjg questions from stage 1 have been suitable answered, with various alternativeis”. This accepts the research-stage resolution through primary/fallback approaches. The earlier not-ready audit is retained as historical evidence; unresolved implementation checks now follow the [Stage 2 handoff](STAGE2_HANDOFF.md). Complete prototype costing remains an outstanding obligation, not an approved price or an item silently priced at zero. The creator requested completion of Stage 1. This report replaces repeated incremental milestone summaries with one bounded review of what exists, what is recommended and what genuinely remains unresolved. It does not label unresolved electrical, acoustic, privacy or cost verification as passed.
 
 ## Product proposal to carry forward
 
@@ -16,7 +18,7 @@ Keep approved behavior: rear brief-press on/clean shutdown and long-hold force-o
 
 ## Original Stage 1 deliverable audit
 
-The [original brief](../requirements/ORIGINAL_BRIEF.md), section14, requests research deliverables including identification of unresolved requirements. An unresolved physical test is not itself a missing research document; it must remain a clearly assigned later gate. This distinction does not turn missing interface documentation or a missing cost into a pass.
+The [original brief](../requirements/ORIGINAL_BRIEF.md), section14, requests research deliverables including identification of unresolved requirements. An unresolved physical test is not itself a missing research document; it must remain a clearly assigned later gate. Stage 1 acceptance records a decision to proceed on the researched alternatives; it does not establish missing interface facts or a missing total cost.
 
 | Original deliverable | Current evidence | Result |
 | --- | --- | --- |
@@ -28,11 +30,11 @@ The [original brief](../requirements/ORIGINAL_BRIEF.md), section14, requests res
 | Research primary datasheets/reference designs | [Source manifest](../../references/sources.json), retained originals and documented retrieval gaps | Done with named source gaps |
 | Download relevant materials | Official CM4IO/CM5IO originals, manufacturer PDFs/models, integrity inventory | Done with named source gaps |
 | Evaluate alternatives | CM4/CM5, microphone/cutoff approaches, digital/analogue audio, acoustic and compact-power studies | Done |
-| Develop system architecture | [Architecture](../architecture/SYSTEM_ARCHITECTURE.md), audio/privacy and USB-C proposals | Conditional proposal complete; interface commitment blocked |
+| Develop system architecture | [Architecture](../architecture/SYSTEM_ARCHITECTURE.md), audio/privacy and USB-C proposals | Research proposal accepted with alternatives; verify exact interface before wiring commitment |
 | Preliminary BOM | [Architectural BOM](../architecture/PRELIMINARY_BOM.csv), expanded candidate tables; unknowns explicitlyTBD | Present; not an assembly/purchase BOM |
 | Engineering risks/questions | [Risk register](RISK_REGISTER.md), [validation plan](../testing/VALIDATION_PLAN.md), gates below | Done |
 
-The original additional costing requirement and the creator's parts-first/full-cost instruction are **not satisfied by a partial subtotal**. Creator approval of remaining significant architecture is also outstanding. Therefore this audit does not mark the whole stage accepted or authorize Stage 2.
+The original additional costing requirement and the creator's parts-first/full-cost instruction are **not satisfied by a partial subtotal**. The creator has nevertheless accepted completion of the requirements/research stage with alternatives. Cost completion remains tracked work; this is not a cost waiver, spending approval or claim that every detailed circuit/MPN is fixed.
 
 ## What the cost evidence actually says
 
@@ -42,19 +44,21 @@ Adding the published-fee scenarios gives£418.57 for the economic assumption or�
 
 Explicitly unpriced are the remaining input protection/gating, precision and bulk passives, actual FPC/harness/service connectors, physical privacy switch/indicator/buttons, passive crossover, acoustic finishing, printed assembly and freight/import/payment costs. Actual fabrication/assembly quote needs schematic-derived BOM/CPL and board data. No reference CAD was uploaded in place of an Ari design. The100unit sourcing scenario also exceeds observed buck/supervisor stock; CM5 and woofer backorder observations prevent calling the basket immediately buildable. No artificial volume discount is applied to modules or drivers.
 
-## Remaining gates and concrete actions
+## Work carried into the schematic and prototype stages
 
-| Gate | Close condition | Current state / action |
+| Item | Stage 1 disposition | Later verification |
 | --- | --- | --- |
-| G1: Flex interface evidence | Exact hardware revision, connector orientation/mapping, all mic power/backfeed routes, clock directions/MCLK requirements and supported48kHz firmware configuration | **Open external evidence gate.** Public Wiki gives a connector table but not sufficient revision-specific electrical documentation. Current official firmware README re-read26November matches the retained blob `74aeceac961c324a31af2a06cc5503e15b115b67`; it supplies no new clock schematic. [Authorized inquiry](../sourcing/SEEED_FLEX_TECHNICAL_INQUIRY.md) was submitted25November; no reply is evidenced. Do not invent pin wiring or switch to another module/fallback silently |
-| G2: complete cost | Resolve remaining BOM bundles with source/quantity/price or a defensible explicitly estimated basis; quote actual assembly when data exists | **Open.** Priced coverage and fee formulas are now provided. Missing prices are not zero; no arbitrary contingency or unsupported all-in range |
-| G3: architecture acceptance | Creator accepts remaining significant power/audio/board choices, one at a time, after a concrete recommendation/cost review | **Open.** Existing approvals are retained; “Finish stage1” is not blanket approval of unresolved changes or spending |
-| G4: schematic readiness | G1 resolved or an explicitly agreed documented alternative; coherent power/crossover/clock topology and exact interface sources | **Not ready.** Detailed Ari schematic remains absent, as required by current authority |
+| Flex digital audio | Shared48kHz digital path retained; USB through Flex headphone output into an analogue-input amplifier accepted as a fallback approach | Confirm clock/pad/firmware facts before committing I2S wiring; assess fallback bandwidth, levels, mono mixing and AEC before selecting it |
+| Microphone privacy | Physical interposer between core and separate array accepted as the research solution | Verify FPC orientation and every power/non-ground signal, independently controlled isolation/red indicator, backfeed and reconnection behavior; do not invent a footprint |
+| Power/audio/board details | Compact wall format, adequate separate amplifier and integrated carrier remain the design direction with alternatives | Final contract/protection values, amplifier/crossover load and layer count follow design work; a material product compromise still needs one creator decision |
+| Complete cost | Explicit priced coverage retained; unresolved total disclosed | Finish component bundles and fabrication/assembly estimates as the detailed design becomes concrete; obtain actual quotes before purchase |
+
+The manufacturer inquiry remains useful supplementary evidence. It is **not a blanket hold on Stage 1 completion**. Neither analogue fallback nor physical interposer is claimed tested. See [Stage 2 handoff](STAGE2_HANDOFF.md) for branch-specific acceptance checks.
 
 Circuit implementation tasks—exact pull-ups/precision values, eFuse timing/TVS/SOA, verified pin assignments, complete carrier decoupling and crossover impedance—belong to the authorized schematic stage after architectural evidence/decisions. Actual board placement/routing and mechanical exports belong to Stage3. Privacy, AEC, acoustic quality, thermal behavior and reliability require physical validation; their documented plans are not test results. Bench work also needs separate equipment/hardware procurement approval; none has been ordered.
 
 ## Validation and release status
 
-Research calculations are arithmetic/linear screens. Package integrity, local links, BOM fields, original-reference hashes and preservation of genuine ERC/DRC findings are checked by `scripts/check_stage1.py`. An additional closeout check records the unmet G1–G4 gates separately from document-integrity success. Reference ERC791findings and DRC712findings remain retained; there is no Ari ERC/DRC result, schematic, PCB, assembly quotation, manufacturing release or physical validation.
+Research calculations are arithmetic/linear screens. Package integrity, local links, BOM fields, original-reference hashes and preservation of genuine ERC/DRC findings are checked by `scripts/check_stage1.py`. The pre-acceptance audit remains retained separately from the subsequent creator acceptance and handoff; its earlier not-ready state is not rewritten into a test pass. Reference ERC791findings and DRC712findings remain retained; there is no Ari ERC/DRC result, schematic, PCB, assembly quotation, manufacturing release or physical validation.
 
 No dependencies installed, no supplier follow-up sent, no paid work commissioned, no order/cart saved, no manufacturer upload and no remote push occurred during this closeout work. The only earlier supplier communication remains the specifically authorized Seeed inquiry.
