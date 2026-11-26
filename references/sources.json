@@ -362,5 +362,26 @@
     "url": "https://www.ti.com/lit/ds/symlink/txu0104.pdf",
     "retrieved_date": "2026-11-25",
     "purpose": "Host-to-amplifier domain buffer candidate"
+  },
+  {
+    "path": "datasheets/bourns-srp1038a.pdf",
+    "publisher": "Bourns",
+    "url": "https://www.bourns.com/docs/product-datasheets/srp1038a.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "Amplifier output-inductor replacement candidate; verify current and bias curves"
+  },
+  {
+    "path": "datasheets/ws2812b-2020-v6.pdf",
+    "publisher": "Worldsemi",
+    "url": "https://www.world-semi.com/downloads/datasheets/en/ws2812b-2020-v6-1.0.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "Current2020 LED candidate; primary download link from manufacturer product page"
+  },
+  {
+    "path": "datasheets/txu0101.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/txu0101.pdf",
+    "retrieved_date": "2026-11-26",
+    "purpose": "Powered-off-safe LED data-domain translator candidate"
   }
 ]

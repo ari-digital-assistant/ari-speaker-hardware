@@ -1,0 +1,12 @@
+[
+  {
+    "path": "datasheets/ws2812b-2020-v6.pdf",
+    "status": "downloaded",
+    "sha256": "b09737faa695f6acca16612d3da658da6692fbf4366047083dad84809d452bca"
+  },
+  {
+    "path": "datasheets/txu0101.pdf",
+    "status": "downloaded",
+    "sha256": "e8cbdac70666f37b26a7217f740cdd42c0d3163253df9cea4bdb7fcbd0f1c276"
+  }
+]

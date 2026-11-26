@@ -35,7 +35,7 @@ def main():
         cases.append(dict(vin_v=vin, vout_v=vout, inductance_h=inductance,
                           frequency_hz=frequency, ripple_peak_to_peak_a=ripple,
                           peak_a=current + ripple / 2, valley_a=current - ripple / 2,
-                          rms_a=rms, copper_loss_at_25c_max_dcr_w=rms ** 2 * .0143))
+                          rms_a=rms, copper_loss_at_25c_max_dcr_w=rms ** 2 * .0155))
     # Two independent input-referenced divider candidates, not the shared
     # three-resistor divider of the industrial reference example.
     uv = divider_corners(133000, 10000, [1.176, 1.224], .001, 150e-9)
@@ -43,10 +43,10 @@ def main():
     connector_loop_ohm = .090 / 6 * 2  # Ideal equal sharing only.
     drop = 2.5 * connector_loop_ohm
     low_supply_input_a = 62.04 / 18.24
-    result = dict(date='2026-11-25', status='proposal_arithmetic_not_validated',
+    result = dict(date='2026-11-26', status='proposal_arithmetic_not_validated',
         sources=dict(buck='SLVSGM3B January2024 sections5.5,7.2/Table7-2',
                      efuse='SLVSE94G June2024 sections6.5,9.2.2',
-                     inductor='Coilcraft XAL7070 Document856 revised2026-02-25; archived original',
+                     inductor='Bourns SRP1038A Rev08/21;4R7M replacement working candidate',
                      adapter='MEAN WELL GST90A; 19V +/-4%'),
         assumptions=dict(resistor_tolerance_fraction=.001,
                          resistor_tcr_and_pcb_leakage='not yet included',
@@ -60,6 +60,10 @@ def main():
         maximum_rms_a=max(c['rms_a'] for c in cases),
         maximum_valley_a=max(c['valley_a'] for c in cases),
         ilim1_minimum_valley_threshold_a=6,
+        inductor_candidate=dict(mpn='SRP1038A-4R7M',nominal_l_h=4.7e-6,
+            maximum_dcr25c_ohm=.0155,current_at20pct_l_drop25c_a=17,
+            reference_rms_for40c_rise_a=10,
+            limits='Initial tolerance,hot bias/core losses,layout and17.25A fault-current corner remain to qualify'),
         uvlo_rising=uv, ovp_rising=ov,
         efuse_current_limit=dict(rilim_ohm=4020,
             manufacturer_table_minimum_a=4.185,manufacturer_table_typical_a=4.5,
@@ -80,8 +84,8 @@ def main():
             amplifier_operating_maximum_v=26.4,buck_operating_maximum_v=28,
             outcome='DC thresholds can be below downstream limits; fast-transient protection NOT established'),
         limitations=['No schematic, switching simulation, stability proof or bench test',
-                     'Inductor Isat15.2A is typical30% reduction at25C, not a hard fault-current rating',
-                     '17.25A maximum high-side current-limit corner still requires short-circuit/inductor review',
+                     'Bourns17A/20pct-drop and10Arms reference conditions do not establish hot board limits',
+                     '17.25A maximum high-side current-limit corner exceeds17A20pct-drop reference and still requires short-circuit/inductor review',
                      'Capacitance bias/aging, resistor TCR, losses, rail transients and thermal derating remain open',
                      'Final input TVS, damping, connector and auxiliary rail gating remain unselected'])
     # Arithmetic sanity checks with independent relations, not circuit validation.

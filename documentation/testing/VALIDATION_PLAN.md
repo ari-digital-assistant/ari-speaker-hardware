@@ -31,6 +31,8 @@ Power selection follow-up: the [component study](../calculations/POWER_COMPONENT
 
 Auxiliary/amp follow-up: use the [domain/support proposal](../architecture/AUXILIARY_POWER_AND_AMPLIFIER.md) to test CM5 and auxiliary rails in every power order, TXU0104 OE/high-impedance transitions, all I2C/FAULT/SDOUT/Flex backfeed paths, switched-5V boot/inrush/short-circuit behavior and EEPROM halt/restoration settings. Measure amp startup/hard-clipping current and effective output inductance at peak; compare loaded filter response with the ideal estimate. Record the actual6ms-or-longer normal shutdown requirement for the chosen gain/ramp settings. No prototype pass is implied by adding these tests.
 
+26November follow-up: qualify new Bourns4.7/10µH footprints, loaded/hot inductance, DCR/core heating and buck stability. For [WS2812B-2020-V6/TXU0101](../architecture/LED_RING_SELECTION.md), verify supplied revision/orientation, true SPI-divider rate and receiver-level T0H/T0L/T1H/T1L/bit/reset intervals against the retainedV1.4 table. Test a continuous24-pixel frame, OE/rail collapse, brightness/night-mode/current, EMI/audio coupling and diffuser temperature. Do not substitute a generic WS2812 timing recipe or count the ring as the independent privacy indicator.
+
 ## B. Assembly and unpowered inspection
 
 Inspect revision markings, solder joints/bridges, polarity, exposed-pad solder, connector orientation and mechanical stand-offs against reviewed assembly drawings. Inspect module sockets with magnification before fitting a Compute Module. Confirm no screw/insert can touch copper or the antenna keepout.

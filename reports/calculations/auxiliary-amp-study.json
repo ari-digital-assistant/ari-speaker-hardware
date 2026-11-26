@@ -1,5 +1,5 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "status": "conditional_component_screen_not_physical_validation",
   "source_revisions": {
     "switch": "SLVSDD0B September2017",
@@ -7,7 +7,7 @@
     "supervisor": "SBVS050N August2026",
     "buffer": "SCES937B February2025",
     "amplifier": "SLASEH5D November2020; Figure8-9/Table8-5",
-    "inductor": "Coilcraft Document856 February2026"
+    "inductor": "Bourns SRP1038A Rev08/21; replacement100M candidate"
   },
   "peripheral_switch": {
     "allocated_dc_a": 2.04,
@@ -51,6 +51,60 @@
     }
   },
   "filter_corners": [
+    {
+      "inductance_per_leg_h": 6.4e-06,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 80418.21583419757,
+      "q": 0.6184658438426491,
+      "gain_at_20khz_db": -0.17795178783953772,
+      "gain_at_768khz_db": -39.229947416493125
+    },
+    {
+      "inductance_per_leg_h": 6.4e-06,
+      "capacitance_per_leg_f": 6.12e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 80418.21583419757,
+      "q": 0.9276987657639737,
+      "gain_at_20khz_db": 0.21367323033598123,
+      "gain_at_768khz_db": -39.16070749054937
+    },
+    {
+      "inductance_per_leg_h": 6.4e-06,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 76291.41822092462,
+      "q": 0.6519202405202649,
+      "gain_at_20khz_db": -0.12406313988626358,
+      "gain_at_768khz_db": -40.13094210975514
+    },
+    {
+      "inductance_per_leg_h": 6.4e-06,
+      "capacitance_per_leg_f": 6.8e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 76291.41822092462,
+      "q": 0.9778803607803973,
+      "gain_at_20khz_db": 0.2726818195733373,
+      "gain_at_768khz_db": -40.07475898934538
+    },
+    {
+      "inductance_per_leg_h": 6.4e-06,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 4,
+      "resonance_hz": 72741.01315414114,
+      "q": 0.6837397165588672,
+      "gain_at_20khz_db": -0.0699011168235435,
+      "gain_at_768khz_db": -40.94903757398298
+    },
+    {
+      "inductance_per_leg_h": 6.4e-06,
+      "capacitance_per_leg_f": 7.48e-07,
+      "resistive_load_ohm": 6,
+      "resonance_hz": 72741.01315414114,
+      "q": 1.0256095748383007,
+      "gain_at_20khz_db": 0.3320603755923447,
+      "gain_at_768khz_db": -40.90255262522946
+    },
     {
       "inductance_per_leg_h": 8e-06,
       "capacitance_per_leg_f": 6.12e-07,
@@ -219,31 +273,44 @@
       "nominal_4ohm_electrical_w": 15,
       "rms_a": 1.9364916731037085,
       "sine_peak_a": 2.738612787525831,
-      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.15127500000000002
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.225
     },
     {
       "nominal_4ohm_electrical_w": 20,
       "rms_a": 2.23606797749979,
       "sine_peak_a": 3.1622776601683795,
-      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.20170000000000005
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.30000000000000004
     },
     {
       "nominal_4ohm_electrical_w": 25,
       "rms_a": 2.5,
       "sine_peak_a": 3.5355339059327378,
-      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.252125
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.375
     },
     {
       "nominal_4ohm_electrical_w": 30,
       "rms_a": 2.7386127875258306,
       "sine_peak_a": 3.872983346207417,
-      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.30255
+      "two_inductor_copper_loss_at_25c_max_dcr_w": 0.44999999999999996
     }
   ],
+  "output_inductor_screen": {
+    "mpn": "SRP1038A-100M",
+    "effective_minimum_required_at768khz_bd_h": 4.000000000000001e-06,
+    "chosen_screen_l_h": 6.400000000000001e-06,
+    "chosen_screen_note": "-20% initial tolerance then-20% bias sensitivity; not a guaranteed full-temperature manufacturer limit",
+    "startup_peak_screen_a": 1.9805601774517232,
+    "hard_clipping_ti_equation_screen_a": 2.010091145833333,
+    "deliberately_conservative_sine_plus_clipping_screen_a": 5.88307449204075,
+    "manufacturer_25c_current_at20pct_inductance_drop_a": 12,
+    "manufacturer_rms_for40c_reference_rise_a": 7.5,
+    "maximum_dcr25c_ohm": 0.03,
+    "thermal_bias_short_circuit_gate": "Still requires actual peak waveforms,temperature,inductance and fault review"
+  },
   "limitations": [
     "One amplifier with passive two-way crossover remains a proposal; actual complex load not measured",
     "Ideal differential LC result excludes DCR/ESR, ferrite/core loss, capacitor bias, speaker impedance and layout",
-    "XAL7070-103 candidate requires >=8uH at peak current;7.5A typical30pct-drop Isat alone does not prove this",
+    "Bourns12A/20pct-drop and7.5A/40C-rise figures are25C reference conditions, not validated board limits",
     "Startup/hard-clipping currents, amplifier startup and6ms normal shutdown timing require separate review/tests",
     "TXU0104 disabled outputs require explicit low state on amp PDN; I2C/FAULT/SDOUT and Flex crossings remain separate checks",
     "No automatic increase or decrease of the existing overall adapter allocation"
@@ -255,6 +322,8 @@
     "supervisor_falling_max_below_cm_rail_min": true,
     "filter_dc_unity": true,
     "resonance_rounded_hand_check": true,
-    "copper_loss_proportional_to_power": true
+    "copper_loss_proportional_to_power": true,
+    "screened_inductance_above_scaled_minimum": true,
+    "conservative_peak_below_25c_20pct_drop_current": true
   }
 }

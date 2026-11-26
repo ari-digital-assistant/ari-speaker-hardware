@@ -21,6 +21,8 @@ The subsequent [power-component study](../calculations/POWER_COMPONENT_STUDY.md)
 
 The [auxiliary and amplifier continuation](AUXILIARY_POWER_AND_AMPLIFIER.md) proposes TPS22975DSGR peripheral switching, TPS3808G33DBVR rail supervision, a separate TPS7A2033PDBVR amplifier DVDD supply and TXU0104PWR signal-domain buffering. These advance component selection; they do not close the sequencing, backfeed, transient, connector, thermal or sourcing gates. The external auxiliary rail is never tied to CM5_3.3V/GPIO_VREF. Normal shutdown and automatic outage restart still need the exact CM5 EEPROM/OS tests.
 
+26November working-part update: Bourns SRP1038A-4R7M replaces the buck inductor and SRP1038A-100M replaces the source-blocked amplifier inductors, with new footprints and revised loss screens. The [LED ring selection](LED_RING_SELECTION.md) chooses WS2812B-2020-V6 and TXU0101DCKR instead of the older LED/buffer comparison. Its existing60mA-per-LED power allocation remains until measurement; no adapter downsizing is inferred. All choices remain proposals withinStage1.
+
 ## Updated allocation calculation
 
 [Reproducible result](../../reports/calculations/cm5-power-budget.json): run `scripts/cm5_power_budget.py`. CM5 Appendix B.3 calls for a design accommodating 5V at up to 2.5A. Allocate 12.5W to the module, 3W to Flex, 7.2W to the comparison 24-LED ring and 2W to carrier/3V3/controls. The latter three remain unmeasured allocations; exact ring choice is not frozen. Removed external USB host allocation is zero. No independent Ethernet power saving is invented.

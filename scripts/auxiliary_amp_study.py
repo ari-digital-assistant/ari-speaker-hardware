@@ -38,7 +38,7 @@ def main():
     illustrative_cap_max = 470e-6 * 1.2
     charging_current = illustrative_cap_max / (slew_us_per_v * 1e-6)
     cases=[]
-    for l,c,r in itertools.product([8e-6,10e-6,12e-6], [.612e-6,.68e-6,.748e-6], [4,6]):
+    for l,c,r in itertools.product([6.4e-6,8e-6,10e-6,12e-6], [.612e-6,.68e-6,.748e-6], [4,6]):
         cases.append(dict(inductance_per_leg_h=l, capacitance_per_leg_f=c,
             resistive_load_ohm=r, resonance_hz=1/(2*math.pi*math.sqrt(l*c)),
             q=r/2*math.sqrt(c/l),
@@ -51,7 +51,17 @@ def main():
         rms=math.sqrt(watts/4)
         audio.append(dict(nominal_4ohm_electrical_w=watts,rms_a=rms,
             sine_peak_a=rms*math.sqrt(2),
-            two_inductor_copper_loss_at_25c_max_dcr_w=2*rms*rms*.02017))
+            two_inductor_copper_loss_at_25c_max_dcr_w=2*rms*rms*.030))
+    # Table8-2 BD >12V:10uH at384kHz, frequency scaling to768kHz gives5uH.
+    # TI's80% effective-L condition is therefore4uH for this operating case.
+    required_effective_l = .8 * 10e-6 * 384e3 / 768e3
+    screening_l = 10e-6 * .8 * .8
+    startup = []
+    for cap in [.612e-6,.748e-6]:
+        startup.append(19.76*math.sqrt(cap/screening_l)*
+                       math.sin(.5/(768e3*math.sqrt(screening_l*cap))))
+    clipping = .5 * 19.76 / (768e3 * screening_l)
+    conservative_peak = audio[-1]['sine_peak_a'] + clipping
     checks=dict(
         ldo_supply_in_device_range=vmin>3.3+.145 and vmax<6,
         ldo_output_in_amp_dvdd_range=ldo_min>1.62 and ldo_max<3.63,
@@ -59,12 +69,14 @@ def main():
         supervisor_falling_max_below_cm_rail_min=3.07*1.015<3.3*.95,
         filter_dc_unity=filter_gain(0,10e-6,.68e-6,4)==1,
         resonance_rounded_hand_check=math.isclose(nominal['4']['resonance_hz'],61.03e3,rel_tol=.0001),
-        copper_loss_proportional_to_power=math.isclose(audio[-1]['two_inductor_copper_loss_at_25c_max_dcr_w'],2*audio[0]['two_inductor_copper_loss_at_25c_max_dcr_w']))
-    result=dict(date='2026-11-25',status='conditional_component_screen_not_physical_validation',
+        copper_loss_proportional_to_power=math.isclose(audio[-1]['two_inductor_copper_loss_at_25c_max_dcr_w'],2*audio[0]['two_inductor_copper_loss_at_25c_max_dcr_w']),
+        screened_inductance_above_scaled_minimum=screening_l>required_effective_l,
+        conservative_peak_below_25c_20pct_drop_current=conservative_peak<12)
+    result=dict(date='2026-11-26',status='conditional_component_screen_not_physical_validation',
         source_revisions=dict(switch='SLVSDD0B September2017',ldo='SBVS338H July2024',
             supervisor='SBVS050N August2026',buffer='SCES937B February2025',
             amplifier='SLASEH5D November2020; Figure8-9/Table8-5',
-            inductor='Coilcraft Document856 February2026'),
+            inductor='Bourns SRP1038A Rev08/21; replacement100M candidate'),
         peripheral_switch=dict(allocated_dc_a=peripheral_a,with_20pct_margin_a=margin_a,
             conditional_ron_ohm=ron,voltage_drop_at_margin_v=margin_a*ron,
             dissipation_at_margin_w=margin_a**2*ron,
@@ -84,9 +96,19 @@ def main():
             sense_to_reset_delay_typical_us=20,
             note='20us is typical, not maximum; cannot guarantee preemptive isolation for arbitrary rail collapse'),
         filter_nominal=nominal,filter_corners=cases,audio_current_cases=audio,
+        output_inductor_screen=dict(mpn='SRP1038A-100M',
+            effective_minimum_required_at768khz_bd_h=required_effective_l,
+            chosen_screen_l_h=screening_l,
+            chosen_screen_note='-20% initial tolerance then-20% bias sensitivity; not a guaranteed full-temperature manufacturer limit',
+            startup_peak_screen_a=max(startup),hard_clipping_ti_equation_screen_a=clipping,
+            deliberately_conservative_sine_plus_clipping_screen_a=conservative_peak,
+            manufacturer_25c_current_at20pct_inductance_drop_a=12,
+            manufacturer_rms_for40c_reference_rise_a=7.5,
+            maximum_dcr25c_ohm=.030,
+            thermal_bias_short_circuit_gate='Still requires actual peak waveforms,temperature,inductance and fault review'),
         limitations=['One amplifier with passive two-way crossover remains a proposal; actual complex load not measured',
             'Ideal differential LC result excludes DCR/ESR, ferrite/core loss, capacitor bias, speaker impedance and layout',
-            'XAL7070-103 candidate requires >=8uH at peak current;7.5A typical30pct-drop Isat alone does not prove this',
+            'Bourns12A/20pct-drop and7.5A/40C-rise figures are25C reference conditions, not validated board limits',
             'Startup/hard-clipping currents, amplifier startup and6ms normal shutdown timing require separate review/tests',
             'TXU0104 disabled outputs require explicit low state on amp PDN; I2C/FAULT/SDOUT and Flex crossings remain separate checks',
             'No automatic increase or decrease of the existing overall adapter allocation'],

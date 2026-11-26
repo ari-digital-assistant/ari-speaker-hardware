@@ -1,0 +1,54 @@
+{
+  "peripheral_switch": {
+    "allocated_dc_a": 2.04,
+    "with_20pct_margin_a": 2.448,
+    "conditional_ron_ohm": 0.025,
+    "voltage_drop_at_margin_v": 0.061200000000000004,
+    "dissipation_at_margin_w": 0.1498176,
+    "low_screened_rail_after_switch_v": 4.906258321678322,
+    "ct_candidate_pf": 2200,
+    "ct_voltage_rating_minimum_v": 30,
+    "approximate_rise_10_to_90_us": 3928.4352,
+    "example_total_branch_capacitance_max_f": 0.0005639999999999999,
+    "example_charge_current_a": 0.5802469135802468,
+    "note": "3W Flex and60mA/LED are allocations; boot loads, CT tolerance/slew distribution, minimum voltage and final branch capacitance still unverified; TPS22975 has no specified current limit or reverse blocking"
+  },
+  "amplifier_ldo": {
+    "output_min_v": 3.2504999999999997,
+    "output_max_v": 3.3494999999999995,
+    "current_allocation_a": 0.1,
+    "loss_screen_w": 0.18863266066066073,
+    "jedec_reference_theta_ja_c_per_w": 187.1,
+    "illustrative_junction_rise_c": 35.29317080960962,
+    "note": "18mA amplifier current is typical only;100mA is an allocation, not a guaranteed worst case; design thermal/current ceiling and capacitors remain to qualify"
+  },
+  "supervisor": {
+    "falling_min_v": 3.0239499999999997,
+    "falling_max_v": 3.1160499999999995,
+    "release_delay_open_ct_min_ms": 12,
+    "release_delay_open_ct_max_ms": 28,
+    "sense_to_reset_delay_typical_us": 20,
+    "note": "20us is typical, not maximum; cannot guarantee preemptive isolation for arbitrary rail collapse"
+  },
+  "filter_nominal": {
+    "4": {
+      "resonance_hz": 61033.134576739685,
+      "gain_at_20khz_db": -0.7611311912926494
+    },
+    "6": {
+      "resonance_hz": 61033.134576739685,
+      "gain_at_20khz_db": 0.12231971633494598
+    }
+  },
+  "arithmetic_checks": {
+    "ldo_supply_in_device_range": true,
+    "ldo_output_in_amp_dvdd_range": true,
+    "load_switch_within_current_rating": true,
+    "supervisor_falling_max_below_cm_rail_min": true,
+    "filter_dc_unity": true,
+    "resonance_rounded_hand_check": true,
+    "copper_loss_proportional_to_power": true,
+    "screened_inductance_above_scaled_minimum": true,
+    "conservative_peak_below_25c_20pct_drop_current": true
+  }
+}

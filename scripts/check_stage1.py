@@ -1,12 +1,14 @@
 #!/usr/bin/env python3
 """Check research-package integrity and scope; never claim hardware validation."""
 import csv
+from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
 import re
 import subprocess
 import sys
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 
@@ -76,7 +78,8 @@ def main():
           'No unapproved Ari schematic/PCB created')
     proc = subprocess.run([sys.executable, str(ROOT / 'scripts/reference_inventory.py')], cwd=ROOT, text=True, capture_output=True)
     check('Reference integrity', proc.returncode == 0, (proc.stdout + proc.stderr).strip())
-    lines = ['# Stage 1 research-package checks', '', 'Date: 25 November 2026.', '',
+    run_date = datetime.now(ZoneInfo('Europe/London')).strftime('%d %B %Y')
+    lines = ['# Stage 1 research-package checks', '', f'Date: {run_date}.', '',
              '**These checks assess files, arithmetic and recorded tool behavior. They are not electrical, privacy, acoustic, safety or manufacturing validation.**', '',
              '| Check | Result | Evidence / limit |', '| --- | --- | --- |']
     for name, success, detail in results:

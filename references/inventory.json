@@ -1,5 +1,5 @@
 {
-  "recorded_date": "2026-11-25",
+  "recorded_date": "2026-11-26",
   "files": {
     "datasheets/bourns-pec11r.pdf": {
       "bytes": 834940,
@@ -8,6 +8,14 @@
     "datasheets/bourns-pec11r.txt": {
       "bytes": 17624,
       "sha256": "e5a16df3cda3fe8f41443a378562c746ded82303f2b7e654dd01ccab05347d40"
+    },
+    "datasheets/bourns-srp1038a.pdf": {
+      "bytes": 453568,
+      "sha256": "92c761c358a1e5a3915a936f6f0795096bb6b965617bb5c408bd8be30ad285af"
+    },
+    "datasheets/bourns-srp1038a.txt": {
+      "bytes": 17254,
+      "sha256": "e19441636858f356a501ef04feb1853b8dd14dd68669ec80238f3a8d2fee1c02"
     },
     "datasheets/cm4.pdf": {
       "bytes": 11057926,
@@ -189,6 +197,14 @@
       "bytes": 121847,
       "sha256": "ffa3a263b94b55059bd8fb59d73aa723c5dcb8e835694cbbe6c67146a8dff835"
     },
+    "datasheets/txu0101.pdf": {
+      "bytes": 2683705,
+      "sha256": "e8cbdac70666f37b26a7217f740cdd42c0d3163253df9cea4bdb7fcbd0f1c276"
+    },
+    "datasheets/txu0101.txt": {
+      "bytes": 61543,
+      "sha256": "984ae6259780ce67b9a36826286b2e44f2e511d90720e8e2ea632fa34854e48e"
+    },
     "datasheets/txu0104.pdf": {
       "bytes": 2551676,
       "sha256": "f331ba62c302c5921ffdc98082083438ef1c9b6821fdedb5f9be41f23af81545"
@@ -204,6 +220,14 @@
     "datasheets/usb2514b.txt": {
       "bytes": 101392,
       "sha256": "03c67579c9d6dc0fab0a8fce0d8bafae0442b1a5472c56b48cfb10ae368c61d7"
+    },
+    "datasheets/ws2812b-2020-v6.pdf": {
+      "bytes": 1264070,
+      "sha256": "b09737faa695f6acca16612d3da658da6692fbf4366047083dad84809d452bca"
+    },
+    "datasheets/ws2812b-2020-v6.txt": {
+      "bytes": 459,
+      "sha256": "d9fbeaf9c87faedc2d4cd8d419df5e2a7c5f6d45ce9ea8d48d700299b8b23e3c"
     },
     "datasheets/ws2812b-v5w.pdf": {
       "bytes": 726778,
@@ -598,8 +622,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 14622,
-      "sha256": "c16e02009cafe3cfed118e2087670646c431d5069e05bc09df7abe8f073152fe"
+      "bytes": 15470,
+      "sha256": "087f9f8c0dc5fd4f707b80f55f40915befa43e348668b46acc71d324d70a5c25"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,

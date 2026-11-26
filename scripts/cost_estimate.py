@@ -18,7 +18,7 @@ def main():
          'currency': 'USD', 'advertised_unit_price': 54.90,
          'source': 'https://www.seeedstudio.com/reSpeaker-Flex-XVF3800-Circular-4-p-6737.html?___store=retailer'},
     ]
-    report = {'date': '2026-11-25', 'status': 'total_cost_not_established',
+    report = {'date': '2026-11-26', 'status': 'total_cost_not_established',
               'quantities': QUANTITIES, 'per_unit_totals': [None] * 4,
               'verified_advertised_module_prices': prices,
               'limits': 'Advertised module prices only; no UK delivered price, stock, cutoff-circuit cost, volume break or full-project quote established.'}
@@ -29,7 +29,7 @@ def main():
         for quantity in QUANTITIES:
             writer.writerow([quantity, 'TBD', 'total_cost_not_established'])
     lines = [
-        '# Cost status — 25 November 2026', '',
+        '# Cost status — 26 November 2026', '',
         '**Creator costing instruction — 25 November 2026:** settle a coherent provisional component/chip selection first, then present the complete prototype cost and make adjustments if necessary. £250 remains the original indicative reference, not an agreed hard ceiling. Do not ask for an arbitrary replacement budget before presenting sourced costs. Routine technical selection proceeds within the agreed product constraints; no spending is authorized.', '',
         '**Total project cost is TBD. The previous allowance model is withdrawn.**', '',
         'The previous £647/£447/£399/£314 totals, assumed discounts and contingency figures lacked a defensible pricing basis. They must not be used as the project budget. The original figures remain only for provenance in [withdrawn allowances](../../reports/costs/WITHDRAWN_ALLOWANCES.json) and Git history.', '',
@@ -56,9 +56,14 @@ def main():
         lines += ['', 'No FX conversion, shipping, tax or total-system sum is inferred from this partial ledger. Price tiers above observed stock cannot establish immediately orderable quantities. The eFuse has only one observed part. The original PWR/DBVR logic listings are out of stock; stocked DR/DBVT alternatives are separately recorded, with DBVT MOQ/multiple 5. Final crossover/filter/connector/passive quantities, PCB fabrication/assembly, enclosure, cables and delivered-source costs remain unresolved.', '']
     lines += ['', '## Power support selection', '',
               'The [power support candidate list](../architecture/POWER_COMPONENT_CANDIDATES.csv) expands the existing BUCKSUP/REVERSE/EFUSE architectural bundles. Do not add the bundle and its child items twice. Exact inductor, output capacitors and two protection-transistor candidates now have manufacturer evidence; remaining support parts, current delivered prices and assembly costs are unresolved. Cached supplier leads in that list are explicitly older crawls and are separate from the live UI ledger. They are not quotations or a complete subtotal.', '']
-    lines += ['The [auxiliary/amplifier candidate list](../architecture/AUXILIARY_AMP_CANDIDATES.csv) adds the peripheral switch, supervisor, separate amplifier LDO, domain buffer and reference passives. Six additional live LCSC tables are in the ledger. TPS7A2033PDBVR and the filter capacitors have MOQ/multiple5; the supervisor has only25 observed parts. XAL7070-103MEC is out of stock in the main LCSC listing and its USD64.873 one-off price is reference-only; a suitable actual source or qualified alternative is required. Do not add that unavailable price to a prototype total.', '',
+    lines += ['The [auxiliary/amplifier candidate list](../architecture/AUXILIARY_AMP_CANDIDATES.csv) adds the peripheral switch, supervisor, separate amplifier LDO, domain buffer and reference passives. Six additional live LCSC tables are in the25November ledger. TPS7A2033PDBVR and the filter capacitors have MOQ/multiple5; the supervisor had only25 observed parts. Historical XAL7070-103MEC was out of stock in the main LCSC listing and its USD64.873 one-off tier is reference-only; it is superseded by Bourns SRP1038A-100M in the working filter proposal. Do not add the unavailable historical price to a prototype total.', '',
               '## UK adapter observation', '',
               'Live Farnell UK UI on25 November2026 showed [GST90A19-P1M /2815920](https://uk.farnell.com/mean-well/gst90a19-p1m/adaptor-ac-dc-19v-4-74a/dp/2815920) at **GBP45.78 exVAT**,129 in stock. At assumed20% VAT this is **GBP54.936 (GBP54.94 rounded), adapter only**. The mains lead is sold separately. Advertised standard delivery is free overGBP40; final checkout/delivery conditions are not verified. This is a sourced component observation, not a complete project cost or purchase approval. [Recorded tiers and exclusions](../../reports/costs/adapter-live-price-2026-11-25.json).', '']
+    later = folder / 'live-component-prices-2026-11-26.json'
+    if later.exists():
+        lines += ['## 26 November replacement sourcing', '',
+                  '[Bourns SRP1038A-100M /C780184](https://www.lcsc.com/product-detail/C780184.html) was observed in stock2767, MOQ/multiple1, USD0.9005 at1+. Two proposed filter inductors therefore allocate USD1.801 before tax/shipping/conversion or assembly. The [dated ledger](../../reports/costs/live-component-prices-2026-11-26.json) retains tiers and limits. The working buck inductor is now SRP1038A-4R7M /C2041319, observed625 stock atUSD1.2983 for1+. These are partial component amounts, not a complete prototype cost or electrical/assembly qualification.', '',
+                  'The [current LED ring proposal](../architecture/LED_RING_SELECTION.md) uses24 WS2812B-2020-V6 andone TXU0101DCKR. Fitted-part allocation at observed first tiers isUSD2.7097; minimum actual purchase25LEDs plusone buffer isUSD2.8020, before delivery/tax/FX/passives/assembly. The old AHCT125 buffer and V5/W LED comparison are not additive baseline parts.', '']
     (ROOT / 'documentation/calculations/COST_ESTIMATE.md').write_text('\n'.join(lines).rstrip() + '\n')
     print('Cost status: TBD at quantities 1/5/10/100; old allowance model withdrawn.')
 

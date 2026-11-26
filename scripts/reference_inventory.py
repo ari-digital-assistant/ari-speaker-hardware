@@ -5,10 +5,12 @@ No network calls and no dependency installation. Original CM4IO extracted files
 are checked against the retained archive as well as this inventory.
 """
 import argparse
+from datetime import datetime
 import hashlib
 import json
 from pathlib import Path
 import zipfile
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 REF = ROOT / 'references'
@@ -46,7 +48,7 @@ def main():
     files = sorted(p for p in REF.rglob('*') if p.is_file() and p.name not in ['inventory.json', 'README.md', '.DS_Store'] and '.download-tmp' not in p.parts)
     actual = {str(p.relative_to(REF)): dict(bytes=p.stat().st_size, sha256=digest(p)) for p in files}
     if args.record:
-        MANIFEST.write_text(json.dumps(dict(recorded_date='2026-11-25', files=actual), indent=2) + '\n')
+        MANIFEST.write_text(json.dumps(dict(recorded_date=datetime.now(ZoneInfo('Europe/London')).date().isoformat(), files=actual), indent=2) + '\n')
         print(f'Recorded {len(actual)} reference artifacts; review this inventory change before committing.')
     else:
         expected = json.loads(MANIFEST.read_text())['files']

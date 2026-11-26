@@ -1,10 +1,10 @@
 {
-  "date": "2026-11-25",
+  "date": "2026-11-26",
   "status": "proposal_arithmetic_not_validated",
   "sources": {
     "buck": "SLVSGM3B January2024 sections5.5,7.2/Table7-2",
     "efuse": "SLVSE94G June2024 sections6.5,9.2.2",
-    "inductor": "Coilcraft XAL7070 Document856 revised2026-02-25; archived original",
+    "inductor": "Bourns SRP1038A Rev08/21;4R7M replacement working candidate",
     "adapter": "MEAN WELL GST90A; 19V +/-4%"
   },
   "assumptions": {
@@ -31,7 +31,7 @@
       "peak_a": 6.6970695876469915,
       "valley_a": 5.158930412353007,
       "rms_a": 5.944605959204907,
-      "copper_loss_at_25c_max_dcr_w": 0.5053382621460671
+      "copper_loss_at_25c_max_dcr_w": 0.5477442701583246
     },
     {
       "vin_v": 18.24,
@@ -42,7 +42,7 @@
       "peak_a": 6.88933698455874,
       "valley_a": 4.966663015441258,
       "rms_a": 5.953926457889797,
-      "copper_loss_at_25c_max_dcr_w": 0.5069241358032301
+      "copper_loss_at_25c_max_dcr_w": 0.5494632241223824
     },
     {
       "vin_v": 18.24,
@@ -53,7 +53,7 @@
       "peak_a": 7.301338549369628,
       "valley_a": 4.55466145063037,
       "rms_a": 5.980791775096467,
-      "copper_loss_at_25c_max_dcr_w": 0.5115091446759802
+      "copper_loss_at_25c_max_dcr_w": 0.554432988984454
     },
     {
       "vin_v": 18.24,
@@ -64,7 +64,7 @@
       "peak_a": 7.644673186712037,
       "valley_a": 4.211326813287961,
       "rms_a": 6.010283377400659,
-      "copper_loss_at_25c_max_dcr_w": 0.5165661397562191
+      "copper_loss_at_25c_max_dcr_w": 0.5599143472882095
     },
     {
       "vin_v": 18.24,
@@ -75,7 +75,7 @@
       "peak_a": 6.713142890516084,
       "valley_a": 5.142857109483914,
       "rms_a": 5.945306309981792,
-      "copper_loss_at_25c_max_dcr_w": 0.5054573398089831
+      "copper_loss_at_25c_max_dcr_w": 0.5478733403523942
     },
     {
       "vin_v": 18.24,
@@ -86,7 +86,7 @@
       "peak_a": 6.9094286131451055,
       "valley_a": 4.946571386854893,
       "rms_a": 5.955019007042152,
-      "copper_loss_at_25c_max_dcr_w": 0.5071101946515362
+      "copper_loss_at_25c_max_dcr_w": 0.5496648963006161
     },
     {
       "vin_v": 18.24,
@@ -97,7 +97,7 @@
       "peak_a": 7.33004087592158,
       "valley_a": 4.525959124078418,
       "rms_a": 5.983011243450211,
-      "copper_loss_at_25c_max_dcr_w": 0.5118888566112985
+      "copper_loss_at_25c_max_dcr_w": 0.5548445648584004
     },
     {
       "vin_v": 18.24,
@@ -108,7 +108,7 @@
       "peak_a": 7.6805510949019755,
       "valley_a": 4.175448905098023,
       "rms_a": 6.01373392993743,
-      "copper_loss_at_25c_max_dcr_w": 0.5171594396551539
+      "copper_loss_at_25c_max_dcr_w": 0.5605574345912506
     },
     {
       "vin_v": 19.76,
@@ -119,7 +119,7 @@
       "peak_a": 6.719210852127146,
       "valley_a": 5.136789147872852,
       "rms_a": 5.945574449748983,
-      "copper_loss_at_25c_max_dcr_w": 0.5055029341863633
+      "copper_loss_at_25c_max_dcr_w": 0.5479227608313728
     },
     {
       "vin_v": 19.76,
@@ -130,7 +130,7 @@
       "peak_a": 6.917013565158934,
       "valley_a": 4.938986434841064,
       "rms_a": 5.955437286829248,
-      "copper_loss_at_25c_max_dcr_w": 0.5071814358661925
+      "copper_loss_at_25c_max_dcr_w": 0.5497421157990198
     },
     {
       "vin_v": 19.76,
@@ -141,7 +141,7 @@
       "peak_a": 7.34087652165562,
       "valley_a": 4.515123478344378,
       "rms_a": 5.983860851363598,
-      "copper_loss_at_25c_max_dcr_w": 0.5120342468452911
+      "copper_loss_at_25c_max_dcr_w": 0.5550021556714693
     },
     {
       "vin_v": 19.76,
@@ -152,7 +152,7 @@
       "peak_a": 7.6940956520695245,
       "valley_a": 4.161904347930474,
       "rms_a": 6.015054609124754,
-      "copper_loss_at_25c_max_dcr_w": 0.5173866118957672
+      "copper_loss_at_25c_max_dcr_w": 0.5608036702366707
     },
     {
       "vin_v": 19.76,
@@ -163,7 +163,7 @@
       "peak_a": 6.736819732106608,
       "valley_a": 5.11918026789339,
       "rms_a": 5.946364193327016,
-      "copper_loss_at_25c_max_dcr_w": 0.5056372338114475
+      "copper_loss_at_25c_max_dcr_w": 0.5480683303550655
     },
     {
       "vin_v": 19.76,
@@ -174,7 +174,7 @@
       "peak_a": 6.93902466513326,
       "valley_a": 4.916975334866738,
       "rms_a": 5.956669171987193,
-      "copper_loss_at_25c_max_dcr_w": 0.507391279030387
+      "copper_loss_at_25c_max_dcr_w": 0.5499695681797901
     },
     {
       "vin_v": 19.76,
@@ -185,7 +185,7 @@
       "peak_a": 7.372320950190373,
       "valley_a": 4.483679049809625,
       "rms_a": 5.986362696639722,
-      "copper_loss_at_25c_max_dcr_w": 0.5124624982007904
+      "copper_loss_at_25c_max_dcr_w": 0.5554663442036538
     },
     {
       "vin_v": 19.76,
@@ -196,13 +196,21 @@
       "peak_a": 7.733401187737966,
       "valley_a": 4.122598812262032,
       "rms_a": 6.0189430259441625,
-      "copper_loss_at_25c_max_dcr_w": 0.5180557546387348
+      "copper_loss_at_25c_max_dcr_w": 0.5615289648182089
     }
   ],
   "maximum_peak_a": 7.733401187737966,
   "maximum_rms_a": 6.0189430259441625,
   "maximum_valley_a": 5.158930412353007,
   "ilim1_minimum_valley_threshold_a": 6,
+  "inductor_candidate": {
+    "mpn": "SRP1038A-4R7M",
+    "nominal_l_h": 4.7e-06,
+    "maximum_dcr25c_ohm": 0.0155,
+    "current_at20pct_l_drop25c_a": 17,
+    "reference_rms_for40c_rise_a": 10,
+    "limits": "Initial tolerance,hot bias/core losses,layout and17.25A fault-current corner remain to qualify"
+  },
   "uvlo_rising": {
     "nominal_v": 17.16,
     "minimum_v": 16.765619600349652,
@@ -243,8 +251,8 @@
   },
   "limitations": [
     "No schematic, switching simulation, stability proof or bench test",
-    "Inductor Isat15.2A is typical30% reduction at25C, not a hard fault-current rating",
-    "17.25A maximum high-side current-limit corner still requires short-circuit/inductor review",
+    "Bourns17A/20pct-drop and10Arms reference conditions do not establish hot board limits",
+    "17.25A maximum high-side current-limit corner exceeds17A20pct-drop reference and still requires short-circuit/inductor review",
     "Capacitance bias/aging, resistor TCR, losses, rail transients and thermal derating remain open",
     "Final input TVS, damping, connector and auxiliary rail gating remain unselected"
   ],

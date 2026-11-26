@@ -1,0 +1,37 @@
+{
+  "buck_feedback": {
+    "nominal_v": 5.052,
+    "minimum_v": 4.967458321678323,
+    "maximum_v": 5.136826606606607
+  },
+  "maximum_peak_a": 7.733401187737966,
+  "maximum_rms_a": 6.0189430259441625,
+  "maximum_valley_a": 5.158930412353007,
+  "uvlo_rising": {
+    "nominal_v": 17.16,
+    "minimum_v": 16.765619600349652,
+    "maximum_v": 17.555760940990986
+  },
+  "ovp_rising": {
+    "nominal_v": 22.08,
+    "minimum_v": 21.571442183916083,
+    "maximum_v": 22.590363937837832
+  },
+  "illustrative_connector": {
+    "equal_share_loop_ohm": 0.03,
+    "drop_at_2p5a_v": 0.075,
+    "low_voltage_after_connector_v": 4.892458321678323,
+    "remaining_drop_to_4p75_v": 0.14245832167832262,
+    "note": "Illustrative90mOhm/contact only; not mated-pair current/imbalance/temperature qualification"
+  },
+  "arithmetic_checks": {
+    "divider_nominal": true,
+    "buck_dc_range_inside_cm5": true,
+    "high_threshold_below_amp_dc_limit": true,
+    "adapter_high_below_low_ovp": true,
+    "adapter_low_above_high_uvlo": true,
+    "allocated_valley_below_min_limit": true,
+    "rms_at_least_dc": true,
+    "ripple_identity": true
+  }
+}

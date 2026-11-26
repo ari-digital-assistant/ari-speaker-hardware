@@ -1,0 +1,165 @@
+{
+  "status": "partial_supplier_observations_not_complete_cost",
+  "records": [
+    {
+      "mpn": "SRP1038A-100M",
+      "manufacturer": "Bourns",
+      "lcsc": "C780184",
+      "url": "https://www.lcsc.com/product-detail/C780184.html",
+      "observed_date": "2026-11-26",
+      "evidence": "Live browser supplier product title,stock,MOQ and price table observed; source catalogue specifications independently checked against retained Bourns original",
+      "currency": "USD",
+      "advertised_stock": 2767,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.9005
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.7221
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.6328
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.5453
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.4643
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.4379
+        }
+      ],
+      "notes": "Not a delivered quote or JLCPCB assembly-eligibility proof; new footprint required"
+    },
+    {
+      "mpn": "WS2812B-2020-V6",
+      "manufacturer": "Worldsemi",
+      "lcsc": "C52917434",
+      "url": "https://www.lcsc.com/product-detail/C52917434.html",
+      "observed_date": "2026-11-26",
+      "evidence": "Live supplier UI title,stock,MOQ and price table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 660325,
+      "minimum_order_quantity": 5,
+      "order_multiple": 5,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 5,
+          "unit_price": 0.0923
+        },
+        {
+          "minimum_quantity": 50,
+          "unit_price": 0.0743
+        },
+        {
+          "minimum_quantity": 150,
+          "unit_price": 0.065
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.0573
+        },
+        {
+          "minimum_quantity": 2500,
+          "unit_price": 0.0547
+        },
+        {
+          "minimum_quantity": 4500,
+          "unit_price": 0.0529
+        }
+      ],
+      "notes": "Not a delivered quote or JLCPCB assembly eligibility; tiers beyond stock do not establish immediately orderable quantities"
+    },
+    {
+      "mpn": "TXU0101DCKR",
+      "manufacturer": "Texas Instruments",
+      "lcsc": "C5217868",
+      "url": "https://www.lcsc.com/product-detail/C5217868.html",
+      "observed_date": "2026-11-26",
+      "evidence": "Live supplier UI title,stock,MOQ and price table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 7752,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 0.4945
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 0.417
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.3643
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.3198
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.3066
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.2967
+        }
+      ],
+      "notes": "Not a delivered quote or JLCPCB assembly eligibility; tiers beyond stock do not establish immediately orderable quantities"
+    },
+    {
+      "mpn": "SRP1038A-4R7M",
+      "manufacturer": "Bourns",
+      "lcsc": "C2041319",
+      "url": "https://www.lcsc.com/product-detail/C2041319.html",
+      "observed_date": "2026-11-26",
+      "evidence": "Live supplier UI title,stock,MOQ and price table read through computer-use browser; transcribed observation",
+      "currency": "USD",
+      "advertised_stock": 625,
+      "minimum_order_quantity": 1,
+      "order_multiple": 1,
+      "reference_only": false,
+      "prices": [
+        {
+          "minimum_quantity": 1,
+          "unit_price": 1.2983
+        },
+        {
+          "minimum_quantity": 10,
+          "unit_price": 1.0357
+        },
+        {
+          "minimum_quantity": 30,
+          "unit_price": 0.892
+        },
+        {
+          "minimum_quantity": 100,
+          "unit_price": 0.7301
+        },
+        {
+          "minimum_quantity": 500,
+          "unit_price": 0.6574
+        },
+        {
+          "minimum_quantity": 1000,
+          "unit_price": 0.6244
+        }
+      ],
+      "notes": "Not a delivered quote or JLCPCB assembly eligibility; tiers beyond stock do not establish immediately orderable quantities"
+    }
+  ]
+}
