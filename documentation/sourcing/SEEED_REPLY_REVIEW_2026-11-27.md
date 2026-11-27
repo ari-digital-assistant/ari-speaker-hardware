@@ -1,12 +1,12 @@
 # Seeed reply review —27November2026
 
-Source: [reply pasted by the creator](../../references/correspondence/seeed-flex-reply-2026-11-27.txt), signed Kasun / Seeed Technical Support. This is manufacturer correspondence as supplied by the creator; original email headers and the mentioned24-pin connector attachment have not been supplied. No additional message has been sent. The [original support submission](SEEED_FLEX_TECHNICAL_INQUIRY.md) remains preserved.
+Source: [reply pasted by the creator](../../references/correspondence/seeed-flex-reply-2026-11-27.txt), signed Kasun / Seeed Technical Support. This is manufacturer correspondence as supplied by the creator; original email headers have not been supplied. The creator subsequently confirmed that Seeed sent no attachment despite mentioning a24-pin connector drawing. No additional message has been sent. The [original support submission](SEEED_FLEX_TECHNICAL_INQUIRY.md) remains preserved.
 
 ## Firm statements and resulting design work
 
 | Manufacturer statement | Disposition |
 | --- | --- |
-| Internal schematics are not open-sourced | Record this limitation; do not wait for a complete internal schematic. Qualify the interposer against the supplied drawing, actual revision and independent physical inspection/tests |
+| Internal schematics are not open-sourced | Record this limitation; do not wait for a complete internal schematic. Obtain the omitted drawing, then qualify the interposer against it, the actual revision and independent physical inspection/tests |
 | MIC_VDD is the system VDDIO3.3V supply | Update sheet08 and the privacy test plan to3.3V nominal. This rail comes from the Flex; do not connect a second3.3V regulator to it |
 | Both array GPIO signals are currently unused/reserved | Keep both in the hardware isolation boundary. Present firmware usage does not justify a permanent backfeed path or a writable route around the switch |
 | Clock/data/power/GPIO cross the FPC | Consistent with the existing public24-contact table. Does not independently prove contact orientation, internal pull-ups, every power path or mating footprint |
@@ -27,7 +27,7 @@ Firmware identity already retained in the vendor tree: repository commit `99a504
 
 The [published XIAO example](https://wiki.seeedstudio.com/respeaker_flex_xiao_i2s/) was reread and [archived](../../references/web/respeaker-flex-xiao-i2s-2026-11-27.html). It requests16kHz,2channels,32bits and host-master mode. It sets ESP32 GPIO8 BCLK,7 WS,44 TX and43 RX; those are **ESP32 GPIO numbers, not Ari/Flex connector pin numbers**. It has no explicit MCLK assignment. Its test accepts sufficiently many nonzero samples; this is not a music-bandwidth, exact-channel, AEC, privacy or48k qualification test. [Extracted code](../../references/web/respeaker-flex-xiao-i2s-2026-11-27.cpp) is retained for source review, not built or run.
 
-The mentioned FPC drawing is still missing from the supplied material. Neither its filename/revision nor connector part number is invented. Existing STEP/DXF resources were already retained; these are mechanical models, not disclosure of internal circuitry.
+The creator confirms that no attachment arrived with Seeed’s reply. The mentioned FPC drawing was omitted by the sender; it is not a file the creator has yet to forward. Neither its filename/revision nor connector part number is invented. Existing STEP/DXF resources were already retained; these are mechanical models, not disclosure of internal circuitry.
 
 ## Microphone source review
 
@@ -49,4 +49,6 @@ Thank you, Kasun. The3.3V supply and host-master confirmation are useful. For `r
 2. Is the wire protocol standard I2S with a one-BCLK delay after WS, or left-justified with no delay? What are the valid sample width/padding, clock edge and WS polarity?
 3. Please give the channel sources separately for host→Flex SDIN left/right and Flex→host SDOUT left/right, including whether processed capture is on RX-right and what RX-left contains. Please also identify the revision-specific exposed pad names/numbers and logic levels.
 
-The creator will supply the FPC connector drawing mentioned in your reply for our mating/orientation review. No additional supplier message is authorized or sent by this draft.
+4. Your reply mentions an attached24-pin FPC connector drawing, but no attachment came through. Could you please send that drawing, including its revision and connector part number if available?
+
+No additional supplier message is authorized or sent by this draft.

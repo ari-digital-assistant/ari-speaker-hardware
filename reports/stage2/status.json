@@ -27,5 +27,6 @@
   "erc_warnings": 0,
   "erc_exclusions": 0,
   "seeed_reply_received": true,
-  "seeed_FPC_attachment_received": false
+  "seeed_FPC_attachment_received": false,
+  "seeed_FPC_attachment_status": "Creator confirms Seeed sent no attachment; follow-up draft requests the omitted drawing; not sent"
 }
