@@ -1,23 +1,31 @@
 {
-  "date": "2026-11-26",
+  "date": "2026-11-27",
   "stage1_complete": true,
   "stage1_accepted": true,
   "stage2_authorized": true,
   "stage2_complete": false,
-  "stage2_status": "in_progress_first_editable_draft",
+  "stage2_status": "in_progress_PD_circuit_and_Seeed_reply_integrated",
   "stage3_authorized": false,
   "buildable": false,
   "physical_tests_performed": false,
   "report": "documentation/stage2/SCHEMATIC_REVIEW.md",
-  "latest_check_directory": "reports/stage2/checks/20261126T101131615274",
+  "latest_check_directory": "reports/stage2/checks/20261127T184805218806",
   "open_work": [
-    "USB-C contract-gated entry, protection and NVM",
-    "Flex clock/pad/domain verification or accepted analogue fallback",
+    "Exact USB-C protection/receptacle,source-load envelope,NVM readback and dynamic/thermal qualification",
+    "Flex conditionalMCLK,framing/channel routing,pad/isolation qualification or accepted analogue fallback",
     "Qualified physical privacy switch/FPC parts and all-path testing",
     "Exact passive/connector/footprint and decoupling review",
     "DSP/PBTL startup/fault/rail sequencing",
     "Driver crossover/load and mechanical/thermal/RF constraints",
     "Complete prototype cost",
     "Independent schematic review and routing approval"
-  ]
+  ],
+  "schematic_sheets": 13,
+  "physical_component_references": 190,
+  "connectivity_dispositions_checked": 874,
+  "erc_errors": 7,
+  "erc_warnings": 0,
+  "erc_exclusions": 0,
+  "seeed_reply_received": true,
+  "seeed_FPC_attachment_received": false
 }

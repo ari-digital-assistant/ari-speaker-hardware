@@ -1,0 +1,26 @@
+[
+  {
+    "path": "web/respeaker-flex-xiao-i2s-2026-11-27.html",
+    "publisher": "Seeed Studio",
+    "url": "https://wiki.seeedstudio.com/respeaker_flex_xiao_i2s/",
+    "retrieved_date": "2026-11-27",
+    "sha256": "215d50dd11727ca5339ce41aed4678e58e1ba01fc8677abf8e7d6fbfe98551f7",
+    "purpose": "Supplier reply corroboration; exact firmware/format and microphone supply/timing review"
+  },
+  {
+    "path": "datasheets/im69d130-en.pdf",
+    "publisher": "Infineon",
+    "url": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-im69d130-datasheet-en.pdf",
+    "retrieved_date": "2026-11-27",
+    "sha256": "7d6c2bebd1da22cec7376747a6cad97b2d1548825e917f51ba3b73939bd8b541",
+    "purpose": "Supplier reply corroboration; exact firmware/format and microphone supply/timing review"
+  },
+  {
+    "path": "datasheets/im69d130-cn.pdf",
+    "publisher": "Infineon",
+    "url": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-im69d130-datasheet-cn.pdf",
+    "retrieved_date": "2026-11-27",
+    "sha256": "3e51de764eefbbdc90ed4b7820cb5bf369d8b4f1e2bdf4cb9b5734782578cc75",
+    "purpose": "Supplier reply corroboration; exact firmware/format and microphone supply/timing review"
+  }
+]

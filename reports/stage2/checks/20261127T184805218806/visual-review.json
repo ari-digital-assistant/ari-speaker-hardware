@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-27",
+  "review_type": "visual_layout_only",
+  "pages_inspected": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+  ],
+  "render_command": [
+    "/Users/keith/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override/pdftoppm",
+    "-scale-to",
+    "1800",
+    "-png",
+    "reports/stage2/checks/20261127T184805218806/Ari-Speaker-review.pdf",
+    "reports/stage2/checks/20261127T184805218806/rendered/page"
+  ],
+  "pdf_sha256": "eb8d1ba14ffb21d2a92f26a759d2f7746391dd97d52a85dd8b52a7a92411c38a",
+  "page_png_sha256": {
+    "page-01.png": "d78526cba5aca496e404cc0e184559039464374d4bca5611efadeeb102adf939",
+    "page-02.png": "de41fbc6c98f49f95b83caa98ca1a6f5c89ac0320b91940b0ea5ef86ea723058",
+    "page-03.png": "4d5cfaf0db39dceeb6f31a67bc9cb7762db2e44b818f48707291340e5ee8777d",
+    "page-04.png": "6d878aacdee6cff56b60fe73f01673771812914da9a1b1eab8fa3b94a05194a2",
+    "page-05.png": "34e2273c4cf1e389f59cd5d7a6e1483bd9e4b71fdeb4c6f961472eb5e619553e",
+    "page-06.png": "bc7e98f735b111406e59db0db43555ce48df92435828338edc937608fba5af2b",
+    "page-07.png": "b989357fde063143d1b79964a1c9b67f5cda624545b2e4103fa9d656fac6ca29",
+    "page-08.png": "087e01db436eb20cce5cc37499a2e066633d95784e2e94e2a5b953f92d8f8e4f",
+    "page-09.png": "5570b8d2bf7a5ca62698b74f76a1593765be2d7691007c31aa347735966f28b6",
+    "page-10.png": "b4e7e1056b21c45306fe2f56376d1f62b7533aa618d2d9834d15f90dd136e120",
+    "page-11.png": "4817bde238dc7a2adf2bd0e30654f08dbadfe33d85287e76b743ff48ed235d04",
+    "page-12.png": "36785102bc795854f27b21ba361d7dd6b2f4cf283fa81517d0aeb643f31a6dbc",
+    "page-13.png": "658f074d04f60ff86cc93aa00f9e4b15e8c7e01693562f893ce827fc1a195225"
+  },
+  "observations": [
+    "All13 pages rendered and visually inspected using view_image",
+    "Reviewed4-column root,privacy testpoints,and separate controller/permission/service sheets",
+    "DNP run link remains visibly crossed out",
+    "Separate service interface shares ground; no galvanic isolation claimed",
+    "No drawing clipping or symbol/value collisions observed; vector PDF supports zoom"
+  ],
+  "limitations": "Layout inspection only; not pin/circuit/footprint correctness, real mechanical fit, privacy or independent engineering approval."
+}

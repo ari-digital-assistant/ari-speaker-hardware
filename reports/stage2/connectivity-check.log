@@ -1,14 +1,15 @@
 {
-  "date": "2026-11-26T10:11:56.992591+00:00",
+  "date": "2026-11-27T18:48:19.003145+00:00",
   "status": "pass_connectivity_export_only",
-  "reviewed_pin_dispositions": 826,
-  "symbol_units": 169,
-  "unique_components": 168,
+  "reviewed_pin_dispositions": 874,
+  "virtual_source_markers": 3,
+  "symbol_units": 194,
+  "unique_components": 190,
   "failures": [],
-  "erc_violation_count": 17,
+  "erc_violation_count": 7,
   "erc_severity_counts": {
-    "error": 9,
-    "warning": 8,
+    "error": 7,
+    "warning": 0,
     "exclusion": 0
   },
   "limitation": "Checks exported net identities, not correctness of chosen circuit, pin sources, footprints or real hardware."

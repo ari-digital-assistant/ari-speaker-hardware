@@ -66,3 +66,7 @@ Accepted research approaches: retain the shared digital audio/reference route; r
 ## Creator authorization of Stage 2 —26November2026
 
 The creator instructed: “Do it. In the mean time, if they reply, I'll paste any reply I get”. This authorizes starting editable schematic design within the accepted framework while the Seeed reply remains pending. No repeated Stage1 approval is required. This is not approval of an unresolved circuit, a final power rating, PCB routing, manufacturing or spending. Current artifacts and holds: [Stage2 review](../stage2/SCHEMATIC_REVIEW.md).
+
+## Stage2 implementation status —27November2026
+
+The PD qualification circuit now has a default-inhibit transistor, DNP run link, separate service supply/header, UVLO/OVLO/current/slew candidates and discharge resistors. The3.25A profile/current setting is an engineering qualification candidate only. Its low current-limit corner conflicts with the earlier25W simultaneous-load scenario; neither a65W final rating nor reduced sound/lighting performance is approved. See the [power review](../stage2/USB_POWER_REVIEW.md). Seeed's supplied reply is evidence about3.3V microphone supply and host clock direction, not creator acceptance of unresolved MCLK/framing, a final footprint or privacy validation.

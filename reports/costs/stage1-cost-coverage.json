@@ -1057,7 +1057,9 @@
     "Assembly attrition/x-ray and actual quote conditions",
     "Supplier shipping, import charges, payment FX, printer electricity and reprints"
   ],
+  "design_covered": "Historical Stage1 proposal26November2026; does not price the current Stage2 schematic or its changed quantities",
   "limits": [
+    "Stage2 increases LDO/status-buffer quantities and adds amp-bus isolation, ideal diodes and PD support; these are not priced here",
     "No invented allowance or blanket contingency added to missing parts",
     "Mixed currencies converted using retained ECB23November reference;20pctVAT is a model",
     "No shipping, payment FX, import duty/handling, print/reprint costs or engineering/reviewer fees",

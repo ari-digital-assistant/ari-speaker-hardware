@@ -6,8 +6,8 @@
   (paper "A3")
   (title_block
     (title "08_Privacy — Ari Speaker")
-    (date "2026-11-26")
-    (rev "0.2.0-draft")
+    (date "2026-11-27")
+    (rev "0.2.2-draft")
     (company "Ari Speaker — engineering prototype")
     (comment 1 "Review draft; unresolved items remain explicit"))
   (lib_symbols
@@ -1424,6 +1424,93 @@
             (effects
               (font
                 (size 1.0 1.0)))))))
+    (symbol "Connector:TestPoint"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.762)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "TP"
+        (at 0 6.858 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "TestPoint"
+        (at 0 5.08 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 5.08 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "test point"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "test point tp"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "Pin* Test*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "TestPoint_0_1"
+        (circle
+          (center 0 3.302)
+          (radius 0.762)
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "TestPoint_1_1"
+        (pin passive line
+          (at 0 0 90)
+          (length 2.54)
+          (name "1"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
     (symbol "Connector_Generic:Conn_01x24"
       (pin_names
         (offset 1.016)
@@ -5932,13 +6019,229 @@
       (uuid "32cf91f1-077b-54cb-b16f-68e324060074"))
     (pin "2"
       (uuid "23bcfb97-095f-50da-a2e1-a2b46e6fc0bc")))
-  (text "Semantic4PDT switch: all poles mechanically linked; no software writes toISOLATE or redLED.\nMIC_VDD_CORE is the actual microphone supply, NOT an extra tied regulator output.\nGrounds stay connected; all11non-ground signals isolate. Neither FPC footprint is selected.\nNo privacy guarantee until rail/backfeed/raw-channel/reconnect testing and review."
+  (wire
+    (pts
+      (xy 25.4 170.18)
+      (xy 25.4 175.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "4f8b2d1a-5d1b-5203-91fc-0c457975e579"))
+  (global_label "MIC_VDD_CORE"
+    (shape bidirectional)
+    (at 25.4 175.26 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "3a0a428e-f701-576b-a5ed-888748ae089e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 25.4 175.26 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 25.4 170.18 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3303556a-3d43-52df-adaa-05eeb2d2b8cb")
+    (property "Reference" "TP801"
+      (at 25.4 154.94 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "MIC_VDD_CORE"
+      (at 25.4 158.75 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 25.4 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 25.4 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 25.4 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "privacy_validation_testpoint;footprint_TBD"
+      (at 25.4 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9bdd34d0-c851-51d3-af32-70a9d94afb88"
+          (reference "TP801")
+          (unit 1))))
+    (pin "1"
+      (uuid "20f17168-ac63-5e2e-8870-9b3fa830100d")))
+  (wire
+    (pts
+      (xy 76.2 170.18)
+      (xy 76.2 175.26))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "d27bd768-c259-5376-ada0-8cce328365ed"))
+  (global_label "MIC_VDD_ARRAY"
+    (shape bidirectional)
+    (at 76.2 175.26 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "374266f6-7572-5d87-8d93-56c8450e0202")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 175.26 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 76.2 170.18 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "df0b3ce4-c834-5c0d-b2a5-74ba0ce2d26c")
+    (property "Reference" "TP802"
+      (at 76.2 154.94 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "MIC_VDD_ARRAY"
+      (at 76.2 158.75 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 76.2 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 76.2 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 76.2 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "privacy_validation_testpoint;footprint_TBD"
+      (at 76.2 170.18 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9bdd34d0-c851-51d3-af32-70a9d94afb88"
+          (reference "TP802")
+          (unit 1))))
+    (pin "1"
+      (uuid "bd303a44-9f61-5804-abb0-05ee85de8451")))
+  (wire
+    (pts
+      (xy 76.2 218.44)
+      (xy 76.2 223.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f68f7569-1919-57c3-8499-d5836d358aad"))
+  (global_label "PRIVACY_ISOLATE"
+    (shape bidirectional)
+    (at 76.2 223.52 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "53c0ad2f-29da-55fe-a51d-5d64aaae4107")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 76.2 223.52 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Connector:TestPoint")
+    (at 76.2 218.44 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "a1619d80-0c02-57cc-9e5d-7c690bf94308")
+    (property "Reference" "TP803"
+      (at 76.2 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "PRIVACY_ISOLATE"
+      (at 76.2 207.01 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "privacy_validation_testpoint;footprint_TBD"
+      (at 76.2 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9bdd34d0-c851-51d3-af32-70a9d94afb88"
+          (reference "TP803")
+          (unit 1))))
+    (pin "1"
+      (uuid "57296853-8d9c-5f12-9db6-94c008c16720")))
+  (text "Semantic4PDT switch: all poles mechanically linked; no software writes toISOLATE or redLED.\nSeeed27Nov: MIC_VDD_CORE=system VDDIO3.3V; do NOT tie extra regulator output.\nGPIO1/2 reserved/unused perSeeed; still isolate all11signals. FPC drawing not yet supplied.\nNo privacy guarantee until rail/backfeed/raw-channel/reconnect testing and review."
     (at 12.7 269.24 0)
     (effects
       (font
         (size 0.85 0.85))
       (justify left))
-    (uuid "589f342b-7fdd-5b85-b20b-2c20b93748b5"))
+    (uuid "e660051b-e957-5ce5-bb5f-221aa4b860c9"))
   (sheet_instances
     (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9bdd34d0-c851-51d3-af32-70a9d94afb88"
       (page "9"))))

@@ -1,0 +1,10 @@
+{
+  "command": [
+    "/Users/keith/.pyenv/versions/3.13.0/bin/python3",
+    "scripts/build_stage2_schematic.py"
+  ],
+  "exit_code": 0,
+  "regeneration_preserved_drawing_bytes": true,
+  "stdout": "Generated 11 editable sheets; 169 symbol units; 826 explicit pin dispositions.\n",
+  "stderr": ""
+}

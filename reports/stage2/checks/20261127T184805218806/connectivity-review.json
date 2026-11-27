@@ -1,0 +1,51 @@
+{
+  "date": "2026-11-27T18:48:19.003145+00:00",
+  "status": "pass_connectivity_export_only",
+  "reviewed_pin_dispositions": 874,
+  "virtual_source_markers": 3,
+  "symbol_units": 194,
+  "unique_components": 190,
+  "failures": [],
+  "erc_violation_count": 7,
+  "erc_severity_counts": {
+    "error": 7,
+    "warning": 0,
+    "exclusion": 0
+  },
+  "ignored_erc_categories": [
+    {
+      "description": "Global label only appears once in the schematic",
+      "key": "single_global_label"
+    },
+    {
+      "description": "Four connection points are joined together",
+      "key": "four_way_junction"
+    },
+    {
+      "description": "SPICE model issue",
+      "key": "simulation_model_issue"
+    },
+    {
+      "description": "Assigned footprint doesn't match footprint filters",
+      "key": "footprint_filter"
+    }
+  ],
+  "input_sha256": {
+    "hardware/mainboard/01_CM5.kicad_sch": "0dea138f6d4b08686cf24660cc3d88a3598eaaa33691e21a86089e859dbbb677",
+    "hardware/mainboard/02_5V_Converter.kicad_sch": "1cdc2fd58b1ab94d1db18f4a28e9000a0afbc63ed913a44c7ae6995b94d95cb2",
+    "hardware/mainboard/03_Domains.kicad_sch": "5ada0578a892276702564967623cacfaaa760309723cce6b27a407c66fcb5a2c",
+    "hardware/mainboard/04_Audio_Domains.kicad_sch": "201866e4d03735123d27caf4f3406765c5a2c1207b80c70b433020213e59fea5",
+    "hardware/mainboard/05_Digital_Amplifier.kicad_sch": "b81718cc50fed51f3129c7d009c78f51a764176112b7471ba580a911eef1d8ad",
+    "hardware/mainboard/06_Controls_Lighting.kicad_sch": "73fe2e0caddbb0e82b1fff3bd8e248dd376d3bcdabccd1f2f2285af9720e9702",
+    "hardware/mainboard/07_LED_Ring.kicad_sch": "0116cff85c02c85420cecf38e5053212b161ab39ef39409d18784534bb6bb152",
+    "hardware/mainboard/08_Privacy.kicad_sch": "c5c56c37e6533f1bfeb960aff5e052e967f98c76ebb7e9e223b07002cd6f4539",
+    "hardware/mainboard/09_Privacy_Power.kicad_sch": "20c658a8bd1517e36c0daa58cb41e6de776836edc4f04a2a42f94eccc868a9b8",
+    "hardware/mainboard/10_USB_C_Power.kicad_sch": "020868631cbe6e9eeb903b27121f8305bdd274b45528be95353ab9b044124be8",
+    "hardware/mainboard/11_Power_Permit.kicad_sch": "6ba919d3b80320a0b7920b6c5f50fa2262c5b456b58f91dd83ec8786f787661e",
+    "hardware/mainboard/12_PD_Service.kicad_sch": "2d9bfb0817714bf98c1cf35631434f4229782cbe8ca964c4e16e44848db0f725",
+    "hardware/mainboard/Ari-Speaker.kicad_sch": "26b9c1977ec0b19f9c3bf584e0c941319a84ccfe8260d5bf59fdcd4b039ac839",
+    "hardware/libraries/Ari.kicad_sym": "2e8404a6689aa3b8add49df5da2edb4174b46b7e7b58b0a50bbef13d41b0d18f",
+    "hardware/libraries/RPiReference.kicad_sym": "6b25962300ebb95ae58869b642b1a134bbd1386ec9ea11b221a8d368d81db5d1"
+  },
+  "limitation": "Checks exported net identities, not correctness of chosen circuit, pin sources, footprints or real hardware."
+}

@@ -17,6 +17,7 @@ def main():
     known=['SRP1038A-4R7M','SRP1038A-100M','GRM32ER71E226KE15L','C0805C684K5RACTU','PEC11R-4215F-S0024']
     rows=[];seen=set()
     for c in drawn:
+        if not c.get('physical',True):continue
         if c['reference'] in seen:continue
         seen.add(c['reference'])
         mpn=next((n for n in known if n in c['value']),c['mpn'])
@@ -25,6 +26,8 @@ def main():
         source=c['source'] or match.get('datasheet_or_primary_source','TBD')
         if mpn.startswith(('TPS','TAS','TMUX','TXU','SN74','STUSB','LM661')):
             manufacturer='STMicroelectronics' if mpn.startswith('STUSB') else 'Texas Instruments'
+        if mpn=='MMBT3904LT1G':manufacturer='onsemi'
+        if mpn=='BAT54H':manufacturer='Nexperia'
         if mpn=='WS2812B-2020-V6':manufacturer='Worldsemi'
         if mpn.startswith(('SRP','PEC11')):manufacturer='Bourns'
         if mpn.startswith('GRM'):manufacturer='Murata'
@@ -34,7 +37,7 @@ def main():
         if source.startswith('Stage2 '):source='TBD; functional boundary only'
         if not source:source='TBD'
         rows.append(dict(reference=c['reference'],sheet=c['sheet'],quantity_drawn=1,value=c['value'],
-            mpn=mpn,manufacturer=manufacturer,selection_status=c['status'],
+            mpn=mpn,manufacturer=manufacturer,selection_status=c['status'],dnp=c.get('dnp',False),
             footprint=c['footprint'] or 'TBD; not assigned',package=match.get('package','TBD; verify exact MPN package drawing'),
             primary_source=source,estimated_GBP_unit_inc_VAT='TBD; Stage1 priced subsets not a quote for this draft',
             sourcing_and_alternatives='TBD; no live stock or assembly eligibility checked for this schematic; see architectural BOM for dated candidates'))

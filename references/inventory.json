@@ -1,6 +1,10 @@
 {
-  "recorded_date": "2026-11-26",
+  "recorded_date": "2026-11-27",
   "files": {
+    "correspondence/seeed-flex-reply-2026-11-27.txt": {
+      "bytes": 2274,
+      "sha256": "bf597249c1264c46b77385b19b3e91a7e5c23a33785a2d3bd41b331d0a65036b"
+    },
     "datasheets/bambu-petg-matte.pdf": {
       "bytes": 2174320,
       "sha256": "de3f989980fc583a7b2e0a287bb8972e03b503199189ef792dfed224320ece01"
@@ -89,6 +93,22 @@
       "bytes": 946,
       "sha256": "b02fb82c26830aeeeb4a5a47c500b0f072d794ca844725f654317a06bfdf977d"
     },
+    "datasheets/im69d130-cn.pdf": {
+      "bytes": 1625775,
+      "sha256": "3e51de764eefbbdc90ed4b7820cb5bf369d8b4f1e2bdf4cb9b5734782578cc75"
+    },
+    "datasheets/im69d130-cn.txt": {
+      "bytes": 17756,
+      "sha256": "c950cd8796e9e3d809eb75c6cb889c40bc81996ada4ed21c07b2c12877934602"
+    },
+    "datasheets/im69d130-en.pdf": {
+      "bytes": 2268081,
+      "sha256": "7d6c2bebd1da22cec7376747a6cad97b2d1548825e917f51ba3b73939bd8b541"
+    },
+    "datasheets/im69d130-en.txt": {
+      "bytes": 18887,
+      "sha256": "c8e0e2f925101f15d1c8c0681cfcd06e5adfc84f4b78bbf4f66c9740d016660f"
+    },
     "datasheets/lm66100.pdf": {
       "bytes": 2105188,
       "sha256": "83c17370a97b85ecebe20605da0b955d4ff6f9a474e9692b611a6685d7ad0f00"
@@ -104,6 +124,14 @@
     "datasheets/meanwell-gst90a.txt": {
       "bytes": 14075,
       "sha256": "ac71077ed0b8f04b3d8f677d77eac9af58d6094275fed07e965582bd0e4c9b61"
+    },
+    "datasheets/mmbt3904lt1.pdf": {
+      "bytes": 316927,
+      "sha256": "bd951679d798d00f69bba96478b94383aaaf5ec6f1e8252cdde2ab2411b612aa"
+    },
+    "datasheets/mmbt3904lt1.txt": {
+      "bytes": 16609,
+      "sha256": "e35faf8735d1d6cfbb28fb089c8e065a286cc340dc5b39a3df891ab47f811b99"
     },
     "datasheets/nd105-4.pdf": {
       "bytes": 251871,
@@ -164,6 +192,14 @@
     "datasheets/sn74lvc1g17.txt": {
       "bytes": 58189,
       "sha256": "bf06a852ec310c5ca6748fe6b75030fd94451b7962efec57b9243868f944eb9b"
+    },
+    "datasheets/stusb4500.pdf": {
+      "bytes": 2007449,
+      "sha256": "82d6080e6d3e994f0969f4f018039d1f0871db9f6793c80c09e63e80325029e8"
+    },
+    "datasheets/stusb4500.txt": {
+      "bytes": 70021,
+      "sha256": "8b78aa22752dd31300f3b312bae476c4c297f5bb88a785b5d76b502041a1ade6"
     },
     "datasheets/tas5805m.pdf": {
       "bytes": 4268131,
@@ -228,6 +264,14 @@
     "datasheets/tps56837.txt": {
       "bytes": 64268,
       "sha256": "5cd08486a2a2ab3ede37c105761bb107f12977e8631cde5a77f152e19b962d89"
+    },
+    "datasheets/tps709.pdf": {
+      "bytes": 2270426,
+      "sha256": "8ac3e060d3902febc8f87c9bdd4ce8948f3d18d9d0a9ef723b343802cce67163"
+    },
+    "datasheets/tps709.txt": {
+      "bytes": 86029,
+      "sha256": "9a584a31d820bf4786f33f0fcc43b54f10af11b6169127297ba5e7b81010a8a6"
     },
     "datasheets/tps7a20.pdf": {
       "bytes": 8987703,
@@ -649,6 +693,26 @@
       "bytes": 4535,
       "sha256": "daecdaa93713d6e0b771f8c8e8d378ee6180d76f792fe5d38d81807a4aa51cc9"
     },
+    "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/STUSB_NVM.h": {
+      "bytes": 322,
+      "sha256": "7505a77235f1259d657af3443b5506d6ff12ab4407e3ab6e9370044906d05006"
+    },
+    "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.c": {
+      "bytes": 9110,
+      "sha256": "57d883e2840a8f825c42fcae550109cfe326e890b3facac67ac1a953b4edd1ab"
+    },
+    "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.h": {
+      "bytes": 377,
+      "sha256": "6ed04fc66c291e018a9604d9e32c826c584e2b82c7933318130d0735595f10f9"
+    },
+    "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/USB_PD_defines.h": {
+      "bytes": 1335,
+      "sha256": "717834017a16c852149c34ad4ec131e138c5e8ba58ad622567b2cad1947cdc89"
+    },
+    "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/readme.md": {
+      "bytes": 507,
+      "sha256": "ecd4397949c2dba9ff6a8d05916ca4cca7b3d8920f22381d84f4536b849ec7db"
+    },
     "reference-designs/tas5805m-evm-guide.pdf": {
       "bytes": 598228,
       "sha256": "fac43a49fe8981b08226e1b1e0ede004316b827e97359876f650a325b73ded25"
@@ -662,8 +726,8 @@
       "sha256": "416bd048db795ffebe50462fdddbf1864e9d3bc5151fd088b0778db93e5cb360"
     },
     "sources.json": {
-      "bytes": 17122,
-      "sha256": "d014d48b865bd9cc8b4db4b44647583c2bde7ff6335350ae220583b59418d2dc"
+      "bytes": 23062,
+      "sha256": "1a5a726b34d91a5bef2200db6e6b74b4355c3f58e367de8a4beb25937cdaf0fa"
     },
     "web/jlcpcb-bom.html": {
       "bytes": 106555,
@@ -688,6 +752,14 @@
     "web/jlcpcb-cpl.txt": {
       "bytes": 6225,
       "sha256": "f69d71281278daabbf53535325760cbee74f79493f5c4aef316fe324329df61a"
+    },
+    "web/respeaker-flex-xiao-i2s-2026-11-27.cpp": {
+      "bytes": 2248,
+      "sha256": "cdfbe3dfa6b19396ddd11f51c3e1f8b0d0968ac64b8d9200ce4eb1b0fc9ccade"
+    },
+    "web/respeaker-flex-xiao-i2s-2026-11-27.html": {
+      "bytes": 96790,
+      "sha256": "215d50dd11727ca5339ce41aed4678e58e1ba01fc8677abf8e7d6fbfe98551f7"
     },
     "web/respeaker-flex.html": {
       "bytes": 121338,

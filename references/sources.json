@@ -420,5 +420,110 @@
     "retrieved_date": "2026-11-26",
     "purpose": "Stage2 reverse blocking / hardware control pin and power-domain review",
     "sha256": "c28f9d8af54478823d2eb6f8eb2f9f6b691ee4f9f8beef8aac8f987f3110a79d"
+  },
+  {
+    "path": "datasheets/mmbt3904lt1.pdf",
+    "publisher": "onsemi",
+    "url": "https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf",
+    "retrieved_date": "2026-11-26",
+    "sha256": "bd951679d798d00f69bba96478b94383aaaf5ec6f1e8252cdde2ab2411b612aa",
+    "purpose": "Stage2 autonomous USB-C supply, source control and reference review"
+  },
+  {
+    "path": "datasheets/tps709.pdf",
+    "publisher": "Texas Instruments",
+    "url": "https://www.ti.com/lit/ds/symlink/tps709.pdf",
+    "retrieved_date": "2026-11-26",
+    "sha256": "8ac3e060d3902febc8f87c9bdd4ce8948f3d18d9d0a9ef723b343802cce67163",
+    "purpose": "Stage2 autonomous USB-C supply, source control and reference review"
+  },
+  {
+    "path": "datasheets/stusb4500.pdf",
+    "publisher": "STMicroelectronics",
+    "url": "https://mp.stmicroelectronics.cn/resource/en/datasheet/stusb4500.pdf",
+    "retrieved_date": "2026-11-26",
+    "sha256": "82d6080e6d3e994f0969f4f018039d1f0871db9f6793c80c09e63e80325029e8",
+    "purpose": "Stage2 PD and startup-sequencing source"
+  },
+  {
+    "path": "reference-designs/stusb4500-nvm-upstream/README.md",
+    "publisher": "STMicroelectronics source project usb-c/STUSB4500",
+    "url": "https://raw.githubusercontent.com/usb-c/STUSB4500/55d1109e7ef0cffc2ffef2494095d23306594601/README.md",
+    "retrieved_date": "2026-11-26",
+    "sha256": "5f87163b7b3d0edcd4177b1fd38e732652a6fc74257317f3e7d585ce698d37ed",
+    "purpose": "Original NVM example and programming API retained as source only; no execution or programming"
+  },
+  {
+    "path": "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/readme.md",
+    "publisher": "STMicroelectronics source project usb-c/STUSB4500",
+    "url": "https://raw.githubusercontent.com/usb-c/STUSB4500/55d1109e7ef0cffc2ffef2494095d23306594601/NVM_Flasher/readme.md",
+    "retrieved_date": "2026-11-26",
+    "sha256": "ecd4397949c2dba9ff6a8d05916ca4cca7b3d8920f22381d84f4536b849ec7db",
+    "purpose": "Original NVM example and programming API retained as source only; no execution or programming"
+  },
+  {
+    "path": "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/STUSB_NVM.h",
+    "publisher": "STMicroelectronics source project usb-c/STUSB4500",
+    "url": "https://raw.githubusercontent.com/usb-c/STUSB4500/55d1109e7ef0cffc2ffef2494095d23306594601/NVM_Flasher/Src/NVM/STUSB_NVM.h",
+    "retrieved_date": "2026-11-26",
+    "sha256": "7505a77235f1259d657af3443b5506d6ff12ab4407e3ab6e9370044906d05006",
+    "purpose": "Original NVM example and programming API retained as source only; no execution or programming"
+  },
+  {
+    "path": "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.c",
+    "publisher": "STMicroelectronics source project usb-c/STUSB4500",
+    "url": "https://raw.githubusercontent.com/usb-c/STUSB4500/55d1109e7ef0cffc2ffef2494095d23306594601/NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.c",
+    "retrieved_date": "2026-11-26",
+    "sha256": "57d883e2840a8f825c42fcae550109cfe326e890b3facac67ac1a953b4edd1ab",
+    "purpose": "Original NVM example and programming API retained as source only; no execution or programming"
+  },
+  {
+    "path": "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.h",
+    "publisher": "STMicroelectronics source project usb-c/STUSB4500",
+    "url": "https://raw.githubusercontent.com/usb-c/STUSB4500/55d1109e7ef0cffc2ffef2494095d23306594601/NVM_Flasher/Src/NVM/USBPD_CUST_NVM_API.h",
+    "retrieved_date": "2026-11-26",
+    "sha256": "6ed04fc66c291e018a9604d9e32c826c584e2b82c7933318130d0735595f10f9",
+    "purpose": "Original NVM example and programming API retained as source only; no execution or programming"
+  },
+  {
+    "path": "reference-designs/stusb4500-nvm-upstream/NVM_Flasher/Src/NVM/USB_PD_defines.h",
+    "publisher": "STMicroelectronics source project usb-c/STUSB4500",
+    "url": "https://raw.githubusercontent.com/usb-c/STUSB4500/55d1109e7ef0cffc2ffef2494095d23306594601/NVM_Flasher/Src/NVM/USB_PD_defines.h",
+    "retrieved_date": "2026-11-26",
+    "sha256": "717834017a16c852149c34ad4ec131e138c5e8ba58ad622567b2cad1947cdc89",
+    "purpose": "Original NVM example and programming API retained as source only; no execution or programming"
+  },
+  {
+    "path": "web/respeaker-flex-xiao-i2s-2026-11-27.html",
+    "publisher": "Seeed Studio",
+    "url": "https://wiki.seeedstudio.com/respeaker_flex_xiao_i2s/",
+    "retrieved_date": "2026-11-27",
+    "sha256": "215d50dd11727ca5339ce41aed4678e58e1ba01fc8677abf8e7d6fbfe98551f7",
+    "purpose": "Supplier reply corroboration; exact firmware/format and microphone supply/timing review"
+  },
+  {
+    "path": "datasheets/im69d130-en.pdf",
+    "publisher": "Infineon",
+    "url": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-im69d130-datasheet-en.pdf",
+    "retrieved_date": "2026-11-27",
+    "sha256": "7d6c2bebd1da22cec7376747a6cad97b2d1548825e917f51ba3b73939bd8b541",
+    "purpose": "Supplier reply corroboration; exact firmware/format and microphone supply/timing review"
+  },
+  {
+    "path": "datasheets/im69d130-cn.pdf",
+    "publisher": "Infineon",
+    "url": "https://www.infineon.com/assets/row/public/documents/30/49/infineon-im69d130-datasheet-cn.pdf",
+    "retrieved_date": "2026-11-27",
+    "sha256": "3e51de764eefbbdc90ed4b7820cb5bf369d8b4f1e2bdf4cb9b5734782578cc75",
+    "purpose": "Supplier reply corroboration; exact firmware/format and microphone supply/timing review"
+  },
+  {
+    "path": "correspondence/seeed-flex-reply-2026-11-27.txt",
+    "publisher": "Seeed Technical Support (Kasun), as supplied by creator",
+    "url": "TBD; non-public correspondence pasted in this chat",
+    "retrieved_date": "2026-11-27",
+    "sha256": "bf597249c1264c46b77385b19b3e91a7e5c23a33785a2d3bd41b331d0a65036b",
+    "source_type": "creator_pasted_supplier_reply",
+    "purpose": "Manufacturer statements; original email headers and stated FPC drawing attachment not supplied"
   }
 ]

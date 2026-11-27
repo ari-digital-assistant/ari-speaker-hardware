@@ -6,14 +6,14 @@
   (paper "A3")
   (title_block
     (title "Ari Speaker — Stage2 hierarchical review draft")
-    (date "2026-11-26")
-    (rev "0.2.0-draft")
+    (date "2026-11-27")
+    (rev "0.2.2-draft")
     (company "Ari Speaker")
     (comment 1 "Not for manufacture; incomplete items visible on sheets"))
   (lib_symbols)
   (sheet
     (at 20.32 50.8)
-    (size 114.3 35.56)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -22,12 +22,12 @@
       (color 0 0 0 0))
     (uuid "b2954e45-8f97-5cc8-9da7-d89e772bc6de")
     (property "Sheetname" "01_CM5"
-      (at 77.47 48.26 0)
+      (at 64.77000000000001 48.26 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "01_CM5.kicad_sch"
-      (at 77.47 88.9 0)
+      (at 64.77000000000001 88.9 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -39,12 +39,12 @@
     (at 28.32 65.8 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "78bbfa27-fb97-58a7-b0cb-7910b4670369"))
   (sheet
-    (at 149.85999999999999 50.8)
-    (size 114.3 35.56)
+    (at 116.84 50.8)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -53,12 +53,12 @@
       (color 0 0 0 0))
     (uuid "abe908e3-cb5a-58d0-a199-9daa1358e4dd")
     (property "Sheetname" "02_5V_Converter"
-      (at 207.01 48.26 0)
+      (at 161.29000000000002 48.26 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "02_5V_Converter.kicad_sch"
-      (at 207.01 88.9 0)
+      (at 161.29000000000002 88.9 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -67,15 +67,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "3")))))
   (text "02 5V Converter"
-    (at 157.85999999999999 65.8 0)
+    (at 124.84 65.8 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "c01b8ccd-aa56-58a9-999e-8cc8bd90b6bf"))
   (sheet
-    (at 279.4 50.8)
-    (size 114.3 35.56)
+    (at 213.35999999999999 50.8)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -84,12 +84,12 @@
       (color 0 0 0 0))
     (uuid "95c12864-1b5f-5f1a-a14a-fae10d6e2661")
     (property "Sheetname" "03_Domains"
-      (at 336.54999999999995 48.26 0)
+      (at 257.81 48.26 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "03_Domains.kicad_sch"
-      (at 336.54999999999995 88.9 0)
+      (at 257.81 88.9 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -98,15 +98,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "4")))))
   (text "03 Domains"
-    (at 287.4 65.8 0)
+    (at 221.35999999999999 65.8 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "150e367a-c32d-5290-bda0-e78b8964576b"))
   (sheet
-    (at 20.32 109.22)
-    (size 114.3 35.56)
+    (at 309.88 50.8)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -115,12 +115,12 @@
       (color 0 0 0 0))
     (uuid "8bf57985-3795-526a-96ba-96dbdda6f418")
     (property "Sheetname" "04_Audio_Domains"
-      (at 77.47 106.67999999999999 0)
+      (at 354.33 48.26 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "04_Audio_Domains.kicad_sch"
-      (at 77.47 147.32 0)
+      (at 354.33 88.9 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -129,15 +129,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "5")))))
   (text "04 Audio Domains"
-    (at 28.32 124.22 0)
+    (at 317.88 65.8 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "f8a44111-34f9-5dfc-938d-cf65b098fd2e"))
   (sheet
-    (at 149.85999999999999 109.22)
-    (size 114.3 35.56)
+    (at 20.32 114.3)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -146,12 +146,12 @@
       (color 0 0 0 0))
     (uuid "eaab0ec3-5ae9-579f-a4b5-1d2685bb1ecf")
     (property "Sheetname" "05_Digital_Amplifier"
-      (at 207.01 106.67999999999999 0)
+      (at 64.77000000000001 111.75999999999999 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "05_Digital_Amplifier.kicad_sch"
-      (at 207.01 147.32 0)
+      (at 64.77000000000001 152.4 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -160,15 +160,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "6")))))
   (text "05 Digital Amplifier"
-    (at 157.85999999999999 124.22 0)
+    (at 28.32 129.3 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "b31d26ef-53dc-5d39-8a4b-5e6e44e22991"))
   (sheet
-    (at 279.4 109.22)
-    (size 114.3 35.56)
+    (at 116.84 114.3)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -177,12 +177,12 @@
       (color 0 0 0 0))
     (uuid "c758b39a-9faa-5ac6-b464-92b74a8cf75a")
     (property "Sheetname" "06_Controls_Lighting"
-      (at 336.54999999999995 106.67999999999999 0)
+      (at 161.29000000000002 111.75999999999999 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "06_Controls_Lighting.kicad_sch"
-      (at 336.54999999999995 147.32 0)
+      (at 161.29000000000002 152.4 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -191,15 +191,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "7")))))
   (text "06 Controls Lighting"
-    (at 287.4 124.22 0)
+    (at 124.84 129.3 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "a191656f-fd1f-5bd1-964d-74b4c623d53d"))
   (sheet
-    (at 20.32 167.64)
-    (size 114.3 35.56)
+    (at 213.35999999999999 114.3)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -208,12 +208,12 @@
       (color 0 0 0 0))
     (uuid "1957a3f9-1657-5b89-bc5c-402ec404c3ab")
     (property "Sheetname" "07_LED_Ring"
-      (at 77.47 165.1 0)
+      (at 257.81 111.75999999999999 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "07_LED_Ring.kicad_sch"
-      (at 77.47 205.73999999999998 0)
+      (at 257.81 152.4 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -222,15 +222,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "8")))))
   (text "07 LED Ring"
-    (at 28.32 182.64 0)
+    (at 221.35999999999999 129.3 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "550b5880-ed4c-5aa5-a942-594ff87fb856"))
   (sheet
-    (at 149.85999999999999 167.64)
-    (size 114.3 35.56)
+    (at 309.88 114.3)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -239,12 +239,12 @@
       (color 0 0 0 0))
     (uuid "9bdd34d0-c851-51d3-af32-70a9d94afb88")
     (property "Sheetname" "08_Privacy"
-      (at 207.01 165.1 0)
+      (at 354.33 111.75999999999999 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "08_Privacy.kicad_sch"
-      (at 207.01 205.73999999999998 0)
+      (at 354.33 152.4 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -253,15 +253,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "9")))))
   (text "08 Privacy"
-    (at 157.85999999999999 182.64 0)
+    (at 317.88 129.3 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "e45352ef-9d6a-5593-805f-3709a6e4df0c"))
   (sheet
-    (at 279.4 167.64)
-    (size 114.3 35.56)
+    (at 20.32 177.8)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -270,12 +270,12 @@
       (color 0 0 0 0))
     (uuid "719610e2-2d36-509d-a096-dd115315b3e9")
     (property "Sheetname" "09_Privacy_Power"
-      (at 336.54999999999995 165.1 0)
+      (at 64.77000000000001 175.26000000000002 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "09_Privacy_Power.kicad_sch"
-      (at 336.54999999999995 205.73999999999998 0)
+      (at 64.77000000000001 215.9 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -284,15 +284,15 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "10")))))
   (text "09 Privacy Power"
-    (at 287.4 182.64 0)
+    (at 28.32 192.8 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "6b009a9a-2896-5682-b5e7-3de7ec3c3934"))
   (sheet
-    (at 20.32 226.06)
-    (size 114.3 35.56)
+    (at 116.84 177.8)
+    (size 88.9 35.56)
     (fields_autoplaced yes)
     (stroke
       (width 0.254)
@@ -301,12 +301,12 @@
       (color 0 0 0 0))
     (uuid "1f35c3ae-fe7d-5676-a89a-b7d8bf12b47c")
     (property "Sheetname" "10_USB_C_Power"
-      (at 77.47 223.52 0)
+      (at 161.29000000000002 175.26000000000002 0)
       (effects
         (font
           (size 1.0 1.0))))
     (property "Sheetfile" "10_USB_C_Power.kicad_sch"
-      (at 77.47 264.16 0)
+      (at 161.29000000000002 215.9 0)
       (effects
         (font
           (size 1.0 1.0))))
@@ -315,12 +315,74 @@
         (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
           (page "11")))))
   (text "10 USB C Power"
-    (at 28.32 241.06 0)
+    (at 124.84 192.8 0)
     (effects
       (font
-        (size 1.4 1.4))
+        (size 1.15 1.15))
       (justify left))
     (uuid "c62c2163-c160-5f1f-9e6c-ccbe78175986"))
+  (sheet
+    (at 213.35999999999999 177.8)
+    (size 88.9 35.56)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.254)
+      (type default))
+    (fill
+      (color 0 0 0 0))
+    (uuid "9f073bd6-a540-595b-a816-e964db231611")
+    (property "Sheetname" "11_Power_Permit"
+      (at 257.81 175.26000000000002 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Sheetfile" "11_Power_Permit.kicad_sch"
+      (at 257.81 215.9 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
+          (page "12")))))
+  (text "11 Power Permit"
+    (at 221.35999999999999 192.8 0)
+    (effects
+      (font
+        (size 1.15 1.15))
+      (justify left))
+    (uuid "ecca32fa-79fd-5af8-9d7f-4760e9aa4316"))
+  (sheet
+    (at 309.88 177.8)
+    (size 88.9 35.56)
+    (fields_autoplaced yes)
+    (stroke
+      (width 0.254)
+      (type default))
+    (fill
+      (color 0 0 0 0))
+    (uuid "a367ef54-b80e-570e-bf1d-a2b22e4804fb")
+    (property "Sheetname" "12_PD_Service"
+      (at 354.33 175.26000000000002 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Sheetfile" "12_PD_Service.kicad_sch"
+      (at 354.33 215.9 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d"
+          (page "13")))))
+  (text "12 PD Service"
+    (at 317.88 192.8 0)
+    (effects
+      (font
+        (size 1.15 1.15))
+      (justify left))
+    (uuid "c9226820-bf2b-5883-9e50-ec885bb09410"))
   (text "REAL EDITABLE DRAFT — known pins connected; unresolved choices explicitlyHOLD/TBD.\nOfficial CM5IO-derived module symbol; other circuits are Ari draft work.\nSee reports/stage2 and documentation/stage2; no manufacturing package or physical validation."
     (at 20.32 20.32 0)
     (effects

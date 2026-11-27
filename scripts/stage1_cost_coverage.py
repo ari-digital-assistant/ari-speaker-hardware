@@ -83,7 +83,8 @@ def main():
             sourcing_shortfalls=[x['mpn'] for x in priced if not x['within_observed_stock']],
             complete_total_gbp=None))
     result['unpriced_required']=sources['unpriced_required']
-    result['limits']=['No invented allowance or blanket contingency added to missing parts',
+    result['design_covered']='Historical Stage1 proposal26November2026; does not price the current Stage2 schematic or its changed quantities'
+    result['limits']=['Stage2 increases LDO/status-buffer quantities and adds amp-bus isolation, ideal diodes and PD support; these are not priced here', 'No invented allowance or blanket contingency added to missing parts',
         'Mixed currencies converted using retained ECB23November reference;20pctVAT is a model',
         'No shipping, payment FX, import duty/handling, print/reprint costs or engineering/reviewer fees',
         'Chargers, passive crossover and microphone interface remain conditional proposals',
@@ -95,6 +96,7 @@ def main():
     assert all(next(p for p in x['priced_ic_control_filter_parts'] if p['mpn']=='WS2812B-2020-V6')['purchase_quantity']%5==0 for x in result['batches'])
     (folder/'stage1-cost-coverage.json').write_text(json.dumps(result,indent=2)+'\n')
     lines=['# Stage 1 sourced cost coverage','', '26 November 2026. **These are incomplete priced subtotals, not complete prototype prices.**', '',
+        '**Historical coverage:** these quantities price the26November Stage1 proposal, not the current Stage2 schematic. Stage2 adds support ICs and increases LDO/status-buffer quantities; the current build cost remainsTBD. See the draft schematic BOM.', '',
         'The original all-in allowance totals remain withdrawn. A precise total cannot be obtained honestly from an incomplete architectural BOM. This report prices the evidenced parts and shows published manufacturing-fee sensitivity without guessing the missing prices.', '',
         'Sources: [dated source ledger](../../reports/costs/stage1-closeout-sources.json), [machine-readable calculations](../../reports/costs/stage1-cost-coverage.json), [run log](../../reports/costs/stage1-cost-coverage.log).', '',
         '## Comparable per-unit figures', '',

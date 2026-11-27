@@ -2,7 +2,7 @@
 
 **Stage 1 — requirements and research: complete and creator-accepted on 26 November 2026, with primary and fallback approaches recorded. Stage 2 — schematic design: authorized and in progress. Detailed verification and complete prototype costing remain open work.**
 
-A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. An editable 11-sheet Ari schematic draft now exists; its USB-C input and Flex interfaces have explicit unresolved holds. No PCB layout or manufacturing release exists. Independent electronics review and physical validation remain mandatory.
+A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. An editable13-sheet Ari schematic draft now exists; its USB-C protection/source envelope and Flex interfaces have explicit unresolved holds. No PCB layout or manufacturing release exists. Independent electronics review and physical validation remain mandatory.
 
 Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md) links the recommendation, cost limitations and gates before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
 
@@ -77,3 +77,5 @@ python3 scripts/check_stage2_netlist.py
 ```
 
 The generator rewrites the editable draft sheets. Preserve manual edits before regenerating. Each KiCad check run is retained separately, including nonzero ERC reports. These are review artifacts, not manufacturing outputs.
+
+27November2026: [USB-C circuit continuation](documentation/stage2/USB_POWER_REVIEW.md) replaces the open worksheet with a default-inhibited path, programming interlock and discharge resistors. ERC is7 documented manufacturer-prescribed connection findings, with no exclusions. The [Seeed reply review](documentation/sourcing/SEEED_REPLY_REVIEW_2026-11-27.md) records3.3V microphone power, unused GPIOs and host-master confirmation while retaining MCLK/framing/routing and missing-drawing holds. Stage2 and complete costing remain in progress.

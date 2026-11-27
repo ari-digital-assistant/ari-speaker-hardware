@@ -1,0 +1,261 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-11-27T18:48:10",
+    "ignored_checks": [
+        {
+            "description": "Global label only appears once in the schematic",
+            "key": "single_global_label"
+        },
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d",
+            "violations": []
+        },
+        {
+            "path": "/01_CM5/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/b2954e45-8f97-5cc8-9da7-d89e772bc6de",
+            "violations": []
+        },
+        {
+            "path": "/02_5V_Converter/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/abe908e3-cb5a-58d0-a199-9daa1358e4dd",
+            "violations": []
+        },
+        {
+            "path": "/03_Domains/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/95c12864-1b5f-5f1a-a14a-fae10d6e2661",
+            "violations": [
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U301 Pin 7 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 78.74
+                            },
+                            "uuid": "da8cca6a-4c67-5c8f-bbe1-94e24fbfd8ba"
+                        },
+                        {
+                            "description": "Symbol U301 Pin 8 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 91.44,
+                                "y": 81.28
+                            },
+                            "uuid": "74da433b-bdb9-5833-b7b7-81e795c2b172"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Open collector and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U302 Pin 5 [ST, Open collector, Line]",
+                            "pos": {
+                                "x": 198.12,
+                                "y": 83.82
+                            },
+                            "uuid": "0c9ba472-77ee-5435-a96f-c7eb309e6064"
+                        },
+                        {
+                            "description": "Symbol #FLG1002 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 200.66,
+                                "y": 144.78
+                            },
+                            "uuid": "683df590-1946-5ac0-a636-21cae37a2ca2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/04_Audio_Domains/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/8bf57985-3795-526a-96ba-96dbdda6f418",
+            "violations": []
+        },
+        {
+            "path": "/05_Digital_Amplifier/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/eaab0ec3-5ae9-579f-a4b5-1d2685bb1ecf",
+            "violations": [
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U501 Pin 23 [OUT_A-, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 91.44
+                            },
+                            "uuid": "a5e4e346-d984-5fc6-ab28-95fcedde1c3a"
+                        },
+                        {
+                            "description": "Symbol U501 Pin 26 [OUT_A+, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 86.36
+                            },
+                            "uuid": "646d63c8-a3a2-556d-ab6f-c2bb525cc5ec"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Output and Output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U501 Pin 17 [OUT_B+, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 101.6
+                            },
+                            "uuid": "144752bb-405b-5d39-971f-de63f2d55ba7"
+                        },
+                        {
+                            "description": "Symbol U501 Pin 20 [OUT_B-, Output, Line]",
+                            "pos": {
+                                "x": 104.14,
+                                "y": 106.68
+                            },
+                            "uuid": "fa4e2177-b203-5290-a06b-fa7123a35d66"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/06_Controls_Lighting/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/c758b39a-9faa-5ac6-b464-92b74a8cf75a",
+            "violations": []
+        },
+        {
+            "path": "/07_LED_Ring/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/1957a3f9-1657-5b89-bc5c-402ec404c3ab",
+            "violations": []
+        },
+        {
+            "path": "/08_Privacy/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/9bdd34d0-c851-51d3-af32-70a9d94afb88",
+            "violations": []
+        },
+        {
+            "path": "/09_Privacy_Power/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/719610e2-2d36-509d-a096-dd115315b3e9",
+            "violations": [
+                {
+                    "description": "Pins of type Power output and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U901 Pin 6 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 73.66
+                            },
+                            "uuid": "91afeec0-1b7b-5540-95d3-b9359d71b966"
+                        },
+                        {
+                            "description": "Symbol U902 Pin 6 [VOUT, Power output, Line]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 73.66
+                            },
+                            "uuid": "6cd115f1-f54b-5b59-ad92-ed65e67aeb9a"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Open collector and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U901 Pin 5 [ST, Open collector, Line]",
+                            "pos": {
+                                "x": 83.82,
+                                "y": 78.74
+                            },
+                            "uuid": "202722c8-a510-55e3-9a2c-c7b2fdc94c9e"
+                        },
+                        {
+                            "description": "Symbol #FLG1002 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 200.66,
+                                "y": 144.78
+                            },
+                            "uuid": "683df590-1946-5ac0-a636-21cae37a2ca2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                },
+                {
+                    "description": "Pins of type Open collector and Power output are connected",
+                    "items": [
+                        {
+                            "description": "Symbol U902 Pin 5 [ST, Open collector, Line]",
+                            "pos": {
+                                "x": 195.58,
+                                "y": 78.74
+                            },
+                            "uuid": "0088fd52-ecd2-5382-b20b-0af465e87440"
+                        },
+                        {
+                            "description": "Symbol #FLG1002 Pin 1 [Power output, Line]",
+                            "pos": {
+                                "x": 200.66,
+                                "y": 144.78
+                            },
+                            "uuid": "683df590-1946-5ac0-a636-21cae37a2ca2"
+                        }
+                    ],
+                    "severity": "error",
+                    "type": "pin_to_pin"
+                }
+            ]
+        },
+        {
+            "path": "/10_USB_C_Power/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/1f35c3ae-fe7d-5676-a89a-b7d8bf12b47c",
+            "violations": []
+        },
+        {
+            "path": "/11_Power_Permit/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611",
+            "violations": []
+        },
+        {
+            "path": "/12_PD_Service/",
+            "uuid_path": "/8e52c895-7383-53ec-8a40-7358efae0d7d/a367ef54-b80e-570e-bf1d-a2b22e4804fb",
+            "violations": []
+        }
+    ],
+    "source": "Ari-Speaker.kicad_sch"
+}

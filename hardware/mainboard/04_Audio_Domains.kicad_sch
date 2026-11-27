@@ -6,8 +6,8 @@
   (paper "A3")
   (title_block
     (title "04_Audio_Domains — Ari Speaker")
-    (date "2026-11-26")
-    (rev "0.2.0-draft")
+    (date "2026-11-27")
+    (rev "0.2.2-draft")
     (company "Ari Speaker — engineering prototype")
     (comment 1 "Review draft; unresolved items remain explicit"))
   (lib_symbols
@@ -4208,13 +4208,13 @@
       (uuid "b5da4fa9-798a-5ea2-b0df-15de0fca319e"))
     (pin "5"
       (uuid "0c36158d-9fb9-5c26-8239-14a0597e771e")))
-  (text "All sources/EQ/volume/limiting BEFORE common-reference fork.\nJ401 is a logical review boundary, NOT a Flex pad/FPC assignment.\nMCLK arrangement and Flex-domain backfeed isolation remainHOLD.\nUSB/headphone-to-analogue-amplifier alternative is NOT connected toTAS5805M."
+  (text "All sources/EQ/volume/limiting BEFORE common-reference fork.\nJ401 is a logical review boundary, NOT a Flex pad/FPC assignment.\nSeeed27Nov: host BCLK/LRCLK;32-bit slots. MCLK/framing/routing remainHOLD.\nUSB/headphone-to-analogue-amplifier alternative is NOT connected toTAS5805M."
     (at 12.7 251.46 0)
     (effects
       (font
         (size 1 1))
       (justify left))
-    (uuid "8516f3ec-8713-53c1-aeac-f80cf2544cf8"))
+    (uuid "79de7ac6-f891-51af-934d-8e46f969ae0f"))
   (sheet_instances
     (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/8bf57985-3795-526a-96ba-96dbdda6f418"
       (page "5"))))

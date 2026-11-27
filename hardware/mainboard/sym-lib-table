@@ -31,6 +31,12 @@
     (options "")
     (descr "Installed KiCad library"))
   (lib
+    (name "Connector")
+    (type "KiCad")
+    (uri "${KICAD10_SYMBOL_DIR}/Connector.kicad_sym")
+    (options "")
+    (descr "Installed KiCad library"))
+  (lib
     (name "Connector_Generic")
     (type "KiCad")
     (uri "${KICAD10_SYMBOL_DIR}/Connector_Generic.kicad_sym")
@@ -64,5 +70,11 @@
     (name "Switch")
     (type "KiCad")
     (uri "${KICAD10_SYMBOL_DIR}/Switch.kicad_sym")
+    (options "")
+    (descr "Installed KiCad library"))
+  (lib
+    (name "power")
+    (type "KiCad")
+    (uri "${KICAD10_SYMBOL_DIR}/power.kicad_sym")
     (options "")
     (descr "Installed KiCad library")))

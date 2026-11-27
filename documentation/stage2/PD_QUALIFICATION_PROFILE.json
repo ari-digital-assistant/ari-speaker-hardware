@@ -1,0 +1,20 @@
+{
+  "status": "qualification_candidate_NOT_a_release_NVM_image",
+  "SNK_PDO_NUMB": 2,
+  "PDO1_V": 5,
+  "PDO1_A": 0.5,
+  "PDO2_V": 20,
+  "PDO2_A": 3.25,
+  "PDO3": "disabled",
+  "POWER_ONLY_ABOVE_5V": 1,
+  "REQ_SRC_CURRENT": 0,
+  "POWER_OK_CFG": "00b; POWER_OK pins unused",
+  "USB_COMM_CAPABLE": 0,
+  "SNK_UNCONS_POWER": 0,
+  "VBUS_DISCH_DISABLE": 0,
+  "VBUS_DISCH_TIME_TO_0V": 15,
+  "VBUS_DISCH_TIME_TO_PDO": 15,
+  "SHIFT_VBUS_HL2_percent": 5,
+  "SHIFT_VBUS_LL2_percent": 5,
+  "programming": "Official GUI-exported40-byte image/readback still required; retained upstream example must NOT be flashed as an Ari configuration."
+}

@@ -13,8 +13,8 @@
       "id": "G1",
       "requirement": "Revision-specific Flex interface/clock/privacy-boundary evidence",
       "state": "carried_forward_to_implementation_and_validation",
-      "evidence": "Current firmware README matches retained blob74aeceac961c324a31af2a06cc5503e15b115b67; publicWiki no board schematic; submitted authorized inquiry no reply evidenced",
-      "next_action": "Use supplier response or explicitly agreed documented alternative; do not infer wiring"
+      "evidence": "Creator supplied Seeed reply27November:3.3V MIC_VDD,unusedGPIO,hostBCLK/LRCLK; MCLK conditional,framing/routing and attached drawing remain open; see reply review",
+      "next_action": "Incorporate firm details; obtain stated FPC drawing and qualify exact48k framing/MCLK/physical pads"
     },
     {
       "id": "G2",
@@ -65,5 +65,6 @@
   "handoff": "documentation/review/STAGE2_HANDOFF.md",
   "stage2_entry_status": "Creator explicitly authorized Stage2 on26November2026; branch-specific wiring holds remain",
   "stage2_authorization": "Do it. In the mean time, if they reply, I'll paste any reply I get",
-  "stage2_ready_meaning": "Authorized to proceed with schematic work; not electrically validated or ready for routing"
+  "stage2_ready_meaning": "Authorized to proceed with schematic work; not electrically validated or ready for routing",
+  "last_status_update": "2026-11-27"
 }

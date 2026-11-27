@@ -2,6 +2,8 @@
 
 26 November 2026. **These are incomplete priced subtotals, not complete prototype prices.**
 
+**Historical coverage:** these quantities price the26November Stage1 proposal, not the current Stage2 schematic. Stage2 adds support ICs and increases LDO/status-buffer quantities; the current build cost remainsTBD. See the draft schematic BOM.
+
 The original all-in allowance totals remain withdrawn. A precise total cannot be obtained honestly from an incomplete architectural BOM. This report prices the evidenced parts and shows published manufacturing-fee sensitivity without guessing the missing prices.
 
 Sources: [dated source ledger](../../reports/costs/stage1-closeout-sources.json), [machine-readable calculations](../../reports/costs/stage1-cost-coverage.json), [run log](../../reports/costs/stage1-cost-coverage.log).

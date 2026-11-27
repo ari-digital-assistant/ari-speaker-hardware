@@ -1013,7 +1013,7 @@
         (font
           (size 1.0 1.0))
         (hide yes)))
-    (property "Description" "SLVSFC9C table5-1; exactHotRod footprintTBD"
+    (property "Description" "SLVSFC9C table5-1; RPW footprint qualification pending"
       (at 0 0 0)
       (effects
         (font
@@ -1136,6 +1136,186 @@
             (font
               (size 1.0 1.0))))
         (number "10"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "TPS70933DBVR"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "TPS70933DBVR"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps709.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" "SBVS186H Table5-1 TPS709 DBV (not TPS709A/B); EN floating enabled per manufacturer"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "TPS70933DBVR_0_1"
+      (rectangle
+        (start -10.16 5.08)
+        (end 10.16 -5.08)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "TPS70933DBVR_1_1"
+      (pin power_in line
+        (at -15.24 2.54 0)
+        (length 5.08)
+        (name "IN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_in line
+        (at -15.24 0.0 0)
+        (length 5.08)
+        (name "GND"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin input line
+        (at -15.24 -2.54 0)
+        (length 5.08)
+        (name "EN"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin no_connect line
+        (at 15.24 2.54 180)
+        (length 5.08)
+        (name "NC"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "4"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin power_out line
+        (at 15.24 0.0 180)
+        (length 5.08)
+        (name "OUT"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "5"
+          (effects
+            (font
+              (size 1.0 1.0)))))))
+  (symbol "MMBT3904LT1G"
+    (pin_names
+      (offset 0.762))
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (property "Reference" "U"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Value" "MMBT3904LT1G"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Description" "MMBT3904LT1/D Rev15 September2026;1B2E3C"
+      (at 0 0 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (symbol "MMBT3904LT1G_0_1"
+      (rectangle
+        (start -10.16 3.81)
+        (end 10.16 -3.81)
+        (stroke
+          (width 0.254)
+          (type default))
+        (fill
+          (type background))))
+    (symbol "MMBT3904LT1G_1_1"
+      (pin input line
+        (at -15.24 1.27 0)
+        (length 5.08)
+        (name "B"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "1"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin passive line
+        (at -15.24 -1.27 0)
+        (length 5.08)
+        (name "E"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "2"
+          (effects
+            (font
+              (size 1.0 1.0)))))
+      (pin open_collector line
+        (at 15.24 1.27 180)
+        (length 5.08)
+        (name "C"
+          (effects
+            (font
+              (size 1.0 1.0))))
+        (number "3"
           (effects
             (font
               (size 1.0 1.0))))))))

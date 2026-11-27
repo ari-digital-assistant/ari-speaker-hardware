@@ -14,11 +14,13 @@
   "order_number": null,
   "attachments": [],
   "ticket_number": null,
-  "technical_reply_received": false,
+  "technical_reply_received": true,
   "notes": [
     "First click occurred while control was disabled; no submission confirmation then",
     "Retyping the reply address through UI keyboard events enabled the submit control",
     "A subsequent enabled-control click produced the observed success page",
     "Do not resubmit or claim technical questions are resolved without further evidence"
-  ]
+  ],
+  "reply_record": "references/correspondence/seeed-flex-reply-2026-11-27.txt",
+  "reply_evidence": "Creator pasted reply signed Kasun, Seeed Technical Support,27November2026; original headers and stated FPC drawing not available"
 }

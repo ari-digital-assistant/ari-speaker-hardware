@@ -85,10 +85,10 @@ class Sheet:
         self.text('STAGE 2 REVIEW DRAFT — NOT FOR ASSEMBLY / NO PCB ROUTING',12.7,20.32,1.15)
     def text(self,text,x,y,size=1):
         self.nodes.append(e('text',text,e('at',a(x),a(y),a(0)),fx(size,'left'),e('uuid',uid(self.name+text+str(x)+str(y)))))
-    def component(self,key,ref,value,x,y,nets,unit=1,mpn='',source='',status='review_draft',footprint=None):
+    def component(self,key,ref,value,x,y,nets,unit=1,mpn='',source='',status='review_draft',footprint=None,dnp=False,physical=True):
         self.keys.add(key);s=library[key];sid=uid(self.name+ref+str(unit));pins=symbol_pins(key,unit)
         nodes=e('symbol',e('lib_id',key),e('at',a(x),a(y),a(0)),e('unit',a(unit)),
-            e('exclude_from_sim',a('no')),e('in_bom',a('yes')),e('on_board',a('yes')),e('dnp',a('no')),e('uuid',sid))
+            e('exclude_from_sim',a('no')),e('in_bom',a('yes' if physical else 'no')),e('on_board',a('yes' if physical else 'no')),e('dnp',a('yes' if dnp else 'no')),e('uuid',sid))
         # Properties are placed outside symbol pin rows; per-sheet review catches collisions.
         coords=[list(map(float,child(p,'at')[1:3])) for p in pins]
         cx=x+(min(p[0] for p in coords)+max(p[0] for p in coords))/2 if coords else x
@@ -130,7 +130,7 @@ class Sheet:
                     fx(.85,'right' if la in (0,90) else 'left'),e('uuid',uid(sid+'label'+num)),
                     prop('Intersheetrefs','${INTERSHEET_REFS}',ex,ey)))
         self.nodes.append(nodes)
-        components.append(dict(sheet=self.name,reference=ref,unit=unit,mpn=mpn or (value if key.startswith(('Ari:','Analog_Switch:','74xGxx:','Power_','Amplifier_','Interface_')) and 'Functional' not in key else 'TBD'),value=value,lib_id=key,status=status,source=source or defaults.get('Datasheet',''),footprint=footprint if footprint is not None else defaults.get('Footprint','')))
+        components.append(dict(sheet=self.name,reference=ref,unit=unit,mpn=mpn or (value if key.startswith(('Ari:','Analog_Switch:','74xGxx:','Power_','Amplifier_','Interface_')) and 'Functional' not in key else 'TBD'),value=value,lib_id=key,status=status,dnp=dnp,physical=physical,source=source or defaults.get('Datasheet',''),footprint=footprint if footprint is not None else defaults.get('Footprint','')))
     def passive(self,kind,ref,value,x,y,n1,n2,status='value_candidate; exact_MPN_TBD'):
         self.component(load_symbol('Device',kind),ref,value,x,y,{'1':n1,'2':n2},status=status)
     def resistor(self,ref,value,x,y,n1,n2):self.passive('R',ref,value,x,y,n1,n2)
@@ -141,8 +141,8 @@ class Sheet:
         self.component(key,ref,name,x,y,{str(i+1):v for i,v in enumerate(nets)},source=source,status=status,footprint='')
     def save(self):
         r=e('kicad_sch',e('version',a(20250114)),e('generator',a('eeschema')),e('generator_version','10.0'),
-            e('uuid',self.id),e('paper','A3'),e('title_block',e('title',self.name+' — Ari Speaker'),e('date','2026-11-26'),
-              e('rev','0.2.0-draft'),e('company','Ari Speaker — engineering prototype'),e('comment',a(1),'Review draft; unresolved items remain explicit')),
+            e('uuid',self.id),e('paper','A3'),e('title_block',e('title',self.name+' — Ari Speaker'),e('date','2026-11-27'),
+              e('rev','0.2.2-draft'),e('company','Ari Speaker — engineering prototype'),e('comment',a(1),'Review draft; unresolved items remain explicit')),
             e('lib_symbols',*[copy.deepcopy(library[k]) for k in sorted(self.keys)]),*self.nodes,
             e('sheet_instances',e('path','/'+ROOT_ID+'/'+self.id,e('page',str(self.number)))))
         (OUT/(self.name+'.kicad_sch')).write_text(dumps(r)+'\n')
@@ -240,7 +240,7 @@ def build():
     s.cap('C404','100nF',340.36,149.86,'AMP_3V3_AUX')
     s.cap('C405','100nF',259.08,157.48,'CM_3V3')
     s.header('J401','FLEX I2S LOGICAL PORT / no physical mapping',312.42,205.74,['I2S_BCLK_HOST','I2S_LRCLK_HOST','I2S_TX_HOST','I2S_RX_HOST','GND'],5,status='LOGICAL_INTERFACE_ONLY; DO_NOT_WIRE_TO_FLEX_UNTIL_PAD_CLOCK_MAP_VERIFIED')
-    s.text('All sources/EQ/volume/limiting BEFORE common-reference fork.\nJ401 is a logical review boundary, NOT a Flex pad/FPC assignment.\nMCLK arrangement and Flex-domain backfeed isolation remainHOLD.\nUSB/headphone-to-analogue-amplifier alternative is NOT connected toTAS5805M.',12.7,251.46)
+    s.text('All sources/EQ/volume/limiting BEFORE common-reference fork.\nJ401 is a logical review boundary, NOT a Flex pad/FPC assignment.\nSeeed27Nov: host BCLK/LRCLK;32-bit slots. MCLK/framing/routing remainHOLD.\nUSB/headphone-to-analogue-amplifier alternative is NOT connected toTAS5805M.',12.7,251.46)
     sheets.append(s)
     amp=load_symbol('Amplifier_Audio','TAS5805MPWP')
     s=Sheet('05_Digital_Amplifier','Mono PBTL amplifier — exact TI Figure8-9 pre-filter topology',6)
@@ -317,7 +317,9 @@ def build():
     s.component(sense,'U804','SN74LVC1G17DBVT',259.08,231.14,{'1':None,'2':'PRIV_SENSE_RAW','3':'GND','4':'PRIV_STATUS_BUFFERED','5':'CM_3V3'})
     s.cap('C804','100nF',231.14,175.26,'CM_3V3')
     s.resistor('R804','1k contention limit',228.6,254,'PRIV_STATUS_BUFFERED','PRIVACY_STATUS_HOST')
-    s.text('Semantic4PDT switch: all poles mechanically linked; no software writes toISOLATE or redLED.\nMIC_VDD_CORE is the actual microphone supply, NOT an extra tied regulator output.\nGrounds stay connected; all11non-ground signals isolate. Neither FPC footprint is selected.\nNo privacy guarantee until rail/backfeed/raw-channel/reconnect testing and review.',12.7,269.24,.85)
+    for ref,net,x,y in [('TP801','MIC_VDD_CORE',25.4,170.18),('TP802','MIC_VDD_ARRAY',76.2,170.18),('TP803','PRIVACY_ISOLATE',76.2,218.44)]:
+        s.component(load_symbol('Connector','TestPoint'),ref,net,x,y,{'1':net},status='privacy_validation_testpoint;footprint_TBD',footprint='')
+    s.text('Semantic4PDT switch: all poles mechanically linked; no software writes toISOLATE or redLED.\nSeeed27Nov: MIC_VDD_CORE=system VDDIO3.3V; do NOT tie extra regulator output.\nGPIO1/2 reserved/unused perSeeed; still isolate all11signals. FPC drawing not yet supplied.\nNo privacy guarantee until rail/backfeed/raw-channel/reconnect testing and review.',12.7,269.24,.85)
     sheets.append(s)
     s=Sheet('09_Privacy_Power','Privacy hardware supply independent of Linux peripheral switching',10)
     for i,vin in enumerate(['5V_SYS','FLEX_5V_PORT']):
@@ -326,36 +328,19 @@ def build():
     for i,net in enumerate(['5V_SYS','FLEX_5V_PORT','5V_PRIVACY_HW','PRIV_3V3_HW']):s.cap('C90'+str(i+1),'2.2uF /10V effective>=1uF',45.72+i*81.28,144.78,net)
     s.text('Privacy supply ORs main5V with module/service-side5V through reverse-blocking devices.\nNo Linux-controlled enable in this redLED/isolation supply.\nCore service power must not backfeed carrier throughU302 or any signal.\nVerify actual module5V/JST/USB power paths; no duplicate external5V sources tied directly.\nReverse-current leakage, signal-voltage bounds, ramps and switch failures require bench validation.',12.7,218.44)
     sheets.append(s)
-    # Power-input worksheet: exact controller/eFuse pins, unresolved gating remains OPEN.
-    s=Sheet('10_USB_C_Power','USB-C PD negotiation / protection — power-path gating deliberately unresolved',11)
-    pd=load_symbol('Interface_USB','STUSB4500QTR')
-    pdnets={'1':'PD_CC1','2':'PD_CC1','3':None,'4':'PD_CC2','5':'PD_CC2','6':'PD_RESET','7':'PD_CFG_SCL','8':'PD_CFG_SDA','9':'PD_DISCH','10':'GND','11':'PD_ATTACH_N','12':'GND','13':'GND','14':'PD_OK3_N','15':None,'16':'PD_VBUS_EN_N','17':None,'18':'USB_C_VBUS_RAW','19':'PD_ALERT_N','20':None,'21':'PD_VREG1V2','22':'GND','23':'PD_VREG2V7','24':'USB_C_VBUS_RAW','25':'GND'}
-    s.component(pd,'U1001','STUSB4500QTR',88.9,101.6,pdnets,status='DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD')
-    s.resistor('R1001','100k RESET low',40.64,175.26,'PD_RESET','GND')
-    s.cap('C1001','1uF /10V',88.9,175.26,'PD_VREG1V2');s.cap('C1002','1uF /10V',132.08,175.26,'PD_VREG2V7')
-    s.cap('C1003','1uF /35V raw',40.64,228.6,'USB_C_VBUS_RAW')
-    s.header('J1001','PD connector LOGICAL boundary',190.5,76.2,['USB_C_VBUS_RAW','GND','PD_CC1','PD_CC2'],4,status='LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED')
-    ef=custom('TPS259470ARPWR',[(1,'EN_UVLO','input'),(2,'OVLO','input'),(3,'AUXOFF','open_collector'),(4,'FAULT','open_collector'),(5,'IN','power_in'),(6,'OUT','power_out'),(7,'DVDT','passive'),(8,'GND','power_in'),(9,'ILM','passive'),(10,'ITIMER','passive')],
-        'https://www.ti.com/lit/ds/symlink/tps25947.pdf',description='SLVSFC9C table5-1; exactHotRod footprintTBD')
-    s.component(ef,'U1002','TPS259470ARPWR',302.26,101.6,{'1':'EFUSE_EN_HOLD','2':'EFUSE_OVLO','3':None,'4':'EFUSE_FAULT','5':'PD_GATED_VBUS_PENDING','6':'HV_PROTECTED','7':'EFUSE_DVDT','8':'GND','9':'EFUSE_ILM','10':None},status='pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL')
-    s.resistor('R1002','100k HOLD_OFF',259.08,175.26,'EFUSE_EN_HOLD','GND')
-    s.resistor('R1003','TBD_ILIM_NOT_OLD4.02k',302.26,175.26,'EFUSE_ILM','GND')
-    s.resistor('R1004','TBD_OVP_TOP',350.52,175.26,'PD_GATED_VBUS_PENDING','EFUSE_OVLO')
-    s.resistor('R1005','TBD_OVP_BOTTOM',350.52,228.6,'EFUSE_OVLO','GND')
-    s.cap('C1004','TBD_INRUSH_SOA',302.26,228.6,'EFUSE_DVDT')
-    s.text('HOLD: no rawVBUS-to-load gate is drawn until topology/ratings are verified.\nPD_GATED_VBUS_PENDING is NOT shorted toRAW. EN is held low, not assumed valid.\nPOWER_OK3 can remain asserted on detach; it is not a safe lone enable.\nDefineNVM20V/current, valid-contract+attachment gating, TVS/ESD/fuse and source limits.\nThis deliberately incomplete power-input worksheet MUST NOT be built.',12.7,269.24,.95)
-    sheets.append(s)
+    from stage2_usb_power import draw_usb_power
+    sheets.extend(draw_usb_power(Sheet,custom,load_symbol))
     # Root hierarchy; no reference PCB copied or represented as an Ari layout.
     root=e('kicad_sch',e('version',a(20250114)),e('generator',a('eeschema')),e('generator_version','10.0'),e('uuid',ROOT_ID),e('paper','A3'),
-        e('title_block',e('title','Ari Speaker — Stage2 hierarchical review draft'),e('date','2026-11-26'),e('rev','0.2.0-draft'),
+        e('title_block',e('title','Ari Speaker — Stage2 hierarchical review draft'),e('date','2026-11-27'),e('rev','0.2.2-draft'),
         e('company','Ari Speaker'),e('comment',a(1),'Not for manufacture; incomplete items visible on sheets')),e('lib_symbols'))
     for i,s in enumerate(sheets):
-        x=20.32+(i%3)*129.54;y=50.8+(i//3)*58.42
-        root.append(e('sheet',e('at',a(x),a(y)),e('size',a(114.3),a(35.56)),e('fields_autoplaced',a('yes')),
+        x=20.32+(i%4)*96.52;y=50.8+(i//4)*63.5
+        root.append(e('sheet',e('at',a(x),a(y)),e('size',a(88.9),a(35.56)),e('fields_autoplaced',a('yes')),
             e('stroke',e('width',a(.254)),e('type',a('default'))),e('fill',e('color',a(0),a(0),a(0),a(0))),e('uuid',s.id),
-            prop('Sheetname',s.name,x+57.15,y-2.54,False),prop('Sheetfile',s.name+'.kicad_sch',x+57.15,y+38.1,False),
+            prop('Sheetname',s.name,x+44.45,y-2.54,False),prop('Sheetfile',s.name+'.kicad_sch',x+44.45,y+38.1,False),
             e('instances',e('project',PROJECT,e('path','/'+ROOT_ID,e('page',str(s.number)))))))
-        root.append(e('text',s.name.replace('_',' '),e('at',a(x+8),a(y+15),a(0)),fx(1.4,'left'),e('uuid',uid('root-title-'+s.name))))
+        root.append(e('text',s.name.replace('_',' '),e('at',a(x+8),a(y+15),a(0)),fx(1.15,'left'),e('uuid',uid('root-title-'+s.name))))
         s.save()
     root.append(e('text','REAL EDITABLE DRAFT — known pins connected; unresolved choices explicitlyHOLD/TBD.\nOfficial CM5IO-derived module symbol; other circuits are Ari draft work.\nSee reports/stage2 and documentation/stage2; no manufacturing package or physical validation.',e('at',a(20.32),a(20.32),a(0)),fx(1.1,'left'),e('uuid',uid('root-notes'))))
     root.append(e('sheet_instances',e('path','/',e('page','1'))))

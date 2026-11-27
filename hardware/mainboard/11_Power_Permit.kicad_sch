@@ -1,0 +1,1626 @@
+(kicad_sch
+  (version 20250114)
+  (generator eeschema)
+  (generator_version "10.0")
+  (uuid "9f073bd6-a540-595b-a816-e964db231611")
+  (paper "A3")
+  (title_block
+    (title "11_Power_Permit — Ari Speaker")
+    (date "2026-11-27")
+    (rev "0.2.2-draft")
+    (company "Ari Speaker — engineering prototype")
+    (comment 1 "Review draft; unresolved items remain explicit"))
+  (lib_symbols
+    (symbol "Ari:MMBT3904LT1G"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Value" "MMBT3904LT1G"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Description" "MMBT3904LT1/D Rev15 September2026;1B2E3C"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (symbol "MMBT3904LT1G_0_1"
+        (rectangle
+          (start -10.16 3.81)
+          (end 10.16 -3.81)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "MMBT3904LT1G_1_1"
+        (pin input line
+          (at -15.24 1.27 0)
+          (length 5.08)
+          (name "B"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin passive line
+          (at -15.24 -1.27 0)
+          (length 5.08)
+          (name "E"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "2"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin open_collector line
+          (at 15.24 1.27 180)
+          (length 5.08)
+          (name "C"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "3"
+            (effects
+              (font
+                (size 1.0 1.0)))))))
+    (symbol "Ari:TPS70933DBVR"
+      (pin_names
+        (offset 0.762))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (property "Reference" "U"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Value" "TPS70933DBVR"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps709.pdf"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (property "Description" "SBVS186H Table5-1 TPS709 DBV (not TPS709A/B); EN floating enabled per manufacturer"
+        (at 0 0 0)
+        (effects
+          (font
+            (size 1.0 1.0))
+          (hide yes)))
+      (symbol "TPS70933DBVR_0_1"
+        (rectangle
+          (start -10.16 5.08)
+          (end 10.16 -5.08)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type background))))
+      (symbol "TPS70933DBVR_1_1"
+        (pin power_in line
+          (at -15.24 2.54 0)
+          (length 5.08)
+          (name "IN"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "1"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin power_in line
+          (at -15.24 0.0 0)
+          (length 5.08)
+          (name "GND"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "2"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin input line
+          (at -15.24 -2.54 0)
+          (length 5.08)
+          (name "EN"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "3"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin no_connect line
+          (at 15.24 2.54 180)
+          (length 5.08)
+          (name "NC"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "4"
+            (effects
+              (font
+                (size 1.0 1.0)))))
+        (pin power_out line
+          (at 15.24 0.0 180)
+          (length 5.08)
+          (name "OUT"
+            (effects
+              (font
+                (size 1.0 1.0))))
+          (number "5"
+            (effects
+              (font
+                (size 1.0 1.0)))))))
+    (symbol "Device:C"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0.254))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "C"
+        (at 0.635 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Value" "C"
+        (at 0.635 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))
+          (justify left)))
+      (property "Footprint" ""
+        (at 0.9652 -3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Unpolarized capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "cap capacitor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "C_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "C_0_1"
+        (polyline
+          (pts
+            (xy -2.032 0.762)
+            (xy 2.032 0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy -2.032 -0.762)
+            (xy 2.032 -0.762))
+          (stroke
+            (width 0.508)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "C_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 2.794)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:D_Schottky"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 1.016)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "D"
+        (at 0 2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "D_Schottky"
+        (at 0 -2.54 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Schottky diode"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "diode Schottky"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "TO-???* *_Diode_* *SingleDiode* D_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "D_Schottky_0_1"
+        (polyline
+          (pts
+            (xy -1.905 0.635)
+            (xy -1.905 1.27)
+            (xy -1.27 1.27)
+            (xy -1.27 -1.27)
+            (xy -0.635 -1.27)
+            (xy -0.635 -0.635))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 1.27)
+            (xy 1.27 -1.27)
+            (xy -1.27 0)
+            (xy 1.27 1.27))
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none)))
+        (polyline
+          (pts
+            (xy 1.27 0)
+            (xy -1.27 0))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "D_Schottky_1_1"
+        (pin passive line
+          (at -3.81 0 0)
+          (length 2.54)
+          (name "K"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 3.81 0 180)
+          (length 2.54)
+          (name "A"
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "Device:R"
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "R"
+        (at 2.032 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "R"
+        (at 0 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at -1.778 0 90)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "R res resistor"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_fp_filters" "R_*"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "R_0_1"
+        (rectangle
+          (start -1.016 -2.54)
+          (end 1.016 2.54)
+          (stroke
+            (width 0.254)
+            (type default))
+          (fill
+            (type none))))
+      (symbol "R_1_1"
+        (pin passive line
+          (at 0 3.81 270)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27)))))
+        (pin passive line
+          (at 0 -3.81 90)
+          (length 1.27)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "2"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (embedded_fonts no))
+    (symbol "power:PWR_FLAG"
+      (power global)
+      (pin_numbers
+        (hide yes))
+      (pin_names
+        (offset 0)
+        (hide yes))
+      (exclude_from_sim no)
+      (in_bom yes)
+      (on_board yes)
+      (in_pos_files yes)
+      (duplicate_pin_numbers_are_jumpers no)
+      (property "Reference" "#FLG"
+        (at 0 1.905 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Value" "PWR_FLAG"
+        (at 0 3.81 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Footprint" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Datasheet" ""
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "Description" "Special symbol for telling ERC where power comes from"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (property "ki_keywords" "flag power"
+        (at 0 0 0)
+        (show_name no)
+        (do_not_autoplace no)
+        (hide yes)
+        (effects
+          (font
+            (size 1.27 1.27))))
+      (symbol "PWR_FLAG_0_0"
+        (pin power_out line
+          (at 0 0 90)
+          (length 0)
+          (name ""
+            (effects
+              (font
+                (size 1.27 1.27))))
+          (number "1"
+            (effects
+              (font
+                (size 1.27 1.27))))))
+      (symbol "PWR_FLAG_0_1"
+        (polyline
+          (pts
+            (xy 0 0)
+            (xy 0 1.27)
+            (xy -1.016 1.905)
+            (xy 0 2.54)
+            (xy 1.016 1.905)
+            (xy 0 1.27))
+          (stroke
+            (width 0)
+            (type default))
+          (fill
+            (type none))))
+      (embedded_fonts no)))
+  (text "Hardware power permission, service3V3 and converter startup ordering"
+    (at 15.24 15.24 0)
+    (effects
+      (font
+        (size 1.6 1.6))
+      (justify left))
+    (uuid "95261544-8873-5c7b-b98a-7d24064e3d43"))
+  (text "STAGE 2 REVIEW DRAFT — NOT FOR ASSEMBLY / NO PCB ROUTING"
+    (at 12.7 20.32 0)
+    (effects
+      (font
+        (size 1.15 1.15))
+      (justify left))
+    (uuid "ce331f4a-fb1f-5a8a-b422-d12644a01f4e"))
+  (wire
+    (pts
+      (xy 60.96 78.74)
+      (xy 55.88 78.74))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "521c7cbe-7246-5057-b906-c24176a80689"))
+  (global_label "USB_C_VBUS_RAW"
+    (shape bidirectional)
+    (at 55.88 78.74 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "70d67070-d7e5-51b5-a038-d6891a50577c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 55.88 78.74 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 60.96 81.28)
+      (xy 55.88 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "7fc026fe-a90f-5d9e-b762-865ab3d8bf72"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 55.88 81.28 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "77102283-52b6-5ce4-990f-1a0786da256c")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 55.88 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (no_connect
+    (at 60.96 83.82)
+    (uuid "022b459f-37d9-5892-ae29-6cbb1561972a"))
+  (no_connect
+    (at 91.44 78.74)
+    (uuid "b1d44994-0536-56f1-9a34-cb3a8167b55b"))
+  (wire
+    (pts
+      (xy 91.44 81.28)
+      (xy 96.52 81.28))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "5199cd94-bdfd-5a33-8205-2026f8e19cb6"))
+  (global_label "PD_3V3"
+    (shape bidirectional)
+    (at 96.52 81.28 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "2fe91dfe-f8da-5ba8-995f-9d909675ae4a")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 96.52 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Ari:TPS70933DBVR")
+    (at 76.2 81.28 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c7200787-4614-57eb-9742-79a6b99a9d86")
+    (property "Reference" "U1101"
+      (at 76.2 63.49999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "TPS70933DBVR"
+      (at 76.2 67.30999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23-5"
+      (at 76.2 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.ti.com/lit/ds/symlink/tps709.pdf"
+      (at 76.2 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TPS70933DBVR"
+      (at 76.2 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "SBVS186H_TPS709_DBV_pin_checked; no20V_on_EN; thermal/capacitance_review"
+      (at 76.2 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "U1101")
+          (unit 1))))
+    (pin "1"
+      (uuid "1a13a23a-c2ed-587a-afa6-18cbdd6d1bca"))
+    (pin "2"
+      (uuid "55bd44d4-7560-5f50-aab5-18dbc3385685"))
+    (pin "3"
+      (uuid "f6ae81fb-92eb-53e3-b655-c661da87a717"))
+    (pin "4"
+      (uuid "84da2548-2a6e-5657-b384-eef81c80e8be"))
+    (pin "5"
+      (uuid "c3f88ce5-d827-5863-a91c-4933efaedb13")))
+  (wire
+    (pts
+      (xy 35.56 140.97)
+      (xy 35.56 135.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9485f584-986c-5c59-bcbe-e7be7bdad83d"))
+  (global_label "USB_C_VBUS_RAW"
+    (shape bidirectional)
+    (at 35.56 135.89 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "961611a7-9aed-5b39-a0d5-7517ca72547b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 135.89 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 35.56 148.59)
+      (xy 35.56 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "33f7cfab-e1bd-58d1-8977-4a7f62eb36c1"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 35.56 153.67 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "41ffc517-a9ba-5911-b3e2-0d66a0e77300")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 35.56 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C")
+    (at 35.56 144.78 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "3e3c4654-3421-5b0f-891b-32c46f3a8908")
+    (property "Reference" "C1101"
+      (at 35.56 125.72999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "2.2uF /35V candidate"
+      (at 35.56 129.54 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 35.56 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 35.56 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 35.56 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 35.56 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "C1101")
+          (unit 1))))
+    (pin "1"
+      (uuid "2485a00d-3378-524a-a0d1-5537abf6fcd4"))
+    (pin "2"
+      (uuid "21df6c19-89a6-5c0c-b647-6e1261d6e10b")))
+  (wire
+    (pts
+      (xy 96.52 140.97)
+      (xy 96.52 135.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "88d335da-d31a-5059-9431-052bf43f2247"))
+  (global_label "PD_3V3"
+    (shape bidirectional)
+    (at 96.52 135.89 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "499ace9d-bbc6-5ac5-85ae-8652f7fb9aba")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 96.52 135.89 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 96.52 148.59)
+      (xy 96.52 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ea13e88a-6c2d-5955-9af2-e48e11bb6fa3"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 96.52 153.67 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "ad33def2-257b-5542-9bcf-5e95fe35d264")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 96.52 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:C")
+    (at 96.52 144.78 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "f1ff9098-cb58-5f54-a6a0-dfc049cc6fff")
+    (property "Reference" "C1102"
+      (at 96.52 125.72999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "4.7uF /10V; effective>=2.2uF"
+      (at 96.52 129.54 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 96.52 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 96.52 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 96.52 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 96.52 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "C1102")
+          (unit 1))))
+    (pin "1"
+      (uuid "1a15707e-80b1-50b9-97f7-927d600630bb"))
+    (pin "2"
+      (uuid "bf2dd27a-4cb2-54f1-9b1c-1156d49b2933")))
+  (wire
+    (pts
+      (xy 276.86 80.01)
+      (xy 271.78 80.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "1f549b48-b23f-5e3b-8f02-540efb931f67"))
+  (global_label "PERMIT_BASE"
+    (shape bidirectional)
+    (at 271.78 80.01 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "ce093d7a-034b-5643-9295-e14ce1cbc921")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 271.78 80.01 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 276.86 82.55)
+      (xy 271.78 82.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "2349d1a6-16cc-5532-b748-008dd56dbab6"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 271.78 82.55 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "e1e31a7f-1eea-5b5e-9abe-5b7cc1464f3b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 271.78 82.55 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 307.34 80.01)
+      (xy 312.42 80.01))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b021ddba-12aa-5294-bd4a-006832a1a3cc"))
+  (global_label "EFUSE_EN_UVLO"
+    (shape bidirectional)
+    (at 312.42 80.01 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "a7b8b894-0631-525e-b4ec-631fac445d31")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 312.42 80.01 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Ari:MMBT3904LT1G")
+    (at 292.1 81.28 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "521a5de7-4caa-59dc-8f6f-2066cfdf8483")
+    (property "Reference" "Q1101"
+      (at 292.1 64.77 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "MMBT3904LT1G"
+      (at 292.1 68.58 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+      (at 292.1 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf"
+      (at 292.1 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "MMBT3904LT1G"
+      (at 292.1 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "manufacturer_pin_checked; inhibition_bias_and_dynamic_qualification"
+      (at 292.1 81.28 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "Q1101")
+          (unit 1))))
+    (pin "1"
+      (uuid "5fc4b72e-5d9a-5841-aaab-8d73d441060b"))
+    (pin "2"
+      (uuid "eecdf4f5-0c70-5052-b22d-e3c22418566e"))
+    (pin "3"
+      (uuid "3b16d304-12d5-5940-bbba-1547d30b7952")))
+  (wire
+    (pts
+      (xy 180.34 69.85)
+      (xy 180.34 64.77))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "027e4945-c2af-55af-9a35-0985875bf5a9"))
+  (global_label "PD_VBUS_EN_N"
+    (shape bidirectional)
+    (at 180.34 64.77 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "60140dde-2cf7-5a93-979c-c51882c2a7ad")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 180.34 64.77 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 180.34 77.47)
+      (xy 180.34 82.55))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "0d24a73a-88aa-5758-a0c0-9cd0b15e0df7"))
+  (global_label "PD_PERMIT_N"
+    (shape bidirectional)
+    (at 180.34 82.55 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "43182610-b2e0-50da-be97-24e929190f23")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 180.34 82.55 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 180.34 73.66 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp yes)
+    (uuid "585ea086-f65c-514a-ad64-1b112372826f")
+    (property "Reference" "R1101"
+      (at 180.34 54.61 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "0R RUN link / DNP"
+      (at 180.34 58.419999999999995 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 180.34 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 180.34 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 180.34 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "NOT_FITTED; populate_only_after_NVM_readback_and_source_qualification"
+      (at 180.34 73.66 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "R1101")
+          (unit 1))))
+    (pin "1"
+      (uuid "bc82cca4-df02-529d-9b5f-2a575038284e"))
+    (pin "2"
+      (uuid "2fe1f48a-ac35-5b97-921a-9fd76bfe4f9e")))
+  (wire
+    (pts
+      (xy 180.34 140.97)
+      (xy 180.34 135.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "3f198f50-3fcf-5daf-8193-5b0ff872f4a6"))
+  (global_label "USB_C_VBUS_RAW"
+    (shape bidirectional)
+    (at 180.34 135.89 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "a06ae2fa-3f98-536b-9e49-027acb82d202")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 180.34 135.89 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 180.34 148.59)
+      (xy 180.34 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "9b1fe184-b8ae-551b-a9c4-be1c9f0bc51e"))
+  (global_label "PD_PERMIT_N"
+    (shape bidirectional)
+    (at 180.34 153.67 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "a9d03b61-0d91-5b21-b02c-2624e131e42e")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 180.34 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 180.34 144.78 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "e011dd8d-0bbb-5511-a16f-170225f59e75")
+    (property "Reference" "R1102"
+      (at 180.34 125.72999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "100k /1%"
+      (at 180.34 129.54 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 180.34 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 180.34 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 180.34 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 180.34 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "R1102")
+          (unit 1))))
+    (pin "1"
+      (uuid "3f41bde5-0cff-5b8a-8648-ce64e2ef489f"))
+    (pin "2"
+      (uuid "1c6d4f64-5749-5388-9b38-c31666e20703")))
+  (wire
+    (pts
+      (xy 236.22 140.97)
+      (xy 236.22 135.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "f5f5a2b9-822b-5244-8b0b-4a3fed5efdd8"))
+  (global_label "PD_PERMIT_N"
+    (shape bidirectional)
+    (at 236.22 135.89 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "455f4930-ae0c-5e8c-8044-484b35d9fafa")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 236.22 135.89 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 236.22 148.59)
+      (xy 236.22 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "927ea6fd-6ba0-5d2e-8c1c-fa13a3fdc912"))
+  (global_label "PERMIT_BASE"
+    (shape bidirectional)
+    (at 236.22 153.67 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "2516c9d0-8976-563e-bbcf-4cdf9bf04bc6")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 236.22 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 236.22 144.78 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "c283a53b-f0af-5e72-936d-3c162a00f3fe")
+    (property "Reference" "R1103"
+      (at 236.22 125.72999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k /1%"
+      (at 236.22 129.54 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 236.22 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 236.22 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 236.22 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 236.22 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "R1103")
+          (unit 1))))
+    (pin "1"
+      (uuid "d3f6cdf3-ab30-512c-bbc0-11aec1b8c15c"))
+    (pin "2"
+      (uuid "73c3bec4-40f1-5565-abb5-0809599be198")))
+  (wire
+    (pts
+      (xy 292.1 140.97)
+      (xy 292.1 135.89))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "719467a6-2af6-594b-9679-dab9626b33a0"))
+  (global_label "PERMIT_BASE"
+    (shape bidirectional)
+    (at 292.1 135.89 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "9415a82c-fdb7-5d76-8be9-a7cd87d0447b")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 292.1 135.89 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 292.1 148.59)
+      (xy 292.1 153.67))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "b626e8f6-b05c-5955-a82e-edb15c3ec421"))
+  (global_label "GND"
+    (shape bidirectional)
+    (at 292.1 153.67 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "7d67e53e-124f-55c6-a79d-07e8a4024c75")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 292.1 153.67 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:R")
+    (at 292.1 144.78 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "42783a19-577d-53e3-8264-c517921a5275")
+    (property "Reference" "R1104"
+      (at 292.1 125.72999999999999 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "10k /1%"
+      (at 292.1 129.54 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 292.1 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 292.1 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 292.1 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "value_candidate; exact_MPN_TBD"
+      (at 292.1 144.78 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "R1104")
+          (unit 1))))
+    (pin "1"
+      (uuid "cc898945-0b0c-550f-8f36-930d798e3586"))
+    (pin "2"
+      (uuid "fe7758d8-3f8d-5377-95e6-e5426ea5639a")))
+  (wire
+    (pts
+      (xy 176.53 220.98)
+      (xy 171.45 220.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "eb74a8d6-c20e-5a1f-aa95-f61b5b195a16"))
+  (global_label "EFUSE_AUXOFF"
+    (shape bidirectional)
+    (at 171.45 220.98 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "5dba3ce4-ccb4-5a43-89c2-23eb56bc4b0f")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 171.45 220.98 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (wire
+    (pts
+      (xy 184.15 220.98)
+      (xy 189.23 220.98))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "ffb2f65f-b2f5-53b9-8adf-df2c92ba0861"))
+  (global_label "BUCK_EN"
+    (shape bidirectional)
+    (at 189.23 220.98 180)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify left))
+    (uuid "00b9051a-bfe1-5da1-9d70-c099e82f59a5")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 189.23 220.98 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "Device:D_Schottky")
+    (at 180.34 220.98 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom yes)
+    (on_board yes)
+    (dnp no)
+    (uuid "68016f30-b45e-52ae-9b3e-e8500d2ab5c2")
+    (property "Reference" "D1101"
+      (at 180.34 205.73999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "BAT54H / order suffix TBD"
+      (at 180.34 209.54999999999998 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" "Diode_SMD:D_SOD-123F"
+      (at 180.34 220.98 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" "https://assets.nexperia.com/documents/data-sheet/BAT54H.pdf"
+      (at 180.34 220.98 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "BAT54H"
+      (at 180.34 220.98 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "Nexperia_v4_08Oct2024_web_pin1K2A_checked; clamp_vs_temperature_HOLD"
+      (at 180.34 220.98 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "D1101")
+          (unit 1))))
+    (pin "1"
+      (uuid "81230cef-95e1-5ae2-8a52-69067aeb2e13"))
+    (pin "2"
+      (uuid "97a8120f-a657-536f-ac94-2f563b57aa4d")))
+  (wire
+    (pts
+      (xy 302.26 218.44)
+      (xy 302.26 223.52))
+    (stroke
+      (width 0)
+      (type default))
+    (uuid "793674db-179c-5167-9141-157b0c3c6361"))
+  (global_label "5V_SYS"
+    (shape bidirectional)
+    (at 302.26 223.52 0)
+    (effects
+      (font
+        (size 0.85 0.85))
+      (justify right))
+    (uuid "e3ff95d6-7bd1-5680-b13c-056345f61ada")
+    (property "Intersheetrefs" "${INTERSHEET_REFS}"
+      (at 302.26 223.52 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes))))
+  (symbol
+    (lib_id "power:PWR_FLAG")
+    (at 302.26 218.44 0)
+    (unit 1)
+    (exclude_from_sim no)
+    (in_bom no)
+    (on_board no)
+    (dnp no)
+    (uuid "fad7a613-0c7c-5b55-9fd4-71130cc619a9")
+    (property "Reference" "#FLG1101"
+      (at 302.26 203.2 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Value" "PWR_FLAG"
+      (at 302.26 207.01 0)
+      (effects
+        (font
+          (size 1.0 1.0))))
+    (property "Footprint" ""
+      (at 302.26 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Datasheet" ""
+      (at 302.26 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "MPN" "TBD"
+      (at 302.26 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (property "Design_Status" "5V_source_after_passive_L201; source_topology_not_validation"
+      (at 302.26 218.44 0)
+      (effects
+        (font
+          (size 1.0 1.0))
+        (hide yes)))
+    (instances
+      (project "Ari-Speaker"
+        (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+          (reference "#FLG1101")
+          (unit 1))))
+    (pin "1"
+      (uuid "11633671-a1f2-5cff-97ed-35fe568cd9f2")))
+  (text "R1101 is DNP: Q1101 clamps eFuse EN regardless of controller defaults.\nAfter verified NVM only: fit link; PD output low -> Q off; Hi-Z/reset/detach -> Q on.\nEN divider independently blocks default5V/9V/15V. OVLO remains a separate protection input.\nD1101 clamps buck EN while AUXOFF low; CM5 starts after eFuse ramp, not during it.\nHOLD: bias/leakage/temperature/fault/ramp tests; a failed clamp is not single-fault safe."
+    (at 12.7 264.16 0)
+    (effects
+      (font
+        (size 0.95 0.95))
+      (justify left))
+    (uuid "8fe1764c-868f-5127-a183-ee5398d0394b"))
+  (sheet_instances
+    (path "/8e52c895-7383-53ec-8a40-7358efae0d7d/9f073bd6-a540-595b-a816-e964db231611"
+      (page "12"))))

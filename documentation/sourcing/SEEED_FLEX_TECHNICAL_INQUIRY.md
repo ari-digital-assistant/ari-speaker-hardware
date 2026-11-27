@@ -19,3 +19,7 @@ Please could you provide or point me to the following manufacturer information f
 We are not asking for bare-XMOS firmware or a custom processor implementation, and will not finalize carrier wiring from assumed pin assignments. Links to existing revision-specific drawings and integration guidance would be ideal.
 
 Thank you.
+
+## Reply supplied27November2026
+
+The creator pasted a reply signed Kasun, Seeed Technical Support. See the [reply review](SEEED_REPLY_REVIEW_2026-11-27.md) and preserved text for confirmed details, conditional clock/framing statements and the FPC attachment still to obtain. No follow-up was sent.

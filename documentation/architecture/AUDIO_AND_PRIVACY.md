@@ -37,7 +37,7 @@ This avoids two independent sound-card clocks and their drift. A duplicate PipeW
 | AEC-05: all sources | Host mix explicitly includes music, assistant, Bluetooth and alerts | Software bypass routes, independent volume controls and multi-room buffer changes must be prevented/tested |
 | AEC-06: return from privacy | Core remains powered | Determine whether clock/data isolation or microphone supply cycling needs algorithm reset/reinitialization; prohibit stale buffered speech being exposed as fresh after unmute |
 
-The full module-to-carrier signal path is **not yet verified**. There is no pin-reviewed netlist or prototype measurement. These are concrete feasibility gates; creator approval of the concept does not close them.
+The full module-to-carrier signal path is **not yet verified**. A draft netlist now exists, but its physical Flex pad/clock/framing boundary remains unqualified and no prototype measurement exists. These are concrete feasibility gates; creator approval of the concept does not close them.
 
 ## Why the original circular board is not accepted as-is
 
@@ -62,7 +62,7 @@ Flex manufacturer sources: [Wiki](https://wiki.seeedstudio.com/respeaker_flex_in
 
 ## Proposed Flex privacy interposer
 
-Seeed's published 24-contact FPC table identifies two MIC_VDD contacts (1/2), clock (4), eight potential data contacts (6/8/10/12/14/16/18/20), two GPIO contacts (22/23) and ground contacts. This is **research transcription only**, not a verified footprint or wiring order. Contact orientation, cable side, PCB revision, populated microphones and both connector schematics must be confirmed before a symbol is made. Isolate even unused data/GPIO contacts rather than silently passing them through.
+Seeed's published 24-contact FPC table identifies two MIC_VDD contacts (1/2), clock (4), eight potential data contacts (6/8/10/12/14/16/18/20), two GPIO contacts (22/23) and ground contacts. This is **research transcription only**, not a verified footprint or wiring order. Contact orientation, cable side, PCB revision, populated microphones and both connector schematics must be confirmed before the draft transcription can become an approved mating symbol/footprint. Isolate even unused data/GPIO contacts rather than silently passing them through.
 
 The proposed independent boundary is:
 
@@ -90,3 +90,7 @@ The physical indicator initially reports switch/cutoff-command position, **not a
 The working one-way privacy-status buffer is TI **SN74LVC1G17DBVT**, SOT-23-5 DBV, from the archived [SCES351Y October 2025 datasheet](../../references/datasheets/sn74lvc1g17.pdf). Inputs accept up to 5.5V; the Ioff table specifies up to ±10µA at VCC=0. Supply it from the relevant host 3V3 rail and add suitable contention/current limiting toward the observable GPIO. Its input must only observe the hardwired physical state; no writable host net may drive switch control or the red indicator. This is a component proposal, not a proved privacy boundary.
 
 LCSC had215 DBVT sense-buffer parts in stock with MOQ/multiple5; the original DBVR listing was out of stock. The25November LED-buffer comparison was SN74AHCT125DR/SOIC-14, with4875 displayed parts, superseding an out-of-stock PWR listing. On26November the [working LED interface](LED_RING_SELECTION.md) moves to **TXU0101DCKR**, SC70-6, for its documented partial-power-down and supply-disconnect behavior. It requires a new footprint and explicitOE/rail-transition checks; the earlier AHCT part is not additive baseline. Live sourcing observations are dated in the cost ledgers and do not prove JLC assembly eligibility. The programmable ring remains separate from the independent physical privacy indication.
+
+## Supplier reply integrated —27November2026
+
+Seeed confirms MIC_VDD=systemVDDIO3.3V, reserved/unused array GPIOs, host-supplied BCLK/LRCLK for the exact48k slave binary and32-bit MSB-first slots. The schematic retains power/signal cutoff, isolates the unused GPIOs and now includes measurement points. The [detailed reply review](../sourcing/SEEED_REPLY_REVIEW_2026-11-27.md) records the supplied correspondence and English microphone datasheet limits. The reply's internal-MCLK statement is conditional, its framing/channel description is not a complete direction-specific configuration, and the stated FPC drawing has not yet been supplied. These holds and physical backfeed/reconnect tests remain; no new message was sent.

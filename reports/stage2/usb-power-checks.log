@@ -1,0 +1,72 @@
+{
+  "date": "2026-11-27",
+  "status": "pass_stated_DC_screens_and_idealized_state_requirements",
+  "source_documents": [
+    "ST DS12499Rev8 Tables6/16",
+    "TI SLVSFC9C Tables6.5/6.6 and equations13/14/17",
+    "TI SBVS186H Table5-1"
+  ],
+  "uvlo_rising": {
+    "min_V": 17.697923090909097,
+    "max_V": 18.393292278278274
+  },
+  "ovlo_rising": {
+    "min_V": 21.11887144545455,
+    "max_V": 21.949995678778773
+  },
+  "ovlo_falling": {
+    "min_V": 19.207184432467535,
+    "max_V": 20.031075458558554
+  },
+  "current_limit": {
+    "nominal_A": 2.950442477876106,
+    "min_A": 2.652745484603892,
+    "max_A": 3.2487354611248422
+  },
+  "current_limit_caveat": "This is a3.25A/65W qualification candidate, not approved product power or audio limiting. Minimum trip current can be below the previous25W simultaneous-load scenario; source-load envelope remains open.",
+  "startup": {
+    "CdvdT_F": 1e-08,
+    "nominal_slew_V_per_ms": 0.2,
+    "assumed_output_C_F": 0.00044,
+    "nominal20V_ramp_ms": 100,
+    "nominal_inrush_A": 0.088,
+    "nominal_average_capacitive_loss_W": 0.88,
+    "capacitive_charge_loss_J": 0.088,
+    "limits": "TI equation13 is nominal only. Requires ramp/load/thermal measurements; buck is inhibited during ramp by AUXOFF. No short-circuit or SOA pass claimed."
+  },
+  "idealized_state_cases": 72,
+  "discharge": [
+    {
+      "path": "raw_sense",
+      "nominal_R_ohm": 1000,
+      "assumed_C_F": 3.2e-06,
+      "initial_current_at22V_A": 0.022222222222222223,
+      "pin_limit_A": 0.05,
+      "initial_resistor_power_W": 0.4888888888888889,
+      "stored_energy_J": 0.0007744000000000001,
+      "nominal_RC_time_22V_to0p8V_s": 0.010605395214952082,
+      "with_Cplus20pct_Rplus1pct_time_s": 0.012853739000521922,
+      "limit": "Capacitance/initial voltage are screens, not measured maxima; pulse-rated MPN and NVM timing still to qualify."
+    },
+    {
+      "path": "protected_bulk",
+      "nominal_R_ohm": 470,
+      "assumed_C_F": 0.00044,
+      "initial_current_at22V_A": 0.04728132387706856,
+      "pin_limit_A": 0.5,
+      "initial_resistor_power_W": 1.0401891252955082,
+      "stored_energy_J": 0.10648000000000002,
+      "nominal_RC_time_22V_to0p8V_s": 0.6853736657662783,
+      "with_Cplus20pct_Rplus1pct_time_s": 0.8306728829087292,
+      "limit": "Capacitance/initial voltage are screens, not measured maxima; pulse-rated MPN and NVM timing still to qualify."
+    }
+  ],
+  "known_limits": [
+    "The eFuse cannot protect its own IN or raw ST VDD from source overvoltage. Static OVLO trip values do not bound raw voltage. TVS/ESD/fuse/receptacle and surge coordination remain HOLD.",
+    "OVLO hysteresis can keep the path off at normal20V after a fault; unplug/reset behavior requires qualification.",
+    "Q1101 bias, semiconductor leakage, temperature, reset/disconnect timing and clamp component failures are not validated by this model.",
+    "AUXOFF can be as high as1V when unpowered; diode clamp alone is NOT guaranteed to stop the buck immediately during capacitor rundown.",
+    "R1101 stays DNP until NVM readback, source/current and physical startup tests pass.",
+    "No NVM or hardware was programmed; no physical measurements performed."
+  ]
+}

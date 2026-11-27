@@ -743,6 +743,9 @@ sheet,reference,unit,pin,pin_name,net,source,status
 08_Privacy,C804,1,2,,GND,,value_candidate; exact_MPN_TBD
 08_Privacy,R804,1,1,,PRIV_STATUS_BUFFERED,,value_candidate; exact_MPN_TBD
 08_Privacy,R804,1,2,,PRIVACY_STATUS_HOST,,value_candidate; exact_MPN_TBD
+08_Privacy,TP801,1,1,1,MIC_VDD_CORE,,privacy_validation_testpoint;footprint_TBD
+08_Privacy,TP802,1,1,1,MIC_VDD_ARRAY,,privacy_validation_testpoint;footprint_TBD
+08_Privacy,TP803,1,1,1,PRIVACY_ISOLATE,,privacy_validation_testpoint;footprint_TBD
 09_Privacy_Power,U901,1,1,VIN,5V_SYS,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
 09_Privacy_Power,U901,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
 09_Privacy_Power,U901,1,3,~{CE},5V_PRIVACY_HW,https://www.ti.com/lit/ds/symlink/lm66100.pdf,reverse_blocking_OR_proposal; leakage/inrush/threshold_tests_required
@@ -768,60 +771,108 @@ sheet,reference,unit,pin,pin_name,net,source,status
 09_Privacy_Power,C903,1,2,,GND,,value_candidate; exact_MPN_TBD
 09_Privacy_Power,C904,1,1,,PRIV_3V3_HW,,value_candidate; exact_MPN_TBD
 09_Privacy_Power,C904,1,2,,GND,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,U1001,1,1,CC1DB,PD_CC1,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,2,CC1,PD_CC1,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,3,NC,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,4,CC2,PD_CC2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,5,CC2DB,PD_CC2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,6,RESET,PD_RESET,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,7,SCL,PD_CFG_SCL,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,8,SDA,PD_CFG_SDA,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,9,DISCH,PD_DISCH,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,10,GND,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,11,ATTACH,PD_ATTACH_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,12,ADDR0,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,13,ADDR1,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,14,POWER_OK3,PD_OK3_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,15,GPIO,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,16,VBUS_EN_SNK,PD_VBUS_EN_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,17,A_B_SIDE,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,18,VBUS_VS_DISCH,USB_C_VBUS_RAW,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,19,ALERT,PD_ALERT_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,20,POWER_OK2,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,21,VREG_1V2,PD_VREG1V2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,22,VSYS,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,23,VREG_2V7,PD_VREG2V7,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,24,VDD,USB_C_VBUS_RAW,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,U1001,1,25,GND,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_table_checked;NVM_and_load_gating_HOLD
-10_USB_C_Power,R1001,1,1,,PD_RESET,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,R1001,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,U1001,1,1,CC1DB,PD_CC1,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,2,CC1,PD_CC1,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,3,NC,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,4,CC2,PD_CC2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,5,CC2DB,PD_CC2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,6,RESET,PD_RESET,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,7,SCL,PD_CFG_SCL,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,8,SDA,PD_CFG_SDA,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,9,DISCH,PD_DISCH,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,10,GND,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,11,ATTACH,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,12,ADDR0,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,13,ADDR1,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,14,POWER_OK3,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,15,GPIO,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,16,VBUS_EN_SNK,PD_VBUS_EN_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,17,A_B_SIDE,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,18,VBUS_VS_DISCH,PD_VBUS_SENSE,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,19,ALERT,PD_ALERT_N,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,20,POWER_OK2,NC,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,21,VREG_1V2,PD_VREG1V2,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,22,VSYS,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,23,VREG_2V7,PD_VREG2V7,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,24,VDD,USB_C_VBUS_RAW,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1001,1,25,GND,GND,https://www.st.com/resource/en/datasheet/stusb4500.pdf,DS12499Rev8_pin_checked; requires_verified20V_only_NVM_and_RUN_link
+10_USB_C_Power,U1002,1,1,EN_UVLO,EFUSE_EN_UVLO,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,2,OVLO,EFUSE_OVLO,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,3,AUXOFF,EFUSE_AUXOFF,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,4,FAULT,EFUSE_FAULT,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,5,IN,USB_C_VBUS_RAW,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,6,OUT,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,7,DVDT,EFUSE_DVDT,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,9,ILM,EFUSE_ILM,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,U1002,1,10,ITIMER,NC,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_checked; values_and_transients_require_qualification
+10_USB_C_Power,J1001,1,1,Pin_1,USB_C_VBUS_RAW,,LOGICAL_CONNECTOR_ONLY; exact_receptacle_fuse_TVS_ESD_HOLD
+10_USB_C_Power,J1001,1,2,Pin_2,GND,,LOGICAL_CONNECTOR_ONLY; exact_receptacle_fuse_TVS_ESD_HOLD
+10_USB_C_Power,J1001,1,3,Pin_3,PD_CC1,,LOGICAL_CONNECTOR_ONLY; exact_receptacle_fuse_TVS_ESD_HOLD
+10_USB_C_Power,J1001,1,4,Pin_4,PD_CC2,,LOGICAL_CONNECTOR_ONLY; exact_receptacle_fuse_TVS_ESD_HOLD
 10_USB_C_Power,C1001,1,1,,PD_VREG1V2,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1001,1,2,,GND,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1002,1,1,,PD_VREG2V7,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1002,1,2,,GND,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1003,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1003,1,2,,GND,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,J1001,1,1,Pin_1,USB_C_VBUS_RAW,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
-10_USB_C_Power,J1001,1,2,Pin_2,GND,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
-10_USB_C_Power,J1001,1,3,Pin_3,PD_CC1,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
-10_USB_C_Power,J1001,1,4,Pin_4,PD_CC2,,LOGICAL_ONLY;USB-C_MPN/ESD/connector_pins_NOT_SELECTED
-10_USB_C_Power,U1002,1,1,EN_UVLO,EFUSE_EN_HOLD,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,2,OVLO,EFUSE_OVLO,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,3,AUXOFF,NC,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,4,FAULT,EFUSE_FAULT,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,5,IN,PD_GATED_VBUS_PENDING,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,6,OUT,HV_PROTECTED,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,7,DVDT,EFUSE_DVDT,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,8,GND,GND,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,9,ILM,EFUSE_ILM,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,U1002,1,10,ITIMER,NC,https://www.ti.com/lit/ds/symlink/tps25947.pdf,pin_table_checked;POWER_PATH_IS_OPEN_DRAFT_NOT_OPERATIONAL
-10_USB_C_Power,R1002,1,1,,EFUSE_EN_HOLD,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,R1002,1,2,,GND,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,R1003,1,1,,EFUSE_ILM,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,R1003,1,2,,GND,,value_candidate; exact_MPN_TBD
-10_USB_C_Power,R1004,1,1,,PD_GATED_VBUS_PENDING,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1002,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1002,1,2,,EFUSE_EN_UVLO,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1006,1,1,,EFUSE_EN_UVLO,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1006,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1004,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,R1004,1,2,,EFUSE_OVLO,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,R1005,1,1,,EFUSE_OVLO,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,R1005,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1003,1,1,,EFUSE_ILM,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,R1003,1,2,,GND,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1004,1,1,,EFUSE_DVDT,,value_candidate; exact_MPN_TBD
 10_USB_C_Power,C1004,1,2,,GND,,value_candidate; exact_MPN_TBD
+10_USB_C_Power,#FLG1001,1,1,,USB_C_VBUS_RAW,,ERC_source_semantics_at_external_power_entry; not_hardware_validation
+10_USB_C_Power,#FLG1002,1,1,,GND,,ERC_source_semantics_at_external_power_entry; not_hardware_validation
+11_Power_Permit,U1101,1,1,IN,USB_C_VBUS_RAW,https://www.ti.com/lit/ds/symlink/tps709.pdf,SBVS186H_TPS709_DBV_pin_checked; no20V_on_EN; thermal/capacitance_review
+11_Power_Permit,U1101,1,2,GND,GND,https://www.ti.com/lit/ds/symlink/tps709.pdf,SBVS186H_TPS709_DBV_pin_checked; no20V_on_EN; thermal/capacitance_review
+11_Power_Permit,U1101,1,3,EN,NC,https://www.ti.com/lit/ds/symlink/tps709.pdf,SBVS186H_TPS709_DBV_pin_checked; no20V_on_EN; thermal/capacitance_review
+11_Power_Permit,U1101,1,4,NC,NC,https://www.ti.com/lit/ds/symlink/tps709.pdf,SBVS186H_TPS709_DBV_pin_checked; no20V_on_EN; thermal/capacitance_review
+11_Power_Permit,U1101,1,5,OUT,PD_3V3,https://www.ti.com/lit/ds/symlink/tps709.pdf,SBVS186H_TPS709_DBV_pin_checked; no20V_on_EN; thermal/capacitance_review
+11_Power_Permit,C1101,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
+11_Power_Permit,C1101,1,2,,GND,,value_candidate; exact_MPN_TBD
+11_Power_Permit,C1102,1,1,,PD_3V3,,value_candidate; exact_MPN_TBD
+11_Power_Permit,C1102,1,2,,GND,,value_candidate; exact_MPN_TBD
+11_Power_Permit,Q1101,1,1,B,PERMIT_BASE,https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf,manufacturer_pin_checked; inhibition_bias_and_dynamic_qualification
+11_Power_Permit,Q1101,1,2,E,GND,https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf,manufacturer_pin_checked; inhibition_bias_and_dynamic_qualification
+11_Power_Permit,Q1101,1,3,C,EFUSE_EN_UVLO,https://www.onsemi.com/download/data-sheet/pdf/mmbt3904lt1-d.pdf,manufacturer_pin_checked; inhibition_bias_and_dynamic_qualification
+11_Power_Permit,R1101,1,1,,PD_VBUS_EN_N,,NOT_FITTED; populate_only_after_NVM_readback_and_source_qualification
+11_Power_Permit,R1101,1,2,,PD_PERMIT_N,,NOT_FITTED; populate_only_after_NVM_readback_and_source_qualification
+11_Power_Permit,R1102,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
+11_Power_Permit,R1102,1,2,,PD_PERMIT_N,,value_candidate; exact_MPN_TBD
+11_Power_Permit,R1103,1,1,,PD_PERMIT_N,,value_candidate; exact_MPN_TBD
+11_Power_Permit,R1103,1,2,,PERMIT_BASE,,value_candidate; exact_MPN_TBD
+11_Power_Permit,R1104,1,1,,PERMIT_BASE,,value_candidate; exact_MPN_TBD
+11_Power_Permit,R1104,1,2,,GND,,value_candidate; exact_MPN_TBD
+11_Power_Permit,D1101,1,1,K,EFUSE_AUXOFF,https://assets.nexperia.com/documents/data-sheet/BAT54H.pdf,Nexperia_v4_08Oct2024_web_pin1K2A_checked; clamp_vs_temperature_HOLD
+11_Power_Permit,D1101,1,2,A,BUCK_EN,https://assets.nexperia.com/documents/data-sheet/BAT54H.pdf,Nexperia_v4_08Oct2024_web_pin1K2A_checked; clamp_vs_temperature_HOLD
+11_Power_Permit,#FLG1101,1,1,,5V_SYS,,5V_source_after_passive_L201; source_topology_not_validation
+12_PD_Service,J1201,1,1,Pin_1,GND,,Ari_service_pin_order; REF_IS_OUTPUT_ONLY; 3V3_open_drain_tool; no_CM5_bus
+12_PD_Service,J1201,1,2,Pin_2,PD_3V3,,Ari_service_pin_order; REF_IS_OUTPUT_ONLY; 3V3_open_drain_tool; no_CM5_bus
+12_PD_Service,J1201,1,3,Pin_3,PD_CFG_SCL,,Ari_service_pin_order; REF_IS_OUTPUT_ONLY; 3V3_open_drain_tool; no_CM5_bus
+12_PD_Service,J1201,1,4,Pin_4,PD_CFG_SDA,,Ari_service_pin_order; REF_IS_OUTPUT_ONLY; 3V3_open_drain_tool; no_CM5_bus
+12_PD_Service,J1201,1,5,Pin_5,PD_ALERT_N,,Ari_service_pin_order; REF_IS_OUTPUT_ONLY; 3V3_open_drain_tool; no_CM5_bus
+12_PD_Service,J1201,1,6,Pin_6,PD_RESET,,Ari_service_pin_order; REF_IS_OUTPUT_ONLY; 3V3_open_drain_tool; no_CM5_bus
+12_PD_Service,R1201,1,1,,PD_3V3,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1201,1,2,,PD_CFG_SCL,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1202,1,1,,PD_3V3,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1202,1,2,,PD_CFG_SDA,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1203,1,1,,PD_3V3,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1203,1,2,,PD_ALERT_N,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1204,1,1,,PD_3V3,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1204,1,2,,EFUSE_FAULT,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1001,1,1,,PD_RESET,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1001,1,2,,GND,,value_candidate; exact_MPN_TBD
+12_PD_Service,SW1201,1,1,1,PD_RESET,,functional_switch; exact_MPN_TBD
+12_PD_Service,SW1201,1,2,2,PD_3V3,,functional_switch; exact_MPN_TBD
+12_PD_Service,R1205,1,1,,USB_C_VBUS_RAW,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1205,1,2,,PD_VBUS_SENSE,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1206,1,1,,HV_PROTECTED,,value_candidate; exact_MPN_TBD
+12_PD_Service,R1206,1,2,,PD_DISCH,,value_candidate; exact_MPN_TBD
+12_PD_Service,TP1201,1,1,1,EFUSE_FAULT,,service_testpoint; footprint_TBD
