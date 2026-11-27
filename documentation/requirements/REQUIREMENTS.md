@@ -1,5 +1,8 @@
 # Requirements baseline — 25 November 2026
 
+**Scope clarification —27November2026:** this is the creator's personal prototype, with open-source Ari schematics for anyone who wishes to build their own. It is not being developed for sale. The practical target is one working speaker; the original independent electronics review, honest pin/power/audio checks and firmware-independent microphone cutoff remain. Commercial certification and production qualification are outside scope. Quantified performance/endurance conditions below are optional prototype test proposals, not additional creator-approved release requirements.
+
+
 Authority: [original user brief](ORIGINAL_BRIEF.md). `Required` records the brief; `Proposed` records engineering interpretation awaiting acceptance. No row below represents a completed hardware test.
 
 | ID | Requirement | Verification / Stage 1 disposition |

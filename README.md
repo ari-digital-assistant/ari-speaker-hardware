@@ -1,10 +1,12 @@
 # Ari Speaker hardware
 
+**A personal, open-source hardware prototype for Keith's own use.** It will not be sold as a product; the Ari schematics are intended to be shared so others can build their own. Work focuses on getting one working unit built, with sensible electrical checks, physical microphone privacy and the requested independent electronics review.
+
 **Stage 1 — requirements and research: complete and creator-accepted on 26 November 2026, with primary and fallback approaches recorded. Stage 2 — schematic design: authorized and in progress. Detailed verification and complete prototype costing remain open work.**
 
 A privacy-focused Linux smart speaker with a custom Compute Module carrier, room voice capture and music playback. This repository is an engineering prototype. An editable13-sheet Ari schematic draft now exists; its USB-C protection/source envelope and Flex interfaces have explicit unresolved holds. No PCB layout or manufacturing release exists. Independent electronics review and physical validation remain mandatory.
 
-Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md) links the recommendation, cost limitations and gates before detailed schematic work. The [original brief](documentation/requirements/ORIGINAL_BRIEF.md) remains the scope authority.
+Start with the [Stage 1 closeout review](documentation/review/STAGE1_CLOSEOUT.md) and [cost coverage](documentation/calculations/STAGE1_COST_COVERAGE.md). The [Stage 1 decision packet](documentation/review/STAGE1_DECISION_PACKET.md) links the recommendation, cost limitations and gates before detailed schematic work. Read the [original brief](documentation/requirements/ORIGINAL_BRIEF.md) together with the creator's personal-prototype clarification above and in AGENTS.md.
 
 Open the [Stage 2 draft review](documentation/stage2/SCHEMATIC_REVIEW.md) for the current KiCad project, checks, source evidence and unresolved work.
 
