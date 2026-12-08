@@ -41,14 +41,18 @@ Controlling source: [Infineon English IM69D130 datasheet](../../references/datas
 
 The [current Infineon part page](https://www.infineon.com/part/IM69D130) marks the standalone microphone not for new design. Ari purchases a Seeed module containing the microphone; this does not authorize replacing its microphones or changing the array calibration. Record lifecycle/revision risk and verify the supplied module revision when procuring prototypes.
 
-## Follow-up draft — not sent
+## Follow-up draft (not sent)
 
-Thank you, Kasun. The3.3V supply and host-master confirmation are useful. For `respeaker_flex_i2s_c48k2ch_v1.0.4.bin`, could you confirm these remaining points?
+Thank you, Kasun. The 3.3 V supply and host-master confirmation are useful. For `respeaker_flex_i2s_c48k2ch_v1.0.4.bin`, could you confirm these remaining points?
 
-1. Does that exact released binary operate at48kHz with host BCLK=3.072MHz and WS=48kHz, with no external MCLK? Please confirm the actual internal-MCLK configuration rather than the conditional case.
+1. Does that exact released binary operate at 48 kHz with host BCLK = 3.072 MHz and WS = 48 kHz, with no external MCLK? Please confirm the actual internal-MCLK configuration rather than the conditional case.
 2. Is the wire protocol standard I2S with a one-BCLK delay after WS, or left-justified with no delay? What are the valid sample width/padding, clock edge and WS polarity?
 3. Please give the channel sources separately for host→Flex SDIN left/right and Flex→host SDOUT left/right, including whether processed capture is on RX-right and what RX-left contains. Please also identify the revision-specific exposed pad names/numbers and logic levels.
 
-4. Your reply mentions an attached24-pin FPC connector drawing, but no attachment came through. Could you please send that drawing, including its revision and connector part number if available?
+4. Your reply mentions an attached 24-pin FPC connector drawing, but no attachment came through. Could you please send that drawing, including its revision and connector part number if available?
+
+5. A separate question about the USB firmware, `respeaker_flex_usb_c48k2ch_v1.0.4.bin` (VERSION reads 1.0.4, BLD_MSG ua-io48-sqr). As shipped, `AUDIO_MGR_SYS_DELAY` reads 12, while the XVF3800 user guide (XM-014888-PC v3.2.1) gives -32 as the default. On our bench, playing white noise through the speaker, microphone 0 was about 5 dB louder after the AEC than before it at 12, so the AEC was adding echo. Every value we tried from -48 to 0 removed echo instead, and -32 removed about 11 dB once settled. Is 12 intentional for this build, and is there a recommended value for the Flex? We also found that the guide's System Delay procedure (microphone on category 3, reference on category 5) gave a lag of 0 samples at 16 kHz with `AUDIO_MGR_SYS_DELAY` at both 12 and -20 in this firmware, so we compared microphone 0 before and after the AEC instead. Is that expected?
+
+Point 5 was added on 8 December 2026 from the bench reports `reports/bench/2026-12-08/delay-sweep-1-report.json` (12 against -48 to 0 after 20 s of noise), `gain-sweep-1-report.json` (-32 after 30 s), and `delay-1-report.json` and `delay-2-report.json` (System Delay lags). The creator approved adding it to this draft; sending still needs a separate go.
 
 No additional supplier message is authorized or sent by this draft.
