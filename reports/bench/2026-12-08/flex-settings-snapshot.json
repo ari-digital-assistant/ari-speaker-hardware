@@ -1,0 +1,375 @@
+{
+ "read_at": "2026-12-08T11:19:04+0000",
+ "usb_pid": "0x001d",
+ "settings": {
+  "VERSION": [
+   1,
+   0,
+   4
+  ],
+  "BLD_MSG": "ua-io48-sqr",
+  "BLD_HOST": "NA",
+  "BLD_REPO_HASH": "dc3539a506631b1726ee64a896876800fa10c6ca",
+  "BLD_MODIFIED": "TRUE",
+  "BOOT_STATUS": "JoF",
+  "USB_BIT_DEPTH": [
+   16,
+   16
+  ],
+  "AIC3104_HP_LEVEL": [
+   6
+  ],
+  "AIC3104_LINEOUT_LEVEL": [
+   0
+  ],
+  "SHF_BYPASS": [
+   0
+  ],
+  "AEC_NUM_MICS": [
+   4
+  ],
+  "AEC_NUM_FARENDS": [
+   1
+  ],
+  "AEC_MIC_ARRAY_TYPE": [
+   2
+  ],
+  "AEC_MIC_ARRAY_GEO": [
+   0.022199999541044235,
+   -0.022199999541044235,
+   0.0,
+   0.022199999541044235,
+   0.022199999541044235,
+   0.0,
+   -0.022199999541044235,
+   0.022199999541044235,
+   0.0,
+   -0.022199999541044235,
+   -0.022199999541044235,
+   0.0
+  ],
+  "AEC_AZIMUTH_VALUES": [
+   3.1874077320098877,
+   1.8014633655548096,
+   2.1279995441436768,
+   2.1279995441436768
+  ],
+  "AEC_CURRENT_IDLE_TIME": [
+   591584
+  ],
+  "AEC_MIN_IDLE_TIME": [
+   324865
+  ],
+  "AEC_SPENERGY_VALUES": [
+   0.0,
+   0.0,
+   0.0,
+   0.0
+  ],
+  "AEC_FIXEDBEAMSAZIMUTH_VALUES": [
+   0.0,
+   0.0
+  ],
+  "AEC_FIXEDBEAMSELEVATION_VALUES": [
+   0.0,
+   0.0
+  ],
+  "AEC_FIXEDBEAMSGATING": [
+   0
+  ],
+  "AEC_AECPATHCHANGE": [
+   0
+  ],
+  "AEC_HPFONOFF": [
+   2
+  ],
+  "AEC_AECSILENCELEVEL": [
+   9.999999717180685e-10,
+   9.999999974752427e-07
+  ],
+  "AEC_AECCONVERGED": [
+   0
+  ],
+  "AEC_AECEMPHASISONOFF": [
+   2
+  ],
+  "AEC_FAR_EXTGAIN": [
+   -20.0
+  ],
+  "AEC_PCD_COUPLINGI": [
+   0.5
+  ],
+  "AEC_PCD_MINTHR": [
+   0.004999999888241291
+  ],
+  "AEC_PCD_MAXTHR": [
+   0.10000000149011612
+  ],
+  "AEC_RT60": [
+   1.401298464324817e-45
+  ],
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AEC_ASROUTGAIN": [
+   1.0
+  ],
+  "AEC_FIXEDBEAMSONOFF": [
+   0
+  ],
+  "AEC_FIXEDBEAMNOISETHR": [
+   0.4000000059604645,
+   0.4000000059604645
+  ],
+  "AUDIO_MGR_MIC_GAIN": [
+   10.0
+  ],
+  "AUDIO_MGR_REF_GAIN": [
+   1.899999976158142
+  ],
+  "AUDIO_MGR_CURRENT_IDLE_TIME": [
+   5054
+  ],
+  "AUDIO_MGR_MIN_IDLE_TIME": [
+   3284
+  ],
+  "MAX_CONTROL_TIME": [
+   377
+  ],
+  "I2S_CURRENT_IDLE_TIME": [
+   1535
+  ],
+  "I2S_MIN_IDLE_TIME": [
+   1338
+  ],
+  "I2S_INPUT_PACKED": [
+   0
+  ],
+  "AUDIO_MGR_SELECTED_AZIMUTHS": [
+   1.792636752128601,
+   2.1393327713012695
+  ],
+  "AUDIO_MGR_SELECTED_CHANNELS": [
+   3,
+   3
+  ],
+  "AUDIO_MGR_OP_PACKED": [
+   0,
+   0
+  ],
+  "AUDIO_MGR_OP_UPSAMPLE": [
+   1,
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_L_PK0": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_L_PK1": [
+   1,
+   0
+  ],
+  "AUDIO_MGR_OP_L_PK2": [
+   1,
+   2
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ],
+  "AUDIO_MGR_OP_R_PK0": [
+   7,
+   3
+  ],
+  "AUDIO_MGR_OP_R_PK1": [
+   1,
+   1
+  ],
+  "AUDIO_MGR_OP_R_PK2": [
+   1,
+   3
+  ],
+  "AUDIO_MGR_OP_ALL": [
+   8,
+   0,
+   1,
+   0,
+   1,
+   2,
+   7,
+   3,
+   1,
+   1,
+   1,
+   3
+  ],
+  "I2S_INACTIVE": [
+   0
+  ],
+  "AUDIO_MGR_FAR_END_DSP_ENABLE": [
+   0
+  ],
+  "AUDIO_MGR_SYS_DELAY": [
+   12
+  ],
+  "I2S_DAC_DSP_ENABLE": [
+   0
+  ],
+  "AUDIO_MGR_OP_CH3": [
+   1,
+   0
+  ],
+  "AUDIO_MGR_OP_CH4": [
+   1,
+   1
+  ],
+  "AUDIO_MGR_OP_CH5": [
+   1,
+   2
+  ],
+  "AUDIO_MGR_OP_CH6": [
+   1,
+   3
+  ],
+  "GPO_READ_VALUES": [
+   0,
+   0,
+   0,
+   0,
+   0,
+   0
+  ],
+  "GPO_PORT_PIN_INDEX": [
+   0,
+   0
+  ],
+  "GPO_PIN_ACTIVE_LEVEL": [
+   0
+  ],
+  "LED_EFFECT": [
+   0
+  ],
+  "LED_BRIGHTNESS": [
+   0
+  ],
+  "LED_GAMMIFY": [
+   0
+  ],
+  "LED_SPEED": [
+   0
+  ],
+  "LED_COLOR": [
+   0
+  ],
+  "LED_DOA_COLOR": [
+   0,
+   0
+  ],
+  "DOA_VALUE": [
+   127,
+   0
+  ],
+  "LED_RING_COLOR": [
+   919652,
+   1020348,
+   20,
+   2324,
+   1025332,
+   2143289344,
+   1074212960,
+   1078722173,
+   1072076378,
+   1074212960,
+   1030712,
+   5360
+  ],
+  "PP_CURRENT_IDLE_TIME": [
+   341930
+  ],
+  "PP_MIN_IDLE_TIME": [
+   287643
+  ],
+  "PP_AGCONOFF": [
+   1
+  ],
+  "PP_AGCMAXGAIN": [
+   32.0
+  ],
+  "PP_AGCDESIREDLEVEL": [
+   0.0044999998062849045
+  ],
+  "PP_AGCGAIN": [
+   12.537606239318848
+  ],
+  "PP_AGCTIME": [
+   0.8999987840652466
+  ],
+  "PP_AGCFASTTIME": [
+   0.10000001639127731
+  ],
+  "PP_AGCALPHAFASTGAIN": [
+   0.0
+  ],
+  "PP_AGCALPHASLOW": [
+   0.984000027179718
+  ],
+  "PP_AGCALPHAFAST": [
+   0.36000001430511475
+  ],
+  "PP_LIMITONOFF": [
+   1
+  ],
+  "PP_LIMITPLIMIT": [
+   0.4699999988079071
+  ],
+  "PP_MIN_NS": [
+   0.15000000596046448
+  ],
+  "PP_MIN_NN": [
+   0.5099999904632568
+  ],
+  "PP_ECHOONOFF": [
+   1
+  ],
+  "PP_GAMMA_E": [
+   1.0
+  ],
+  "PP_GAMMA_ETAIL": [
+   1.0
+  ],
+  "PP_GAMMA_ENL": [
+   1.100000023841858
+  ],
+  "PP_NLATTENONOFF": [
+   1
+  ],
+  "PP_NLAEC_MODE": [
+   0
+  ],
+  "PP_MGSCALE": [
+   1000.0,
+   1.0,
+   1.0
+  ],
+  "PP_FMIN_SPEINDEX": [
+   1300.0
+  ],
+  "PP_DTSENSITIVE": [
+   12
+  ],
+  "PP_ATTNS_MODE": [
+   0
+  ],
+  "PP_ATTNS_NOMINAL": [
+   1.0
+  ],
+  "PP_ATTNS_SLOPE": [
+   1.0
+  ]
+ },
+ "errors": {}
+}
