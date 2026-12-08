@@ -83,3 +83,7 @@ python3 scripts/check_stage2_netlist.py
 The generator rewrites the editable draft sheets. Preserve manual edits before regenerating. Each KiCad check run is retained separately, including nonzero ERC reports. These are review artifacts, not manufacturing outputs.
 
 27November2026: [USB-C circuit continuation](documentation/stage2/USB_POWER_REVIEW.md) replaces the open worksheet with a default-inhibited path, programming interlock and discharge resistors. ERC is7 documented manufacturer-prescribed connection findings, with no exclusions. The [Seeed reply review](documentation/sourcing/SEEED_REPLY_REVIEW_2026-11-27.md) records3.3V microphone power, unused GPIOs and host-master confirmation while retaining MCLK/framing/routing and missing-drawing holds. Stage2 and complete costing remain in progress.
+
+## Licence
+
+[GPL-3.0](LICENSE), except `hardware/libraries/RPiReference.kicad_sym`, which is Raspberry Pi Ltd's official CM5 symbol from the CM5IO design files and stays under Raspberry Pi's terms.
