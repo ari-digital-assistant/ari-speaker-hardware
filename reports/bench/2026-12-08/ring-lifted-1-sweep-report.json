@@ -1,0 +1,128 @@
+{
+ "date": "2026-12-08T15:36:32+0000",
+ "noise": "60 s white noise from 1 s; last 5 s measured",
+ "routing_during_sweep": {
+  "AEC_ASROUTONOFF": [
+   0
+  ],
+  "AUDIO_MGR_OP_L": [
+   3,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   0
+  ]
+ },
+ "settings_before": {
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ]
+ },
+ "settings_restored": {
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ]
+ },
+ "conditions": [
+  {
+   "condition": {},
+   "echo_reduction_db": 16.3,
+   "silence_offset_db": 3.12,
+   "mic_input": {
+    "rms_dbfs": -57.91,
+    "peak_dbfs": -40.54,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -74.21,
+    "peak_dbfs": -59.94,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    0.3,
+    1.8,
+    5.7,
+    9.5,
+    12.5,
+    12.8,
+    13.4,
+    13.2,
+    13.3,
+    13.6,
+    13.5,
+    13.3,
+    13.0,
+    13.5,
+    13.0,
+    10.3,
+    11.6,
+    13.3,
+    12.9,
+    13.4,
+    13.1,
+    13.3,
+    13.2,
+    13.2,
+    13.2,
+    13.2,
+    13.2,
+    13.1,
+    13.4,
+    13.0,
+    12.0,
+    12.2,
+    13.0,
+    13.7,
+    13.1,
+    13.2,
+    13.1,
+    13.2,
+    13.3,
+    13.2,
+    13.5,
+    13.5,
+    13.4,
+    13.6,
+    13.2,
+    13.7,
+    13.4,
+    13.1,
+    13.0,
+    12.8,
+    11.1,
+    13.0,
+    15.7,
+    16.1,
+    16.2,
+    16.2,
+    16.3,
+    16.3,
+    16.3,
+    16.2
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "721eda702cdc76fa83948c0d3049d680b0f957ec39b84df089e1ab8bca056e35"
+  }
+ ],
+ "noise_track_sha256": "90d8c7fff4b83d398258174fbed03746e4337598cd0554b27625a48c770e02ce"
+}
