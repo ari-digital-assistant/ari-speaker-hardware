@@ -121,6 +121,17 @@ def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
 
+def play_and_record(playback, capture, record_seconds):
+    """Returns (seconds from capture start to playback start, aplay status, arecord status)."""
+    rec_start = time.monotonic()
+    recorder = subprocess.Popen(["arecord", "-q", "-D", DEVICE, "-f", "S16_LE", "-r", str(RATE),
+                                 "-c", "2", "-d", str(record_seconds), str(capture)])
+    time.sleep(PLAYBACK_DELAY)
+    play_start = time.monotonic()
+    play_status = subprocess.run(["aplay", "-q", "-D", DEVICE, str(playback)]).returncode
+    return play_start - rec_start, play_status, recorder.wait()
+
+
 def main():
     out = Path(sys.argv[1])
     out.mkdir(parents=True, exist_ok=True)
@@ -128,15 +139,7 @@ def main():
     capture = out / "capture.wav"
     write_stereo(playback, build_track())
     routing = read_routing()
-
-    rec_start = time.monotonic()
-    recorder = subprocess.Popen(["arecord", "-q", "-D", DEVICE, "-f", "S16_LE", "-r", str(RATE),
-                                 "-c", "2", "-d", str(RECORD_SECONDS), str(capture)])
-    time.sleep(PLAYBACK_DELAY)
-    play_start = time.monotonic()
-    play_status = subprocess.run(["aplay", "-q", "-D", DEVICE, str(playback)]).returncode
-    rec_status = recorder.wait()
-    offset = play_start - rec_start
+    offset, play_status, rec_status = play_and_record(playback, capture, RECORD_SECONDS)
 
     channels = read_channels(capture)
     results = {}
