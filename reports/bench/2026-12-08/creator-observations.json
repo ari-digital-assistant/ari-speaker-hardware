@@ -1,16 +1,17 @@
 {
-  "date": "2026-12-08",
-  "evidence_source": "Creator messages in this chat, separate from assistant-observed command results",
-  "observations": [
-    "CM5 booted Raspberry Pi OS Lite and creator logged in using SSH.",
-    "Creator performed successful firmware checksum and DFU Upgrade transfer.",
-    "Creator heard the 440Hz speaker-test tone; later clarified the external 12V supply was off at that time.",
-    "Creator subsequently switched on the Flex external 12V supply.",
-    "Creator identified their voice in playback after gain adjustment; described later playback at PCM stereo=-10dB and master=-10dB as adequate.",
-    "After the simultaneous playback/capture test and the channel-1-only listening excerpt, the creator answered that their new spoken phrase was unclear. Double-talk intelligibility and AEC have not passed; channel routing still needs to be read from the device.",
-    "Double-talk run 1 (11:32 UTC, double-talk-1-report.json): the creator was not watching when it started and said nothing during the run, so it holds no near-end speech. The bursts at about 10 s and 36 s of the track timeline were not the creator and are unexplained room sound.",
-    "Double-talk run 2 (double-talk-2-report.json): the creator repeated 'Ari, set a timer for ten minutes' over the far-end voice. Hearing the 11 s channel-1 double-talk excerpt replayed at +1.37 dB, the creator reported only clipped fragments of their voice, indistinguishable apart from one very low 'ten minutes'. Channel-1 double-talk intelligibility fails despite RMS levels similar to near-end-only speech.",
-    "Double-talk run 3 (double-talk-3-report.json), with AUDIO_MGR_SYS_DELAY written as -32 (not saved to flash) and all other settings at the values read at 11:17: the creator repeated the phrase without leaving gaps. Hearing the 11 s channel-1 double-talk excerpt replayed at -3.0 dB, the creator reported the phrase was clear, with occasional spikes of unintelligible audio presumed to be the far-end voice."
-  ],
-  "qualification": "Functional module bench test only; no custom PCB, I2S link, music response, privacy cutoff or measured amplifier power validated."
+ "date": "2026-12-08",
+ "evidence_source": "Creator messages in this chat, separate from assistant-observed command results",
+ "observations": [
+  "CM5 booted Raspberry Pi OS Lite and creator logged in using SSH.",
+  "Creator performed successful firmware checksum and DFU Upgrade transfer.",
+  "Creator heard the 440Hz speaker-test tone; later clarified the external 12V supply was off at that time.",
+  "Creator subsequently switched on the Flex external 12V supply.",
+  "Creator identified their voice in playback after gain adjustment; described later playback at PCM stereo=-10dB and master=-10dB as adequate.",
+  "After the simultaneous playback/capture test and the channel-1-only listening excerpt, the creator answered that their new spoken phrase was unclear. Double-talk intelligibility and AEC have not passed; channel routing still needs to be read from the device.",
+  "Double-talk run 1 (11:32 UTC, double-talk-1-report.json): the creator was not watching when it started and said nothing during the run, so it holds no near-end speech. The bursts at about 10 s and 36 s of the track timeline were not the creator and are unexplained room sound.",
+  "Double-talk run 2 (double-talk-2-report.json): the creator repeated 'Ari, set a timer for ten minutes' over the far-end voice. Hearing the 11 s channel-1 double-talk excerpt replayed at +1.37 dB, the creator reported only clipped fragments of their voice, indistinguishable apart from one very low 'ten minutes'. Channel-1 double-talk intelligibility fails despite RMS levels similar to near-end-only speech.",
+  "Double-talk run 3 (double-talk-3-report.json), with AUDIO_MGR_SYS_DELAY written as -32 (not saved to flash) and all other settings at the values read at 11:17: the creator repeated the phrase without leaving gaps. Hearing the 11 s channel-1 double-talk excerpt replayed at -3.0 dB, the creator reported the phrase was clear, with occasional spikes of unintelligible audio presumed to be the far-end voice.",
+  "Double-talk run 3, channel 2 (ASR beam, category 7 source 3 with AEC_ASROUTONOFF 1): hearing the 11 s double-talk excerpt replayed through the Flex speaker at +15.51 dB, the creator reported much the same as channel 1: their phrase was clear and the far-end voice was obviously present in the background but unintelligible. (An earlier attempt to play it on the laptop was inaudible because the laptop speaker was muted; it does not count.)"
+ ],
+ "qualification": "Functional module bench test only; no custom PCB, I2S link, music response, privacy cutoff or measured amplifier power validated."
 }
