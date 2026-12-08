@@ -8,7 +8,8 @@ residual (category 7 with AEC_ASROUTONOFF 0), and white noise through the speake
 part of the noise lets the AEC adapt to the new settings; the last seconds are measured. Echo
 reduction is left minus right in dB; the silence before the noise gives the residual path's
 own offset. Every setting touched is restored to the value read at the start; nothing is
-saved to flash. Needs xvf_host.py, flex_double_talk_test.py and flex_delay_measure.py beside
+saved to flash. An optional third argument sets the seconds of noise per condition (default
+30). Needs xvf_host.py, flex_double_talk_test.py and flex_delay_measure.py beside
 it; writes into the directory given as the first argument.
 """
 import json
@@ -30,11 +31,12 @@ ROUTING = {"AEC_ASROUTONOFF": [0], "AUDIO_MGR_OP_L": [3, 0], "AUDIO_MGR_OP_R": [
 def main():
     out = Path(sys.argv[1])
     conditions = json.loads(sys.argv[2])
+    noise_seconds = float(sys.argv[3]) if len(sys.argv) > 3 else NOISE_SECONDS
     settings = list(ROUTING) + sorted({name for c in conditions for name in c} - set(ROUTING))
     out.mkdir(parents=True, exist_ok=True)
     playback = out / "noise-track.wav"
-    write_stereo(playback, noise_track(NOISE_SECONDS))
-    record_seconds = int(NOISE_START + NOISE_SECONDS + 3)
+    write_stereo(playback, noise_track(noise_seconds))
+    record_seconds = int(NOISE_START + noise_seconds + 3)
 
     dev = xvf_host.find()
     original = {name: list(quiet(dev.read, name)) for name in settings}
@@ -48,12 +50,12 @@ def main():
             capture = out / f"capture-{index}.wav"
             offset, play_status, rec_status = play_and_record(playback, capture, record_seconds)
             mic, residual = read_channels(capture)
-            end = int((NOISE_START + offset + NOISE_SECONDS - 0.25) * RATE)
+            end = int((NOISE_START + offset + noise_seconds - 0.25) * RATE)
             start = end - int(MEASURED_SECONDS * RATE)
             silent = slice(int((offset + 0.1) * RATE), int((offset + NOISE_START - 0.1) * RATE))
             before, after = levels(mic[start:end]), levels(residual[start:end])
             per_second = []
-            for s in range(int(NOISE_SECONDS)):
+            for s in range(int(noise_seconds)):
                 a = int((NOISE_START + offset + s) * RATE)
                 b = a + RATE
                 per_second.append(round(levels(mic[a:b])["rms_dbfs"] - levels(residual[a:b])["rms_dbfs"], 1))
@@ -76,7 +78,7 @@ def main():
 
     report = {
         "date": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
-        "noise": f"{NOISE_SECONDS:g} s white noise from {NOISE_START:g} s; last {MEASURED_SECONDS:g} s measured",
+        "noise": f"{noise_seconds:g} s white noise from {NOISE_START:g} s; last {MEASURED_SECONDS:g} s measured",
         "routing_during_sweep": ROUTING,
         "settings_before": original,
         "settings_restored": restored,
