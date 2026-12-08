@@ -1,0 +1,310 @@
+{
+ "date": "2026-12-08T13:13:24+0000",
+ "noise": "60 s white noise from 1 s; last 5 s measured",
+ "routing_during_sweep": {
+  "AEC_ASROUTONOFF": [
+   0
+  ],
+  "AUDIO_MGR_OP_L": [
+   3,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   0
+  ]
+ },
+ "settings_before": {
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ],
+  "AEC_AECEMPHASISONOFF": [
+   2
+  ]
+ },
+ "settings_restored": {
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ],
+  "AEC_AECEMPHASISONOFF": [
+   2
+  ]
+ },
+ "conditions": [
+  {
+   "condition": {
+    "AEC_AECEMPHASISONOFF": [
+     2
+    ]
+   },
+   "echo_reduction_db": 10.19,
+   "silence_offset_db": 2.82,
+   "mic_input": {
+    "rms_dbfs": -57.08,
+    "peak_dbfs": -39.78,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -67.27,
+    "peak_dbfs": -51.22,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    0.9,
+    1.5,
+    3.6,
+    5.8,
+    6.4,
+    1.1,
+    0.8,
+    7.2,
+    5.8,
+    9.1,
+    9.3,
+    9.3,
+    8.6,
+    9.4,
+    9.8,
+    9.9,
+    10.1,
+    9.8,
+    10.0,
+    9.8,
+    10.1,
+    10.2,
+    10.0,
+    10.1,
+    10.3,
+    10.1,
+    10.2,
+    10.0,
+    10.0,
+    9.9,
+    10.0,
+    10.0,
+    10.2,
+    10.2,
+    10.2,
+    10.1,
+    10.1,
+    10.2,
+    10.3,
+    9.9,
+    10.0,
+    10.0,
+    10.0,
+    10.3,
+    10.1,
+    10.1,
+    10.0,
+    10.0,
+    10.1,
+    10.3,
+    10.4,
+    10.1,
+    10.1,
+    10.2,
+    10.1,
+    10.2,
+    10.1,
+    10.0,
+    10.4,
+    10.2
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "95c55c52cea9425ebd0d1fab12be9b35aeb901749c6d908bce5d1748a118500f"
+  },
+  {
+   "condition": {
+    "AEC_AECEMPHASISONOFF": [
+     1
+    ]
+   },
+   "echo_reduction_db": 9.09,
+   "silence_offset_db": 3.99,
+   "mic_input": {
+    "rms_dbfs": -56.91,
+    "peak_dbfs": -35.06,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -66.0,
+    "peak_dbfs": -38.58,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    10.0,
+    10.3,
+    10.2,
+    10.2,
+    10.3,
+    10.1,
+    10.2,
+    10.3,
+    10.1,
+    10.1,
+    10.2,
+    10.0,
+    10.1,
+    10.2,
+    10.1,
+    10.0,
+    10.2,
+    9.9,
+    10.1,
+    9.8,
+    10.2,
+    10.3,
+    10.1,
+    10.2,
+    10.3,
+    10.1,
+    10.2,
+    10.0,
+    10.1,
+    9.9,
+    10.0,
+    10.0,
+    10.2,
+    10.2,
+    10.3,
+    10.2,
+    10.1,
+    10.2,
+    10.3,
+    9.5,
+    9.5,
+    8.2,
+    9.1,
+    8.0,
+    9.2,
+    4.1,
+    1.0,
+    2.6,
+    7.1,
+    8.3,
+    8.6,
+    9.6,
+    3.5,
+    9.0,
+    9.3,
+    8.9,
+    9.5,
+    9.0,
+    9.7,
+    5.2
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "5eb0cda432d5c3ce6077e26a90ebc0fc56ff15a51eae9152b08847942ab7e412"
+  },
+  {
+   "condition": {
+    "AEC_AECEMPHASISONOFF": [
+     0
+    ]
+   },
+   "echo_reduction_db": 9.48,
+   "silence_offset_db": 1.4,
+   "mic_input": {
+    "rms_dbfs": -57.05,
+    "peak_dbfs": -39.5,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -66.53,
+    "peak_dbfs": -49.8,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    9.5,
+    10.1,
+    9.9,
+    9.7,
+    10.0,
+    9.7,
+    9.6,
+    10.0,
+    9.8,
+    8.8,
+    7.5,
+    8.2,
+    8.1,
+    7.6,
+    8.2,
+    9.8,
+    10.0,
+    9.9,
+    10.0,
+    9.5,
+    9.9,
+    10.2,
+    10.0,
+    10.0,
+    7.5,
+    9.8,
+    9.9,
+    9.9,
+    9.8,
+    9.5,
+    8.6,
+    8.5,
+    9.6,
+    6.1,
+    9.2,
+    9.3,
+    9.5,
+    9.6,
+    9.6,
+    9.3,
+    9.6,
+    9.2,
+    9.2,
+    5.4,
+    2.2,
+    9.4,
+    9.1,
+    9.1,
+    9.5,
+    9.1,
+    8.9,
+    8.7,
+    8.5,
+    8.5,
+    9.7,
+    8.3,
+    10.1,
+    9.0,
+    10.3,
+    9.9
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "581822da86027cff700ac300f435b933e0e38fad92e5f2aefeac99b6fcaa0244"
+  }
+ ],
+ "noise_track_sha256": "90d8c7fff4b83d398258174fbed03746e4337598cd0554b27625a48c770e02ce"
+}
