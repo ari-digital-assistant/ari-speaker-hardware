@@ -1,0 +1,88 @@
+{
+ "date": "2026-12-08T11:59:06+0000",
+ "device": "hw:C48K2Ch,0",
+ "flex_routing": {
+  "AUDIO_MGR_OP_L": [
+   3,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   0
+  ],
+  "AEC_ASROUTONOFF": [
+   0
+  ]
+ },
+ "far_end": "ALSA test voices from /usr/share/sounds/alsa, 12 s from 3 s, 1 kHz stop beep at 21 s",
+ "creator_instruction": "repeat the phrase from when the voice starts until the beep",
+ "playback_started_after_capture_seconds": 1.0,
+ "exit_status": {
+  "aplay": 0,
+  "arecord": 0
+ },
+ "windows": {
+  "silence": {
+   "track_seconds": [
+    0.0,
+    3.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -86.3,
+    "peak_dbfs": -63.46,
+    "near_full_scale_samples": 0
+   },
+   "channel_2_right": {
+    "rms_dbfs": -85.29,
+    "peak_dbfs": -59.68,
+    "near_full_scale_samples": 0
+   }
+  },
+  "double_talk": {
+   "track_seconds": [
+    4.0,
+    15.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -54.88,
+    "peak_dbfs": -30.57,
+    "near_full_scale_samples": 0
+   },
+   "channel_2_right": {
+    "rms_dbfs": -56.88,
+    "peak_dbfs": -31.83,
+    "near_full_scale_samples": 0
+   }
+  },
+  "near_end_only": {
+   "track_seconds": [
+    15.0,
+    21.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -87.01,
+    "peak_dbfs": -63.07,
+    "near_full_scale_samples": 0
+   },
+   "channel_2_right": {
+    "rms_dbfs": -84.64,
+    "peak_dbfs": -56.87,
+    "near_full_scale_samples": 0
+   }
+  }
+ },
+ "listening_copies": {
+  "channel1": {
+   "file": "listen-double-talk-channel1.wav",
+   "linear_gain_db": 27.57
+  },
+  "channel2": {
+   "file": "listen-double-talk-channel2.wav",
+   "linear_gain_db": 28.83
+  }
+ },
+ "sha256": {
+  "far-end-track.wav": "7f998e20a748c13ff0f3d36b6f207419ca8602874aaa0c404dcb82ee344954b8",
+  "capture.wav": "9b0f5b24f2ff9ae7e620dd25d9599daa1893078dd00a066d21ca694f6cd51182"
+ }
+}
