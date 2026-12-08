@@ -27,7 +27,6 @@ from flex_double_talk_test import (RATE, levels, play_and_record, read_channels,
 
 NOISE_START = 1.0
 NOISE_SECONDS = 5.0
-TRACK_SECONDS = 7.0
 RECORD_SECONDS = 9
 NOISE_RMS_DBFS = -20.0
 # The XVF3800 processes at 16 kHz; the 48 kHz capture is upsampled, so every third sample is
@@ -38,12 +37,13 @@ LAGS = range(-64, 257)
 ANALYSIS_SECONDS = 2.0
 
 
-def noise_track():
+def noise_track(noise_seconds=NOISE_SECONDS):
+    """White noise from NOISE_START for noise_seconds, then one second of silence."""
     rms = 32768 * 10 ** (NOISE_RMS_DBFS / 20)
     rng = random.Random(0)
-    track = array.array("h", bytes(2 * int(TRACK_SECONDS * RATE)))
+    track = array.array("h", bytes(2 * int((NOISE_START + noise_seconds + 1.0) * RATE)))
     start = int(NOISE_START * RATE)
-    for i in range(int(NOISE_SECONDS * RATE)):
+    for i in range(int(noise_seconds * RATE)):
         track[start + i] = max(-32767, min(32767, int(rng.gauss(0.0, rms))))
     return track
 
