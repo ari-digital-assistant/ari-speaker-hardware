@@ -8,7 +8,8 @@
     "Creator subsequently switched on the Flex external 12V supply.",
     "Creator identified their voice in playback after gain adjustment; described later playback at PCM stereo=-10dB and master=-10dB as adequate.",
     "After the simultaneous playback/capture test and the channel-1-only listening excerpt, the creator answered that their new spoken phrase was unclear. Double-talk intelligibility and AEC have not passed; channel routing still needs to be read from the device.",
-    "Double-talk run 1 (11:32 UTC, double-talk-1-report.json): the creator was not watching when it started and said nothing during the run, so it holds no near-end speech. The bursts at about 10 s and 36 s of the track timeline were not the creator and are unexplained room sound."
+    "Double-talk run 1 (11:32 UTC, double-talk-1-report.json): the creator was not watching when it started and said nothing during the run, so it holds no near-end speech. The bursts at about 10 s and 36 s of the track timeline were not the creator and are unexplained room sound.",
+    "Double-talk run 2 (double-talk-2-report.json): the creator repeated 'Ari, set a timer for ten minutes' over the far-end voice. Hearing the 11 s channel-1 double-talk excerpt replayed at +1.37 dB, the creator reported only clipped fragments of their voice, indistinguishable apart from one very low 'ten minutes'. Channel-1 double-talk intelligibility fails despite RMS levels similar to near-end-only speech."
   ],
   "qualification": "Functional module bench test only; no custom PCB, I2S link, music response, privacy cutoff or measured amplifier power validated."
 }
