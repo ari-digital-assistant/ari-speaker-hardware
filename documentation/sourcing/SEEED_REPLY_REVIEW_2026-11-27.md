@@ -1,6 +1,6 @@
 # Seeed reply review —27November2026
 
-Source: [reply pasted by the creator](../../references/correspondence/seeed-flex-reply-2026-11-27.txt), signed Kasun / Seeed Technical Support. This is manufacturer correspondence as supplied by the creator; original email headers have not been supplied. The creator subsequently confirmed that Seeed sent no attachment despite mentioning a24-pin connector drawing. No additional message has been sent. The [original support submission](SEEED_FLEX_TECHNICAL_INQUIRY.md) remains preserved.
+Source: [reply pasted by the creator](../../references/correspondence/seeed-flex-reply-2026-11-27.txt), signed Kasun / Seeed Technical Support. This is manufacturer correspondence as supplied by the creator; original email headers have not been supplied. The creator subsequently confirmed that Seeed sent no attachment despite mentioning a24-pin connector drawing. A follow-up email was sent on 8 December 2026 (see below). The [original support submission](SEEED_FLEX_TECHNICAL_INQUIRY.md) remains preserved.
 
 ## Firm statements and resulting design work
 
@@ -41,7 +41,7 @@ Controlling source: [Infineon English IM69D130 datasheet](../../references/datas
 
 The [current Infineon part page](https://www.infineon.com/part/IM69D130) marks the standalone microphone not for new design. Ari purchases a Seeed module containing the microphone; this does not authorize replacing its microphones or changing the array calibration. Record lifecycle/revision risk and verify the supplied module revision when procuring prototypes.
 
-## Follow-up draft (not sent)
+## Follow-up email (sent 8 December 2026)
 
 Revised 8 December 2026 after a documentation check. XMOS's XVF3800 guide already documents the I2S framing (standard I2S, one BCLK after WS, 32-bit samples) and the input channel use (left carries the AEC reference, right is ignored), and the outputs are configurable through `AUDIO_MGR_OP_L`/`AUDIO_MGR_OP_R`, so those questions were dropped. The `AUDIO_MGR_SYS_DELAY` finding went to Seeed's GitHub instead, as [respeaker/reSpeaker_Flex#4](https://github.com/respeaker/reSpeaker_Flex/issues/4), posted by the creator. The creator approved this four-question version for sending.
 
@@ -56,4 +56,4 @@ For your information, we have reported that the 48 kHz USB build ships `AUDIO_MG
 
 Sources checked for the revision: XMOS XM-014888-PC v3.2.1 datasheet sections 03 and 05 and user guide sections 02, 03 and the control command appendix; the Seeed reSpeaker Flex wiki (11 pages); `respeaker/reSpeaker_Flex` at its latest commit (`99a5047`, unchanged since the pinned copy) and its issue #1; `respeaker/reSpeaker_XVF3800_USB_4MIC_ARRAY` issues #31 and #43 and its I2S firmware changelog. Bench evidence for the delay is in `reports/bench/2026-12-08/delay-ring-lifted-1-report.json`.
 
-No supplier message is sent by this draft; the creator sends it.
+The creator reported sending this email on 8 December 2026, as a reply to Kasun, from their own mailbox. The final wording (sign-off, and whether the closing line about issue #4 was kept) was the creator's choice and is not recorded here. Await Seeed's reply; record it beside the original reply.

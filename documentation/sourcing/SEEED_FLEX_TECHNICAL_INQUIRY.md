@@ -22,4 +22,4 @@ Thank you.
 
 ## Reply supplied27November2026
 
-The creator pasted a reply signed Kasun, Seeed Technical Support. See the [reply review](SEEED_REPLY_REVIEW_2026-11-27.md) and preserved text for confirmed details, conditional clock/framing statements and the FPC attachment still to obtain. No follow-up was sent.
+The creator pasted a reply signed Kasun, Seeed Technical Support. See the [reply review](SEEED_REPLY_REVIEW_2026-11-27.md) and preserved text for confirmed details, conditional clock/framing statements and the FPC attachment still to obtain. The creator sent a four-question follow-up on 8 December 2026; see the reply review.
