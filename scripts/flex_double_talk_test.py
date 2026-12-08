@@ -4,18 +4,25 @@
 Plays ALSA's test voice as the far end while recording both USB capture channels. The
 creator repeats a phrase from when the voice starts until a beep, six seconds after the
 voice ends. Reports levels per timeline window and writes linearly scaled listening copies
-of each channel's double-talk window. Runs on the bench host; writes into the output
-directory given as the only argument. Changes no Flex or mixer setting.
+of each channel's double-talk window. Runs on the bench host with Seeed's xvf_host.py
+beside it (see flex_settings_snapshot.py); writes into the output directory given as the
+only argument. Reads the capture routing into the report; changes no Flex or mixer setting.
 """
 import array
+import contextlib
 import hashlib
+import io
 import json
 import math
+import os
 import subprocess
 import sys
 import time
 import wave
 from pathlib import Path
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import xvf_host
 
 DEVICE = "hw:C48K2Ch,0"
 RATE = 48000
@@ -100,6 +107,16 @@ def levels(samples):
             "near_full_scale_samples": sum(1 for s in samples if abs(s) >= NEAR_FULL_SCALE)}
 
 
+def read_routing():
+    dev = xvf_host.find()
+    try:
+        with contextlib.redirect_stdout(io.StringIO()):
+            return {name: list(dev.read(name))
+                    for name in ("AUDIO_MGR_OP_L", "AUDIO_MGR_OP_R", "AEC_ASROUTONOFF")}
+    finally:
+        dev.close()
+
+
 def sha256(path):
     return hashlib.sha256(Path(path).read_bytes()).hexdigest()
 
@@ -110,6 +127,7 @@ def main():
     playback = out / "far-end-track.wav"
     capture = out / "capture.wav"
     write_stereo(playback, build_track())
+    routing = read_routing()
 
     rec_start = time.monotonic()
     recorder = subprocess.Popen(["arecord", "-q", "-D", DEVICE, "-f", "S16_LE", "-r", str(RATE),
@@ -143,6 +161,7 @@ def main():
     report = {
         "date": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "device": DEVICE,
+        "flex_routing": routing,
         "far_end": f"ALSA test voices from {VOICE_DIR}, {VOICE_SECONDS:g} s from {VOICE_START:g} s, "
                    f"1 kHz stop beep at {STOP_BEEP:g} s",
         "creator_instruction": "repeat the phrase from when the voice starts until the beep",
