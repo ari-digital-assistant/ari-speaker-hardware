@@ -1,0 +1,159 @@
+#!/usr/bin/env python3
+"""Timed double-talk capture through the reSpeaker Flex USB interface.
+
+Plays ALSA's test voice as the far end, with beep cues for the creator, while recording
+both USB capture channels. Reports levels per timeline window and writes linearly scaled
+listening copies of each channel's double-talk window. Runs on the bench host; writes
+into the output directory given as the only argument. Changes no Flex or mixer setting.
+"""
+import array
+import hashlib
+import json
+import math
+import subprocess
+import sys
+import time
+import wave
+from pathlib import Path
+
+DEVICE = "hw:C48K2Ch,0"
+RATE = 48000
+VOICE_DIR = Path("/usr/share/sounds/alsa")
+VOICES = ["Front_Center", "Front_Left", "Front_Right", "Rear_Center",
+          "Rear_Left", "Rear_Right", "Side_Left", "Side_Right"]
+TRACK_SECONDS = 39.0
+RECORD_SECONDS = 41
+PLAYBACK_DELAY = 1.0
+# Analysis trims each window edge so cue timing and start-up jitter stay out of the levels.
+EDGE = 0.25
+WINDOWS = [
+    ("silence", 0.0, 4.0),
+    ("far_end_only", 4.0, 16.0),
+    ("double_talk", 18.0, 30.0),
+    ("near_end_only", 32.0, 38.0),
+]
+LISTEN_PEAK_DBFS = -3.0
+FULL_SCALE = 32768
+NEAR_FULL_SCALE = 32000
+
+
+def voice_segment(order, seconds):
+    out = array.array("h")
+    gap = array.array("h", bytes(2 * int(0.1 * RATE)))
+    for name in order:
+        with wave.open(str(VOICE_DIR / f"{name}.wav")) as w:
+            assert (w.getframerate(), w.getnchannels(), w.getsampwidth()) == (RATE, 1, 2)
+            out.frombytes(w.readframes(w.getnframes()))
+        out.extend(gap)
+    length = int(seconds * RATE)
+    out.extend(array.array("h", bytes(2 * max(0, length - len(out)))))
+    return out[:length]
+
+
+def beep(seconds=0.15, freq=1000.0, amplitude=0.25):
+    return array.array("h", (int(amplitude * 32767 * math.sin(2 * math.pi * freq * i / RATE))
+                             for i in range(int(seconds * RATE))))
+
+
+def build_track():
+    track = array.array("h", bytes(2 * int(TRACK_SECONDS * RATE)))
+
+    def place(at, samples):
+        start = int(at * RATE)
+        track[start:start + len(samples)] = samples
+
+    place(4.0, voice_segment(VOICES, 12.0))
+    place(17.0, beep())
+    place(17.3, beep())
+    place(18.0, voice_segment(list(reversed(VOICES)), 12.0))
+    place(31.0, beep())
+    return track
+
+
+def write_stereo(path, mono):
+    stereo = array.array("h", bytes(4 * len(mono)))
+    stereo[0::2] = mono
+    stereo[1::2] = mono
+    with wave.open(str(path), "wb") as w:
+        w.setnchannels(2)
+        w.setsampwidth(2)
+        w.setframerate(RATE)
+        w.writeframes(stereo.tobytes())
+
+
+def read_channels(path):
+    with wave.open(str(path)) as w:
+        assert (w.getframerate(), w.getnchannels(), w.getsampwidth()) == (RATE, 2, 2)
+        frames = array.array("h", w.readframes(w.getnframes()))
+    return [frames[0::2], frames[1::2]]
+
+
+def dbfs(value):
+    return round(20 * math.log10(value / FULL_SCALE), 2) if value > 0 else None
+
+
+def levels(samples):
+    rms = math.sqrt(sum(s * s for s in samples) / len(samples))
+    peak = max(abs(s) for s in samples)
+    return {"rms_dbfs": dbfs(rms), "peak_dbfs": dbfs(peak),
+            "near_full_scale_samples": sum(1 for s in samples if abs(s) >= NEAR_FULL_SCALE)}
+
+
+def sha256(path):
+    return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+
+
+def main():
+    out = Path(sys.argv[1])
+    out.mkdir(parents=True, exist_ok=True)
+    playback = out / "far-end-track.wav"
+    capture = out / "capture.wav"
+    write_stereo(playback, build_track())
+
+    rec_start = time.monotonic()
+    recorder = subprocess.Popen(["arecord", "-q", "-D", DEVICE, "-f", "S16_LE", "-r", str(RATE),
+                                 "-c", "2", "-d", str(RECORD_SECONDS), str(capture)])
+    time.sleep(PLAYBACK_DELAY)
+    play_start = time.monotonic()
+    play_status = subprocess.run(["aplay", "-q", "-D", DEVICE, str(playback)]).returncode
+    rec_status = recorder.wait()
+    offset = play_start - rec_start
+
+    channels = read_channels(capture)
+    results = {}
+    for name, start, end in WINDOWS:
+        a = int((start + offset + EDGE) * RATE)
+        b = int((end + offset - EDGE) * RATE)
+        results[name] = {"track_seconds": [start, end],
+                         "channel_1_left": levels(channels[0][a:b]),
+                         "channel_2_right": levels(channels[1][a:b])}
+
+    listening = {}
+    _, start, end = WINDOWS[2]
+    a, b = int((start + offset) * RATE), int((end + offset) * RATE)
+    for index, label in enumerate(("channel1", "channel2")):
+        excerpt = channels[index][a:b]
+        peak = max(abs(s) for s in excerpt) or 1
+        gain = FULL_SCALE * 10 ** (LISTEN_PEAK_DBFS / 20) / peak
+        path = out / f"listen-double-talk-{label}.wav"
+        write_stereo(path, array.array("h", (int(s * gain) for s in excerpt)))
+        listening[label] = {"file": path.name, "linear_gain_db": round(20 * math.log10(gain), 2)}
+
+    report = {
+        "date": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
+        "device": DEVICE,
+        "far_end": f"ALSA test voices from {VOICE_DIR}, 12 s per segment, 1 kHz beep cues",
+        "creator_instructions": {"far_end_only": "stay quiet", "double_talk": "phrase twice after two beeps",
+                                 "near_end_only": "phrase once after one beep"},
+        "playback_started_after_capture_seconds": round(offset, 3),
+        "exit_status": {"aplay": play_status, "arecord": rec_status},
+        "windows": results,
+        "listening_copies": listening,
+        "sha256": {p.name: sha256(p) for p in (playback, capture)},
+    }
+    (out / "report.json").write_text(json.dumps(report, indent=1) + "\n")
+    print(json.dumps(report, indent=1))
+
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,95 @@
+{
+ "date": "2026-12-08T11:32:23+0000",
+ "device": "hw:C48K2Ch,0",
+ "far_end": "ALSA test voices from /usr/share/sounds/alsa, 12 s per segment, 1 kHz beep cues",
+ "creator_instructions": {
+  "far_end_only": "stay quiet",
+  "double_talk": "phrase twice after two beeps",
+  "near_end_only": "phrase once after one beep"
+ },
+ "playback_started_after_capture_seconds": 1.001,
+ "exit_status": {
+  "aplay": 0,
+  "arecord": 0
+ },
+ "windows": {
+  "silence": {
+   "track_seconds": [
+    0.0,
+    4.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -88.62,
+    "peak_dbfs": -64.29,
+    "near_full_scale_samples": 0
+   },
+   "channel_2_right": {
+    "rms_dbfs": -69.84,
+    "peak_dbfs": -48.65,
+    "near_full_scale_samples": 0
+   }
+  },
+  "far_end_only": {
+   "track_seconds": [
+    4.0,
+    16.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -30.42,
+    "peak_dbfs": 0.0,
+    "near_full_scale_samples": 98
+   },
+   "channel_2_right": {
+    "rms_dbfs": -23.84,
+    "peak_dbfs": 0.0,
+    "near_full_scale_samples": 1275
+   }
+  },
+  "double_talk": {
+   "track_seconds": [
+    18.0,
+    30.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -68.78,
+    "peak_dbfs": -39.38,
+    "near_full_scale_samples": 0
+   },
+   "channel_2_right": {
+    "rms_dbfs": -46.24,
+    "peak_dbfs": -14.48,
+    "near_full_scale_samples": 0
+   }
+  },
+  "near_end_only": {
+   "track_seconds": [
+    32.0,
+    38.0
+   ],
+   "channel_1_left": {
+    "rms_dbfs": -40.54,
+    "peak_dbfs": -10.21,
+    "near_full_scale_samples": 0
+   },
+   "channel_2_right": {
+    "rms_dbfs": -33.98,
+    "peak_dbfs": -3.82,
+    "near_full_scale_samples": 0
+   }
+  }
+ },
+ "listening_copies": {
+  "channel1": {
+   "file": "listen-double-talk-channel1.wav",
+   "linear_gain_db": 36.38
+  },
+  "channel2": {
+   "file": "listen-double-talk-channel2.wav",
+   "linear_gain_db": 11.48
+  }
+ },
+ "sha256": {
+  "far-end-track.wav": "964a7b87b4b184c32269e2963760cb54ef05a646c4208927cb61e723e8543af2",
+  "capture.wav": "8821039fdfb1003c167dca24e8afdee40edecbd4dc9a26b854da56438b86a34f"
+ }
+}
