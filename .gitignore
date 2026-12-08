@@ -22,5 +22,5 @@ reports/sourcing/*.png
 reports/stage2/source-review/
 reports/tooling/reference-cm4io-*
 reports/tooling/cm5-reference/upstream-cm5io-reference.pdf
-# Embeds the Seeed reply verbatim.
-reports/handover/2026-12-08/Ari-Speaker-Handover-2026-12-08.html
+# Private voice recordings from bench tests stay local.
+reports/bench/*/recordings/

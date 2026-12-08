@@ -1,0 +1,32 @@
+ARI SPEAKER HANDOVER — 8 DECEMBER 2026
+
+Open the accompanying Ari-Speaker-Handover-2026-12-08.html in any browser.
+A copy is also inside ari-speaker-hardware/reports/handover/2026-12-08/.
+
+This ZIP contains the current working project, including all 13 editable
+schematic sheets, the latest retained schematic PDF and XML netlist, BOMs,
+pin dispositions, engineering documents, scripts, reports and downloaded
+manufacturer references with their existing notices.
+
+Project: ari-speaker-hardware/hardware/mainboard/Ari-Speaker.kicad_pro
+Latest review PDF:
+ari-speaker-hardware/reports/stage2/checks/20261127T184805218806/Ari-Speaker-review.pdf
+
+Stage 1 accepted. Stage 2 incomplete. No routed Ari PCB or manufacturing
+release. Basic purchased-module USB audio works; the last double-talk
+replay was unclear. Read the handover before continuing.
+
+PROJECT-SNAPSHOT-MANIFEST.json lists exact source commit, working state,
+file sizes and SHA256s. The snapshot may include local changes beyond its
+named HEAD commit; inspect working_tree_status rather than assuming a
+clean historical checkout. Git history itself is not in this ZIP; use the
+original repository for branches and commits.
+
+No SSH private keys, API credentials, Wi-Fi credentials, host trust files,
+chat attachments or private voice recordings are included. Raw recordings
+remain in /tmp on the Pi and may disappear on reboot. The vendor binary is
+recoverable from its pinned URL/hash in the firmware metadata, and its Pi
+copy was still present at handover.
+
+Third-party reference files retain their own notices. This local handover
+is not permission to republish them or send them as Ari manufacturing data.
