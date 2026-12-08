@@ -1,10 +1,11 @@
 #!/usr/bin/env python3
 """Timed double-talk capture through the reSpeaker Flex USB interface.
 
-Plays ALSA's test voice as the far end, with beep cues for the creator, while recording
-both USB capture channels. Reports levels per timeline window and writes linearly scaled
-listening copies of each channel's double-talk window. Runs on the bench host; writes
-into the output directory given as the only argument. Changes no Flex or mixer setting.
+Plays ALSA's test voice as the far end while recording both USB capture channels. The
+creator repeats a phrase from when the voice starts until a beep, six seconds after the
+voice ends. Reports levels per timeline window and writes linearly scaled listening copies
+of each channel's double-talk window. Runs on the bench host; writes into the output
+directory given as the only argument. Changes no Flex or mixer setting.
 """
 import array
 import hashlib
@@ -21,16 +22,19 @@ RATE = 48000
 VOICE_DIR = Path("/usr/share/sounds/alsa")
 VOICES = ["Front_Center", "Front_Left", "Front_Right", "Rear_Center",
           "Rear_Left", "Rear_Right", "Side_Left", "Side_Right"]
-TRACK_SECONDS = 39.0
-RECORD_SECONDS = 41
+TRACK_SECONDS = 23.0
+RECORD_SECONDS = 25
 PLAYBACK_DELAY = 1.0
+VOICE_START = 3.0
+VOICE_SECONDS = 12.0
+STOP_BEEP = 21.0
 # Analysis trims each window edge so cue timing and start-up jitter stay out of the levels.
+# double_talk starts a second after the voice to allow for the creator's reaction time.
 EDGE = 0.25
 WINDOWS = [
-    ("silence", 0.0, 4.0),
-    ("far_end_only", 4.0, 16.0),
-    ("double_talk", 18.0, 30.0),
-    ("near_end_only", 32.0, 38.0),
+    ("silence", 0.0, VOICE_START),
+    ("double_talk", VOICE_START + 1.0, VOICE_START + VOICE_SECONDS),
+    ("near_end_only", VOICE_START + VOICE_SECONDS, STOP_BEEP),
 ]
 LISTEN_PEAK_DBFS = -3.0
 FULL_SCALE = 32768
@@ -62,11 +66,8 @@ def build_track():
         start = int(at * RATE)
         track[start:start + len(samples)] = samples
 
-    place(4.0, voice_segment(VOICES, 12.0))
-    place(17.0, beep())
-    place(17.3, beep())
-    place(18.0, voice_segment(list(reversed(VOICES)), 12.0))
-    place(31.0, beep())
+    place(VOICE_START, voice_segment(VOICES, VOICE_SECONDS))
+    place(STOP_BEEP, beep())
     return track
 
 
@@ -129,7 +130,7 @@ def main():
                          "channel_2_right": levels(channels[1][a:b])}
 
     listening = {}
-    _, start, end = WINDOWS[2]
+    _, start, end = WINDOWS[1]
     a, b = int((start + offset) * RATE), int((end + offset) * RATE)
     for index, label in enumerate(("channel1", "channel2")):
         excerpt = channels[index][a:b]
@@ -142,9 +143,9 @@ def main():
     report = {
         "date": time.strftime("%Y-%m-%dT%H:%M:%S%z"),
         "device": DEVICE,
-        "far_end": f"ALSA test voices from {VOICE_DIR}, 12 s per segment, 1 kHz beep cues",
-        "creator_instructions": {"far_end_only": "stay quiet", "double_talk": "phrase twice after two beeps",
-                                 "near_end_only": "phrase once after one beep"},
+        "far_end": f"ALSA test voices from {VOICE_DIR}, {VOICE_SECONDS:g} s from {VOICE_START:g} s, "
+                   f"1 kHz stop beep at {STOP_BEEP:g} s",
+        "creator_instruction": "repeat the phrase from when the voice starts until the beep",
         "playback_started_after_capture_seconds": round(offset, 3),
         "exit_status": {"aplay": play_status, "arecord": rec_status},
         "windows": results,
