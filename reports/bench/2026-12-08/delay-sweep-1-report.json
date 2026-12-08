@@ -1,0 +1,257 @@
+{
+ "date": "2026-12-08T12:04:52+0000",
+ "noise": "20 s white noise from 1 s; last 5 s measured",
+ "routing_during_sweep": {
+  "AEC_ASROUTONOFF": [
+   0
+  ],
+  "AUDIO_MGR_OP_L": [
+   3,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   0
+  ]
+ },
+ "settings_before": {
+  "AUDIO_MGR_SYS_DELAY": [
+   -20
+  ],
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ]
+ },
+ "settings_restored": {
+  "AUDIO_MGR_SYS_DELAY": [
+   -20
+  ],
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ]
+ },
+ "delays": {
+  "12": {
+   "echo_reduction_db": -4.94,
+   "silence_offset_db": -1.59,
+   "mic_input": {
+    "rms_dbfs": -55.9,
+    "peak_dbfs": -38.53,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -50.96,
+    "peak_dbfs": -32.58,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -8.2,
+    -7.8,
+    -7.3,
+    -6.5,
+    -6.1,
+    -5.7,
+    -5.5,
+    -5.3,
+    -5.2,
+    -5.0,
+    -5.0,
+    -5.1,
+    -5.0,
+    -5.1,
+    -5.1,
+    -4.9,
+    -5.0,
+    -4.9,
+    -5.0,
+    -4.9
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "ad33d5c1f10010f72f884b9f7b8f4be5a7076de54967be8d888a9ced2ccc32af"
+  },
+  "0": {
+   "echo_reduction_db": 7.55,
+   "silence_offset_db": -3.74,
+   "mic_input": {
+    "rms_dbfs": -56.18,
+    "peak_dbfs": -38.47,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -63.73,
+    "peak_dbfs": -48.16,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -7.7,
+    -6.3,
+    -4.8,
+    -3.5,
+    -2.5,
+    -1.3,
+    -0.2,
+    1.0,
+    1.8,
+    3.1,
+    3.7,
+    4.3,
+    5.6,
+    4.4,
+    6.3,
+    6.9,
+    7.4,
+    7.7,
+    8.3,
+    7.5
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "341efbf960f30ba84fb0353bc626b48a856a1fc4bb1d956833fe3a59d336ff93"
+  },
+  "-16": {
+   "echo_reduction_db": 9.52,
+   "silence_offset_db": -2.91,
+   "mic_input": {
+    "rms_dbfs": -55.7,
+    "peak_dbfs": -38.33,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -65.22,
+    "peak_dbfs": -50.31,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -8.2,
+    -6.6,
+    -4.5,
+    -2.6,
+    -1.1,
+    0.6,
+    1.9,
+    3.2,
+    3.6,
+    5.4,
+    6.3,
+    7.4,
+    8.1,
+    8.4,
+    9.0,
+    9.2,
+    9.5,
+    9.7,
+    9.9,
+    9.5
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "de7b197bc09bdd3155fa4a0dbd80c8475ff30beec4f9da848312878c15873008"
+  },
+  "-32": {
+   "echo_reduction_db": 9.07,
+   "silence_offset_db": -1.65,
+   "mic_input": {
+    "rms_dbfs": -56.96,
+    "peak_dbfs": -39.09,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -66.03,
+    "peak_dbfs": -50.75,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -8.3,
+    -7.3,
+    -5.4,
+    -3.8,
+    -2.5,
+    -1.1,
+    -0.3,
+    0.7,
+    1.8,
+    3.4,
+    3.7,
+    5.9,
+    6.9,
+    6.9,
+    6.0,
+    8.5,
+    9.2,
+    9.2,
+    9.7,
+    9.2
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "5b22a670709ae759105636c16ead018d4802e97673b1f9c69d18031e40507713"
+  },
+  "-48": {
+   "echo_reduction_db": 9.6,
+   "silence_offset_db": -2.9,
+   "mic_input": {
+    "rms_dbfs": -57.01,
+    "peak_dbfs": -38.9,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -66.61,
+    "peak_dbfs": -47.96,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -8.2,
+    -6.6,
+    -4.7,
+    -3.1,
+    -1.2,
+    0.5,
+    2.0,
+    3.9,
+    5.5,
+    6.8,
+    7.5,
+    8.5,
+    8.9,
+    9.1,
+    9.7,
+    9.5,
+    9.3,
+    9.6,
+    10.0,
+    9.7
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "d331c5ac5f40104fa06b0ce6e2412c301218f2b3541624d334b0720466a144f4"
+  }
+ },
+ "noise_track_sha256": "8772c4e027e9c4aae6d090f3b4feba678b4df9f82059f49c237c12e39c747d96"
+}
