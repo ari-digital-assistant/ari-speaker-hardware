@@ -1,0 +1,111 @@
+{
+ "date": "2026-12-08T11:52:38+0000",
+ "procedure": "XVF3800 user guide v3.2.1 System Delay: left (3, mic), right (5, 0), white noise",
+ "noise": "5 s white noise at -20 dBFS RMS from 1 s",
+ "audio_mgr_sys_delay": [
+  12
+ ],
+ "routing_before": {
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ]
+ },
+ "routing_restored": {
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ]
+ },
+ "microphones": {
+  "mic0": {
+   "lag_samples_16k": 0,
+   "normalised_correlation": 0.672,
+   "mic": {
+    "rms_dbfs": -56.69,
+    "peak_dbfs": -39.21,
+    "near_full_scale_samples": 0
+   },
+   "reference": {
+    "rms_dbfs": -55.44,
+    "peak_dbfs": -37.26,
+    "near_full_scale_samples": 0
+   },
+   "mic_minus_reference_db": -1.25,
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "37972c14bfca2dd41f616920fa9a48e590f1f89338e471e3f5f1f06c838e20b5"
+  },
+  "mic1": {
+   "lag_samples_16k": 0,
+   "normalised_correlation": 0.672,
+   "mic": {
+    "rms_dbfs": -55.14,
+    "peak_dbfs": -37.74,
+    "near_full_scale_samples": 0
+   },
+   "reference": {
+    "rms_dbfs": -55.44,
+    "peak_dbfs": -37.26,
+    "near_full_scale_samples": 0
+   },
+   "mic_minus_reference_db": 0.3,
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "a16e5610cd78abab69a93d0ad6c20a5545617ba21f18f9521bfab12927985407"
+  },
+  "mic2": {
+   "lag_samples_16k": 0,
+   "normalised_correlation": 0.679,
+   "mic": {
+    "rms_dbfs": -57.44,
+    "peak_dbfs": -39.45,
+    "near_full_scale_samples": 0
+   },
+   "reference": {
+    "rms_dbfs": -55.45,
+    "peak_dbfs": -37.26,
+    "near_full_scale_samples": 0
+   },
+   "mic_minus_reference_db": -1.99,
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "7a99b03ca3461d8c20efc7c9ebc8f30f3035ae48f615b84d5fbb8107c3470db6"
+  },
+  "mic3": {
+   "lag_samples_16k": 0,
+   "normalised_correlation": 0.688,
+   "mic": {
+    "rms_dbfs": -49.41,
+    "peak_dbfs": -32.95,
+    "near_full_scale_samples": 0
+   },
+   "reference": {
+    "rms_dbfs": -55.45,
+    "peak_dbfs": -37.26,
+    "near_full_scale_samples": 0
+   },
+   "mic_minus_reference_db": 6.04,
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "c2edc8d5f22299a5582b1db7df66ebc7bc739ec48234674a7de398d359acc954"
+  }
+ },
+ "noise_track_sha256": "0846c5a2bffa57912daa603df56cca7acd11776f56de94862774c614f723de01"
+}
