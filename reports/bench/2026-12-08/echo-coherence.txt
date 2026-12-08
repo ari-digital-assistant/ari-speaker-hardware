@@ -1,0 +1,58 @@
+delay-1/capture-mic0.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.933  linear limit  11.7 dB  mic share  0.4%
+    300-1000  Hz  coherence 0.974  linear limit  15.8 dB  mic share 31.6%
+   1000-2000  Hz  coherence 0.974  linear limit  15.9 dB  mic share  6.9%
+   2000-4000  Hz  coherence 0.990  linear limit  19.8 dB  mic share 34.0%
+   4000-7000  Hz  coherence 0.970  linear limit  15.3 dB  mic share 27.1%
+  broadband linear limit 16.6 dB
+delay-1/capture-mic1.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.860  linear limit   8.5 dB  mic share  0.5%
+    300-1000  Hz  coherence 0.967  linear limit  14.8 dB  mic share 34.8%
+   1000-2000  Hz  coherence 0.966  linear limit  14.7 dB  mic share  5.0%
+   2000-4000  Hz  coherence 0.989  linear limit  19.5 dB  mic share 32.5%
+   4000-7000  Hz  coherence 0.968  linear limit  14.9 dB  mic share 27.2%
+  broadband linear limit 15.8 dB
+delay-1/capture-mic2.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.909  linear limit  10.4 dB  mic share  0.4%
+    300-1000  Hz  coherence 0.968  linear limit  15.0 dB  mic share 47.2%
+   1000-2000  Hz  coherence 0.964  linear limit  14.4 dB  mic share  7.1%
+   2000-4000  Hz  coherence 0.979  linear limit  16.7 dB  mic share 12.3%
+   4000-7000  Hz  coherence 0.975  linear limit  16.0 dB  mic share 33.0%
+  broadband linear limit 15.4 dB
+delay-1/capture-mic3.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.280  linear limit   1.4 dB  mic share  0.1%
+    300-1000  Hz  coherence 0.976  linear limit  16.2 dB  mic share 88.2%
+   1000-2000  Hz  coherence 0.965  linear limit  14.6 dB  mic share  2.9%
+   2000-4000  Hz  coherence 0.979  linear limit  16.9 dB  mic share  3.9%
+   4000-7000  Hz  coherence 0.961  linear limit  14.1 dB  mic share  4.9%
+  broadband linear limit 15.9 dB
+delay-2/capture-mic0.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.930  linear limit  11.5 dB  mic share  0.4%
+    300-1000  Hz  coherence 0.966  linear limit  14.7 dB  mic share 31.7%
+   1000-2000  Hz  coherence 0.971  linear limit  15.4 dB  mic share  7.5%
+   2000-4000  Hz  coherence 0.986  linear limit  18.6 dB  mic share 32.5%
+   4000-7000  Hz  coherence 0.964  linear limit  14.5 dB  mic share 27.8%
+  broadband linear limit 15.6 dB
+delay-2/capture-mic1.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.839  linear limit   7.9 dB  mic share  0.5%
+    300-1000  Hz  coherence 0.949  linear limit  12.9 dB  mic share 30.5%
+   1000-2000  Hz  coherence 0.962  linear limit  14.2 dB  mic share  6.0%
+   2000-4000  Hz  coherence 0.984  linear limit  17.8 dB  mic share 34.3%
+   4000-7000  Hz  coherence 0.962  linear limit  14.2 dB  mic share 28.7%
+  broadband linear limit 14.5 dB
+delay-2/capture-mic2.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.251  linear limit   1.3 dB  mic share  1.1%
+    300-1000  Hz  coherence 0.911  linear limit  10.5 dB  mic share 42.6%
+   1000-2000  Hz  coherence 0.919  linear limit  10.9 dB  mic share  6.6%
+   2000-4000  Hz  coherence 0.959  linear limit  13.8 dB  mic share 28.2%
+   4000-7000  Hz  coherence 0.919  linear limit  10.9 dB  mic share 21.5%
+  broadband linear limit 11.0 dB
+delay-2/capture-mic3.wav: 4.1 s, 63 segments of 2048
+    100-300   Hz  coherence 0.241  linear limit   1.2 dB  mic share  0.1%
+    300-1000  Hz  coherence 0.962  linear limit  14.2 dB  mic share 86.6%
+   1000-2000  Hz  coherence 0.956  linear limit  13.5 dB  mic share  3.3%
+   2000-4000  Hz  coherence 0.974  linear limit  15.9 dB  mic share  6.1%
+   4000-7000  Hz  coherence 0.937  linear limit  12.0 dB  mic share  3.9%
+  broadband linear limit 14.0 dB
+nperseg 4096, delay-1 mic 0:
+  broadband linear limit 20.0 dB
