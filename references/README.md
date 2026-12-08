@@ -2,6 +2,8 @@
 
 Retrieved/reviewed 25 November 2026. Primary manufacturer material is authoritative for electrical/mechanical claims; supplier pages provide only sourcing evidence. Downloaded bytes and derived text are inventoried in [inventory.json](inventory.json), with original source URLs/publishers in [sources.json](sources.json). Run `/usr/bin/python3 scripts/reference_inventory.py` from the repository root to verify hashes and the byte-identical official CM4IO extraction. `--record` explicitly refreshes the expected hashes and should only follow a reviewed source update.
 
+The public repository contains none of the downloaded third-party files: `datasheets/`, `web/`, `correspondence/`, the downloads in `reference-designs/` and the report renders of them are listed in `.gitignore` because their redistribution rights are unverified. Links to them below only resolve in a local working copy. To rebuild that set, download each file from its URL in `sources.json` and check it against `inventory.json`.
+
 ## Core sources
 
 | Source | Local artifact | Revision / evidence route |

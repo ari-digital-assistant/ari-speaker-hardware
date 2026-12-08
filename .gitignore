@@ -3,8 +3,6 @@ __pycache__/
 *.pyc
 *.lck
 *.kicad_prl
-# Retain this unmodified file only because it is part of the published archive.
-!references/reference-designs/cm4io-upstream/CM4IOv5.kicad_prl
 *-backups/
 ~*.lck
 reports/tooling/work/
@@ -12,5 +10,17 @@ references/.download-tmp/
 # Desktop-chat attachments are local context, not hardware source or test exports.
 /.codex-attachments/
 
-# Original CM5IO session state is archived upstream evidence, never edited.
-!references/reference-designs/cm5io-upstream/CM5IO.kicad_prl
+# Third-party copies stay local: datasheets, vendor pages and code, reference designs,
+# renders of them and supplier correspondence. Their redistribution rights are unverified.
+# Upstream URLs and SHA256s are in references/sources.json and references/inventory.json.
+references/datasheets/
+references/web/
+references/correspondence/
+references/reference-designs/*
+!references/reference-designs/*.json
+reports/sourcing/*.png
+reports/stage2/source-review/
+reports/tooling/reference-cm4io-*
+reports/tooling/cm5-reference/upstream-cm5io-reference.pdf
+# Embeds the Seeed reply verbatim.
+reports/handover/2026-12-08/Ari-Speaker-Handover-2026-12-08.html
