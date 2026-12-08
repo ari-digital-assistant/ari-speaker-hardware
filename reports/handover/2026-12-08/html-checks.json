@@ -1,0 +1,15 @@
+{
+  "browser": "Existing Playwright 1.58.0 Chromium headless",
+  "page_errors": [],
+  "broken_internal_targets": [],
+  "search_result": "13 matching sections or sources",
+  "source_details_opened_by_search": 12,
+  "details_open_after_collapse": 0,
+  "mobile_width": {
+    "body": 390,
+    "viewport": 390
+  },
+  "html_sha256": "0dbd26ac09350eaba229f3d82ea220f45c45e1ba6b9821e610ca282b51f0366f",
+  "appendix_hashes": "all 57 match source files",
+  "downloads_copy": "byte-identical"
+}

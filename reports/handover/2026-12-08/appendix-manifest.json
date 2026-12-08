@@ -1,0 +1,287 @@
+[
+  {
+    "path": "AGENTS.md",
+    "bytes": 5972,
+    "sha256": "8131d3d07cfc96f95937593809a793d07130ae640023f9c4997f406f79719935"
+  },
+  {
+    "path": "README.md",
+    "bytes": 11299,
+    "sha256": "84dc89851ad697b8eef9f2f3af744013b81bf735b12152ff05a24d07c49448de"
+  },
+  {
+    "path": "documentation/architecture/AUDIO_AND_PRIVACY.md",
+    "bytes": 17526,
+    "sha256": "c0d36cda1fcda3e7dc9768c83cbd8cda8ad5e0efb9b69d1e835a764b6ad35469"
+  },
+  {
+    "path": "documentation/architecture/AUXILIARY_AMP_CANDIDATES.csv",
+    "bytes": 4336,
+    "sha256": "96ffe62ac30959d900aee8314ece38dec1615a3765014bd643fad287121a4c9a"
+  },
+  {
+    "path": "documentation/architecture/AUXILIARY_POWER_AND_AMPLIFIER.md",
+    "bytes": 14006,
+    "sha256": "387766bd4c20787f405afd2e5995753319d95289ea93ab7b1be2cbbb217b10c7"
+  },
+  {
+    "path": "documentation/architecture/CM5_POWER_AND_CONTROL.md",
+    "bytes": 6892,
+    "sha256": "02cbe2d94b7a67da3738b766382ace1c1992b7eed5c69251f2012731ae698b33"
+  },
+  {
+    "path": "documentation/architecture/COMPACT_USB_C_POWER.md",
+    "bytes": 6052,
+    "sha256": "5f331503eda386ce14d78d20d2f1236a8ff51614b179baf2821f3d830591cf80"
+  },
+  {
+    "path": "documentation/architecture/LED_RING_SELECTION.md",
+    "bytes": 6268,
+    "sha256": "7dea575b9cc218e9327d480ff6a86f55002b28bf241b63e7c9974c6aca8979dc"
+  },
+  {
+    "path": "documentation/architecture/OMNIDIRECTIONAL_SCREENING.md",
+    "bytes": 6513,
+    "sha256": "e0b6a9f0102deb4ac0aa9a07683588f4fd8d28d43d9ac0a00e1f764a4271d4d8"
+  },
+  {
+    "path": "documentation/architecture/POWER_COMPONENT_CANDIDATES.csv",
+    "bytes": 4489,
+    "sha256": "8052974ee75e1aeba777f454da662be88d78d0b3e1e2f9001930069060d224eb"
+  },
+  {
+    "path": "documentation/architecture/PRELIMINARY_BOM.csv",
+    "bytes": 25880,
+    "sha256": "cd1f3d4394d3528a9706516632efa26d0fb0791dffc1b6514563ec579ab57612"
+  },
+  {
+    "path": "documentation/architecture/SYSTEM_ARCHITECTURE.md",
+    "bytes": 15470,
+    "sha256": "4094c7eb8993e204f6d6ee54e33b3967fcd2c7d4d673a9bce65f1fea2ac492a8"
+  },
+  {
+    "path": "documentation/architecture/USB_C_INPUT_PROPOSAL.md",
+    "bytes": 11515,
+    "sha256": "7153dd4d54eb6c747de75bb99d96ef37ff4e7e7cb8cd9050bd6882b5c386c1a7"
+  },
+  {
+    "path": "documentation/calculations/COMPACT_BASS_STUDY.md",
+    "bytes": 3592,
+    "sha256": "befdaae752ba7246eb18e4f6270ab0c2d487d8fc73e39f801b736c518c7e8daf"
+  },
+  {
+    "path": "documentation/calculations/COST_ESTIMATE.md",
+    "bytes": 9041,
+    "sha256": "dc5ee37f2055743dfdc9ada1e7d2da5be2226c80b9d68c139ef71eeef68db914"
+  },
+  {
+    "path": "documentation/calculations/POWER_AUDIO_ACOUSTICS.md",
+    "bytes": 25391,
+    "sha256": "567d9eb3233e5648ee0115cd7e629a303acc39cfc8b3b533d295c7d8d862cbee"
+  },
+  {
+    "path": "documentation/calculations/POWER_COMPONENT_STUDY.md",
+    "bytes": 9380,
+    "sha256": "a23239800ec03514e9214184f63d4e799f4447c97382e9249d3a1999c596e120"
+  },
+  {
+    "path": "documentation/calculations/STAGE1_COST_COVERAGE.md",
+    "bytes": 4551,
+    "sha256": "de1afe137a41d592cb65ceae0238b3df766fe5d4c14487401b313d19076b9368"
+  },
+  {
+    "path": "documentation/decisions/DECISION_REGISTER.md",
+    "bytes": 14615,
+    "sha256": "d2a4994ed78ca8844f53fd3b6a75737422ef74b20560d8783b0e5d59fa88dce2"
+  },
+  {
+    "path": "documentation/requirements/ORIGINAL_BRIEF.md",
+    "bytes": 19139,
+    "sha256": "5a082c3407a3d5f0e11cec04a0cee402af3167a72e6ecf72ad5521d7728f2db7"
+  },
+  {
+    "path": "documentation/requirements/REQUIREMENTS.md",
+    "bytes": 12641,
+    "sha256": "e204ddab6c6e592ba9dc1e44f4c9b318711c04605c1972753b1cc72fdca6bb87"
+  },
+  {
+    "path": "documentation/review/POWER_SUPPLY_DECISION.md",
+    "bytes": 2444,
+    "sha256": "7d262b76715d7e479f0d3d6c3515444c919734aef92c28f5c5abb9be4da60486"
+  },
+  {
+    "path": "documentation/review/RISK_REGISTER.md",
+    "bytes": 12275,
+    "sha256": "05f30db218f145a586ab4594bdf8a533557629a4ccd9dace0c8bc119c874b081"
+  },
+  {
+    "path": "documentation/review/STAGE1_CLOSEOUT.md",
+    "bytes": 10694,
+    "sha256": "924218d35e6e68444717faa5595f0de24a0edce5f9c9a0a75b8ee574a4d24b05"
+  },
+  {
+    "path": "documentation/review/STAGE1_DECISION_PACKET.md",
+    "bytes": 3030,
+    "sha256": "171afa288c3496e3c6ec9f0dbd0ad47281d000dffbc15cc870dad27cb1240597"
+  },
+  {
+    "path": "documentation/review/STAGE2_HANDOFF.md",
+    "bytes": 5312,
+    "sha256": "f21ce330add75b53c7a52367113b7f9d71fbcc46e650e3891e4c37bde338e021"
+  },
+  {
+    "path": "documentation/sourcing/SEEED_FLEX_TECHNICAL_INQUIRY.md",
+    "bytes": 3573,
+    "sha256": "6b24847f9618db02a4c38686049d8e3a53ad2916d19e6603584d52eef835879f"
+  },
+  {
+    "path": "documentation/sourcing/SEEED_REPLY_REVIEW_2026-11-27.md",
+    "bytes": 8450,
+    "sha256": "ea209389f73bf3281c26b594f9cbfe08f8c02a5be50111ec99849471eaf52626"
+  },
+  {
+    "path": "documentation/stage2/DRAFT_SCHEMATIC_BOM.csv",
+    "bytes": 66971,
+    "sha256": "a6100c751e607f79d2761fdcad8c12c93076a71584e402ec8f9e37ab463bf297"
+  },
+  {
+    "path": "documentation/stage2/PD_QUALIFICATION_PROFILE.json",
+    "bytes": 627,
+    "sha256": "40bea2a23af9fd767220ac054e3bfacf0c634c825437d9eac519fb06c9b5e1fb"
+  },
+  {
+    "path": "documentation/stage2/SCHEMATIC_REVIEW.md",
+    "bytes": 13627,
+    "sha256": "3fabd94f4ca027fc89f620532f4670b59cd7574339727d8924dd5a96911320f8"
+  },
+  {
+    "path": "documentation/stage2/USB_POWER_REVIEW.md",
+    "bytes": 8914,
+    "sha256": "54c033d92749aad6d112bd1eaef564d02cb16e172fb91c5d5962e430faef1352"
+  },
+  {
+    "path": "documentation/testing/VALIDATION_PLAN.md",
+    "bytes": 20849,
+    "sha256": "26e50f22c34be4301294ffc742e9c5e551a4651d13a69382fb4052943a466151"
+  },
+  {
+    "path": "hardware/control-board/README.md",
+    "bytes": 336,
+    "sha256": "95a7bd9c6eb1db6a2263e97fd2009a233f39f4372941f780553d0400a7e00285"
+  },
+  {
+    "path": "hardware/libraries/README.md",
+    "bytes": 657,
+    "sha256": "27a73190f19c8a9ca9cd1f74dad30751a99c0c43a66097d467226ed29e07b856"
+  },
+  {
+    "path": "hardware/mainboard/README.md",
+    "bytes": 440,
+    "sha256": "45626bf71019fce8a43b720e6c3ac631045e1d3203025b5626eda4c2333f8717"
+  },
+  {
+    "path": "hardware/microphone-board/README.md",
+    "bytes": 435,
+    "sha256": "693bcaccdf715f6ec1a20c267035f7d0bec96236b83d93b298298a3e3b64297c"
+  },
+  {
+    "path": "manufacturing/README.md",
+    "bytes": 1809,
+    "sha256": "931dd995a16cb9b5f1863c4d12b453b7a415a6574a34366e94aa19e80709338b"
+  },
+  {
+    "path": "mechanical/README.md",
+    "bytes": 5038,
+    "sha256": "68e89c858efebc925991f3bb3807d02548fff5d962add75236d800732244333f"
+  },
+  {
+    "path": "references/README.md",
+    "bytes": 15085,
+    "sha256": "4d53266df6add0b296ff484c273532a4ffcb8e1fad734bf6b7e11c085a31c1f1"
+  },
+  {
+    "path": "references/correspondence/seeed-flex-reply-2026-11-27.txt",
+    "bytes": 2274,
+    "sha256": "bf597249c1264c46b77385b19b3e91a7e5c23a33785a2d3bd41b331d0a65036b"
+  },
+  {
+    "path": "references/firmware/reSpeaker-Flex/usb-c48k2ch-v1.0.4-source.json",
+    "bytes": 969,
+    "sha256": "1544cf64ba27d64194e9914af6f93c100331800aabec4eeb5ba13e724ed5ac3c"
+  },
+  {
+    "path": "references/inventory.json",
+    "bytes": 32657,
+    "sha256": "02511efc815d9c1540c9f3396dedda20d44759d97873e4c38b89134267c49776"
+  },
+  {
+    "path": "references/sources.json",
+    "bytes": 23062,
+    "sha256": "1a5a726b34d91a5bef2200db6e6b74b4355c3f58e367de8a4beb25937cdaf0fa"
+  },
+  {
+    "path": "reports/bench/2026-12-08/creator-observations.json",
+    "bytes": 1055,
+    "sha256": "66ef576f387f2173e229bd9b8f1921cea3fb78f6256ac339376dc1e3a64bf8c9"
+  },
+  {
+    "path": "reports/bench/2026-12-08/usb-audio-observations.json",
+    "bytes": 5883,
+    "sha256": "a7e4fa128b4e733a28067d8be2381ad245de0af492d7d015fdde43a607ee80a9"
+  },
+  {
+    "path": "reports/costs/stage1-cost-coverage.json",
+    "bytes": 38957,
+    "sha256": "7e022ea227168a4225b01997accc2e99a6a58e8b83d24ad2a6bc6a09a843ccd6"
+  },
+  {
+    "path": "reports/handover/2026-12-08/machine-observations.json",
+    "bytes": 7577,
+    "sha256": "e8a6adbeaff2157e2fc27bd3506527628a089b7dfa57799f61201130771523c5"
+  },
+  {
+    "path": "reports/handover/2026-12-08/working-tree-at-handover.json",
+    "bytes": 1568,
+    "sha256": "2043cfce6eacd777178350e3e2cb168579cf43bb6bacda257c264eeec095ce3c"
+  },
+  {
+    "path": "reports/stage2/checks/20261127T184805218806/connectivity-review.json",
+    "bytes": 2742,
+    "sha256": "df79c9fb75119fb7f9cb9ff7bc08710dd7551f3b43fea0ba0d58362db916213c"
+  },
+  {
+    "path": "reports/stage2/checks/20261127T184805218806/erc.json",
+    "bytes": 10438,
+    "sha256": "db28ae1e1733e49b80a8dc3e5e076cb535db305b6e7cdf2952affcc7ff157b87"
+  },
+  {
+    "path": "reports/stage2/circuit-screens.json",
+    "bytes": 1804,
+    "sha256": "f0588ae81ac12e49ffa97b208b8be1e41040f50d87ace96125f009704bca196f"
+  },
+  {
+    "path": "reports/stage2/latest-checks.json",
+    "bytes": 18435,
+    "sha256": "ed6e2f60a309563fc1950701e9f4683061d5ef07524bb76f71bbb400908227d1"
+  },
+  {
+    "path": "reports/stage2/pin-net-review.csv",
+    "bytes": 108318,
+    "sha256": "3e9c0e41c4e25979c54ed85c6605a688e4cd6c39fb0d13fa45c84a92e980c589"
+  },
+  {
+    "path": "reports/stage2/regeneration-check.json",
+    "bytes": 296,
+    "sha256": "e4d23b84af9b4b9d29ccde6384cf6adb5848092710cd04b39876bf460e4eb6fa"
+  },
+  {
+    "path": "reports/stage2/status.json",
+    "bytes": 1387,
+    "sha256": "48da815ccb3699ffeda5a236df4fd5447956939b5249daa77d188db88e753546"
+  },
+  {
+    "path": "reports/stage2/usb-power-checks.json",
+    "bytes": 13671,
+    "sha256": "a7e29fe706a9987834eaed78bbf6c3e5935491282676226154a81d7c3a468400"
+  }
+]

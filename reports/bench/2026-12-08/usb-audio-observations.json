@@ -1,0 +1,184 @@
+{
+  "date": "2026-12-08",
+  "evidence_source": "Assistant commands over SSH to the creator-owned bench Pi",
+  "hostname": "ari-speaker",
+  "first_microphone_capture": {
+    "rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "duration_seconds": 10.0,
+    "per_channel": [
+      {
+        "channel": 1,
+        "rms_dbfs": -37.66,
+        "peak_dbfs": -11.46,
+        "near_full_scale_samples": 0
+      },
+      {
+        "channel": 2,
+        "rms_dbfs": -35.73,
+        "peak_dbfs": -12.11,
+        "near_full_scale_samples": 0
+      }
+    ]
+  },
+  "full_duplex_capture": {
+    "rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "duration_seconds": 32.0,
+    "per_channel": [
+      {
+        "channel": 1,
+        "rms_dbfs": -33.64,
+        "peak_dbfs": 0.0,
+        "near_full_scale_samples": 33
+      },
+      {
+        "channel": 2,
+        "rms_dbfs": -37.58,
+        "peak_dbfs": -11.83,
+        "near_full_scale_samples": 0
+      }
+    ]
+  },
+  "requested_room_quiet_window": {
+    "rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "duration_seconds": 10.0,
+    "per_channel": [
+      {
+        "channel": 1,
+        "rms_dbfs": -60.12,
+        "peak_dbfs": -38.67,
+        "near_full_scale_samples": 0
+      },
+      {
+        "channel": 2,
+        "rms_dbfs": -37.6,
+        "peak_dbfs": -12.48,
+        "near_full_scale_samples": 0
+      }
+    ]
+  },
+  "requested_foreground_speech_window": {
+    "rate_hz": 48000,
+    "channels": 2,
+    "sample_width_bytes": 2,
+    "duration_seconds": 10.0,
+    "per_channel": [
+      {
+        "channel": 1,
+        "rms_dbfs": -28.59,
+        "peak_dbfs": 0.0,
+        "near_full_scale_samples": 33
+      },
+      {
+        "channel": 2,
+        "rms_dbfs": -34.15,
+        "peak_dbfs": -11.83,
+        "near_full_scale_samples": 0
+      }
+    ]
+  },
+  "full_duplex_event_log": {
+    "file_on_pi": "/tmp/ari-full-duplex-20261208.wav",
+    "rate_hz": 48000,
+    "channels": 2,
+    "frames": 1536000,
+    "duration_seconds": 32.0,
+    "playback_events": [
+      {
+        "label": "first playback: room quiet requested",
+        "start_seconds": 4.0,
+        "end_seconds": 14.004,
+        "exit_code": 0,
+        "output": "Playing WAVE '/tmp/ari-mic-check-20261208-audibility.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo\n"
+      },
+      {
+        "label": "second playback: creator speech requested",
+        "start_seconds": 16.004,
+        "end_seconds": 26.008,
+        "exit_code": 0,
+        "output": "Playing WAVE '/tmp/ari-mic-check-20261208-audibility.wav' : Signed 16 bit Little Endian, Rate 48000 Hz, Stereo\n"
+      }
+    ],
+    "capture_exit_code": 0,
+    "channel_1_one_second_rms_dbfs": [
+      -76.41,
+      -70.41,
+      -68.61,
+      -84.15,
+      -77.7,
+      -73.41,
+      -74.69,
+      -77.73,
+      -76.73,
+      -73.13,
+      -58.23,
+      -55.11,
+      -53.56,
+      -62.66,
+      -84.21,
+      -71.13,
+      -69.97,
+      -72.88,
+      -71.71,
+      -40.12,
+      -46.8,
+      -18.63,
+      -55.07,
+      -53.21,
+      -55.78,
+      -66.39,
+      -76.75,
+      -68.34,
+      -67.22,
+      -84.97,
+      -62.6,
+      -59.88
+    ],
+    "limitation": "Requested acoustic conditions need creator confirmation; signal levels alone do not establish AEC effectiveness."
+  },
+  "command_results": {
+    "arecord --version": {
+      "exit_code": 0,
+      "stdout": "arecord: version 1.2.14 by Jaroslav Kysela <perex@perex.cz>\n",
+      "stderr": ""
+    },
+    "aplay --version": {
+      "exit_code": 0,
+      "stdout": "aplay: version 1.2.14 by Jaroslav Kysela <perex@perex.cz>\n",
+      "stderr": ""
+    },
+    "amixer --version": {
+      "exit_code": 0,
+      "stdout": "amixer version 1.2.14\n",
+      "stderr": ""
+    },
+    "python3 --version": {
+      "exit_code": 0,
+      "stdout": "Python 3.13.5\n",
+      "stderr": ""
+    },
+    "amixer -c C48K2Ch scontents": {
+      "exit_code": 0,
+      "stdout": "Simple mixer control 'PCM',0\n  Capabilities: pvolume pswitch\n  Playback channels: Front Left - Front Right\n  Limits: Playback 0 - 60\n  Mono:\n  Front Left: Playback 50 [83%] [-10.00dB] [on]\n  Front Right: Playback 50 [83%] [-10.00dB] [on]\nSimple mixer control 'PCM',1\n  Capabilities: pvolume pvolume-joined pswitch pswitch-joined\n  Playback channels: Mono\n  Limits: Playback 0 - 60\n  Mono: Playback 50 [83%] [-10.00dB] [on]\nSimple mixer control 'Headset',0\n  Capabilities: cvolume cswitch\n  Capture channels: Front Left - Front Right\n  Limits: Capture 0 - 60\n  Front Left: Capture 60 [100%] [0.00dB] [on]\n  Front Right: Capture 60 [100%] [0.00dB] [on]\nSimple mixer control 'Headset',1\n  Capabilities: cvolume cvolume-joined cswitch cswitch-joined\n  Capture channels: Mono\n  Limits: Capture 0 - 60\n  Mono: Capture 60 [100%] [0.00dB] [on]\n",
+      "stderr": ""
+    },
+    "cat /proc/asound/card2/stream0": {
+      "exit_code": 0,
+      "stdout": "Seeed Studio reSpeaker Flex XVF3800 C48K2Ch at usb-xhci-hcd.0-1, high speed : USB Audio\n\nPlayback:\n  Status: Stop\n  Interface 1\n    Altset 1\n    Format: S16_LE\n    Channels: 2\n    Endpoint: 0x01 (1 OUT) (SYNC)\n    Rates: 48000\n    Data packet interval: 500 us\n    Bits: 16\n    Channel map: FL FR\n\nCapture:\n  Status: Stop\n  Interface 2\n    Altset 1\n    Format: S16_LE\n    Channels: 2\n    Endpoint: 0x81 (1 IN) (SYNC)\n    Rates: 48000\n    Data packet interval: 500 us\n    Bits: 16\n    Channel map: FL FR\n",
+      "stderr": ""
+    }
+  },
+  "speech_excerpt_on_pi": "/tmp/ari-full-duplex-speech-20261208.wav",
+  "raw_audio_copied_into_repository": false,
+  "limitations": [
+    "Requested room-quiet/speech conditions are not independently verified.",
+    "Two-channel processed audio and signal levels do not establish AEC effectiveness or ERLE.",
+    "48kHz USB acceptance does not establish analogue music bandwidth or acoustic fidelity."
+  ]
+}
+

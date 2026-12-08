@@ -1,0 +1,176 @@
+{
+  "observed_date": "2026-12-08",
+  "scope": "Read-only SSH inspection during handover; no audio played, no software installed or settings changed",
+  "commands": {
+    "hostname": {
+      "command": [
+        "hostname"
+      ],
+      "exit_code": 0,
+      "stdout": "ari-speaker\n",
+      "stderr": ""
+    },
+    "addresses": {
+      "command": [
+        "hostname",
+        "-I"
+      ],
+      "exit_code": 0,
+      "stdout": "192.168.96.179 2a0e:1d47:8505:5b00:9afe:54ff:fe1d:2891 \n",
+      "stderr": ""
+    },
+    "kernel": {
+      "command": [
+        "uname",
+        "-a"
+      ],
+      "exit_code": 0,
+      "stdout": "Linux ari-speaker 6.18.65+rpt-rpi-2712 #1 SMP PREEMPT Debian 1:6.18.65-1+rpt1 (2026-11-27) aarch64 GNU/Linux\n",
+      "stderr": ""
+    },
+    "os_release": {
+      "command": [
+        "cat",
+        "/etc/os-release"
+      ],
+      "exit_code": 0,
+      "stdout": "PRETTY_NAME=\"Debian GNU/Linux 13 (trixie)\"\nNAME=\"Debian GNU/Linux\"\nVERSION_ID=\"13\"\nVERSION=\"13 (trixie)\"\nVERSION_CODENAME=trixie\nDEBIAN_VERSION_FULL=13.8\nID=debian\nHOME_URL=\"https://www.debian.org/\"\nSUPPORT_URL=\"https://www.debian.org/support\"\nBUG_REPORT_URL=\"https://bugs.debian.org/\"\n",
+      "stderr": ""
+    },
+    "capture_devices": {
+      "command": [
+        "arecord",
+        "-l"
+      ],
+      "exit_code": 0,
+      "stdout": "**** List of CAPTURE Hardware Devices ****\ncard 2: C48K2Ch [reSpeaker Flex XVF3800 C48K2Ch], device 0: USB Audio [USB Audio]\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\n",
+      "stderr": ""
+    },
+    "playback_devices": {
+      "command": [
+        "aplay",
+        "-l"
+      ],
+      "exit_code": 0,
+      "stdout": "**** List of PLAYBACK Hardware Devices ****\ncard 0: vc4hdmi0 [vc4-hdmi-0], device 0: MAI PCM i2s-hifi-0 [MAI PCM i2s-hifi-0]\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 1: vc4hdmi1 [vc4-hdmi-1], device 0: MAI PCM i2s-hifi-0 [MAI PCM i2s-hifi-0]\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\ncard 2: C48K2Ch [reSpeaker Flex XVF3800 C48K2Ch], device 0: USB Audio [USB Audio]\n  Subdevices: 1/1\n  Subdevice #0: subdevice #0\n",
+      "stderr": ""
+    },
+    "mixer": {
+      "command": [
+        "amixer",
+        "-c",
+        "C48K2Ch",
+        "scontents"
+      ],
+      "exit_code": 0,
+      "stdout": "Simple mixer control 'PCM',0\n  Capabilities: pvolume pswitch\n  Playback channels: Front Left - Front Right\n  Limits: Playback 0 - 60\n  Mono:\n  Front Left: Playback 50 [83%] [-10.00dB] [on]\n  Front Right: Playback 50 [83%] [-10.00dB] [on]\nSimple mixer control 'PCM',1\n  Capabilities: pvolume pvolume-joined pswitch pswitch-joined\n  Playback channels: Mono\n  Limits: Playback 0 - 60\n  Mono: Playback 50 [83%] [-10.00dB] [on]\nSimple mixer control 'Headset',0\n  Capabilities: cvolume cswitch\n  Capture channels: Front Left - Front Right\n  Limits: Capture 0 - 60\n  Front Left: Capture 60 [100%] [0.00dB] [on]\n  Front Right: Capture 60 [100%] [0.00dB] [on]\nSimple mixer control 'Headset',1\n  Capabilities: cvolume cvolume-joined cswitch cswitch-joined\n  Capture channels: Mono\n  Limits: Capture 0 - 60\n  Mono: Capture 60 [100%] [0.00dB] [on]\n",
+      "stderr": ""
+    },
+    "usb_stream": {
+      "command": [
+        "cat",
+        "/proc/asound/card2/stream0"
+      ],
+      "exit_code": 0,
+      "stdout": "Seeed Studio reSpeaker Flex XVF3800 C48K2Ch at usb-xhci-hcd.0-1, high speed : USB Audio\n\nPlayback:\n  Status: Stop\n  Interface 1\n    Altset 1\n    Format: S16_LE\n    Channels: 2\n    Endpoint: 0x01 (1 OUT) (SYNC)\n    Rates: 48000\n    Data packet interval: 500 us\n    Bits: 16\n    Channel map: FL FR\n\nCapture:\n  Status: Stop\n  Interface 2\n    Altset 1\n    Format: S16_LE\n    Channels: 2\n    Endpoint: 0x81 (1 IN) (SYNC)\n    Rates: 48000\n    Data packet interval: 500 us\n    Bits: 16\n    Channel map: FL FR\n",
+      "stderr": ""
+    },
+    "arecord_version": {
+      "command": [
+        "arecord",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "arecord: version 1.2.14 by Jaroslav Kysela <perex@perex.cz>\n",
+      "stderr": ""
+    },
+    "aplay_version": {
+      "command": [
+        "aplay",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "aplay: version 1.2.14 by Jaroslav Kysela <perex@perex.cz>\n",
+      "stderr": ""
+    },
+    "amixer_version": {
+      "command": [
+        "amixer",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "amixer version 1.2.14\n",
+      "stderr": ""
+    },
+    "python_version": {
+      "command": [
+        "python3",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "Python 3.13.5\n",
+      "stderr": ""
+    },
+    "dfu_version": {
+      "command": [
+        "dfu-util",
+        "--version"
+      ],
+      "exit_code": 0,
+      "stdout": "dfu-util 0.11\n\nCopyright 2005-2009 Weston Schmidt, Harald Welte and OpenMoko Inc.\nCopyright 2010-2021 Tormod Volden and Stefan Schmidt\nThis program is Free Software and has ABSOLUTELY NO WARRANTY\nPlease report bugs to http://sourceforge.net/p/dfu-util/tickets/\n\n",
+      "stderr": ""
+    },
+    "firmware_hash": {
+      "command": [
+        "sha256sum",
+        "/home/keith/ari-flex-48k.bin"
+      ],
+      "exit_code": 0,
+      "stdout": "59d601a8848d479ef381c9c59d58e55de8933f9beb2b52b8e8ca3db743239b17  /home/keith/ari-flex-48k.bin\n",
+      "stderr": ""
+    },
+    "running_services": {
+      "command": [
+        "systemctl",
+        "list-units",
+        "--type=service",
+        "--state=running",
+        "--no-pager",
+        "--no-legend"
+      ],
+      "exit_code": 0,
+      "stdout": "  avahi-daemon.service          loaded active running Avahi mDNS/DNS-SD Stack\n  bluetooth.service             loaded active running Bluetooth service\n  cron.service                  loaded active running Regular background program processing daemon\n  dbus.service                  loaded active running D-Bus System Message Bus\n  getty@tty1.service            loaded active running Getty on tty1\n  NetworkManager.service        loaded active running Network Manager\n  polkit.service                loaded active running Authorization Manager\n  serial-getty@ttyAMA10.service loaded active running Serial Getty on ttyAMA10\n  ssh.service                   loaded active running OpenBSD Secure Shell server\n  systemd-journald.service      loaded active running Journal Service\n  systemd-logind.service        loaded active running User Login Management\n  systemd-timesyncd.service     loaded active running Network Time Synchronization\n  systemd-udevd.service         loaded active running Rule-based Manager for Device Events and Files\n  udisks2.service               loaded active running Disk Manager\n  user@1000.service             loaded active running User Manager for UID 1000\n  wpa_supplicant.service        loaded active running WPA supplicant\n",
+      "stderr": ""
+    }
+  },
+  "pyusb_available": false,
+  "boot_antenna_lines": [
+    "dtparam=ant2"
+  ],
+  "temporary_audio_files": [
+    {
+      "path": "/tmp/ari-full-duplex-20261208.json",
+      "bytes": 1313
+    },
+    {
+      "path": "/tmp/ari-full-duplex-20261208.wav",
+      "bytes": 6144044
+    },
+    {
+      "path": "/tmp/ari-full-duplex-channel1-listen-20261208.wav",
+      "bytes": 1920044
+    },
+    {
+      "path": "/tmp/ari-full-duplex-speech-20261208.wav",
+      "bytes": 1920044
+    },
+    {
+      "path": "/tmp/ari-mic-check-20261208-audibility.wav",
+      "bytes": 1920044
+    },
+    {
+      "path": "/tmp/ari-mic-check-20261208.wav",
+      "bytes": 1920044
+    }
+  ]
+}

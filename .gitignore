@@ -9,6 +9,8 @@ __pycache__/
 ~*.lck
 reports/tooling/work/
 references/.download-tmp/
+# Desktop-chat attachments are local context, not hardware source or test exports.
+/.codex-attachments/
 
 # Original CM5IO session state is archived upstream evidence, never edited.
 !references/reference-designs/cm5io-upstream/CM5IO.kicad_prl

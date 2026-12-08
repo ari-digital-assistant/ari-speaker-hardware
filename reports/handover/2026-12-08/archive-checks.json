@@ -1,0 +1,10 @@
+{
+  "archive": "/Users/keith/Downloads/Ari-Speaker-Handover-2026-12-08-project-snapshot.zip",
+  "bytes": 146810508,
+  "sha256": "7c4787de1b7752a48e65ded9ab8fb5c859bf0e7b0e3cfcfa5f2177e02f9672ac",
+  "project_files": 629,
+  "zip_crc_check": "passed",
+  "required_design_files": "present",
+  "source_commit": "425c850c40a8aa52e814691939950c5285edb9c6",
+  "working_tree_status": " M .gitignore\n M README.md\n M documentation/architecture/AUDIO_AND_PRIVACY.md\n M references/README.md\n M references/inventory.json\n?? references/firmware/\n?? reports/bench/\n?? reports/handover/\n"
+}

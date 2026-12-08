@@ -1,0 +1,17 @@
+{
+  "retrieved_date": "2026-12-08",
+  "interface": "USB",
+  "geometry": "Circular-4",
+  "sample_rate_hz": 48000,
+  "capture_channels": 2,
+  "version": "1.0.4",
+  "source_url": "https://raw.githubusercontent.com/respeaker/reSpeaker_Flex/99a5047129c158beb655daf5f38b325ebef0974a/xmos_firmwares/usb/v1.0.4/respeaker_flex_usb_c48k2ch_v1.0.4.bin",
+  "commit": "99a5047129c158beb655daf5f38b325ebef0974a",
+  "git_blob_sha1": "a2356a3ee03dca7990db37a0f98948dd16d6f881",
+  "size_bytes": 933888,
+  "sha256": "59d601a8848d479ef381c9c59d58e55de8933f9beb2b52b8e8ca3db743239b17",
+  "local_file": ".git/ari-bench-firmware/respeaker_flex_usb_c48k2ch_v1.0.4.bin",
+  "physical_flash_status": "2026-12-08: creator reported successful checksum and DFU Upgrade transfer; assistant SSH observed C48K2Ch, recorded and replayed 48000-Hz S16_LE stereo; creator confirmed voice audible after gain adjustment.",
+  "local_cache_committed": false,
+  "bench_evidence": "reports/bench/2026-12-08/"
+}

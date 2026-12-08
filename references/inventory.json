@@ -1,5 +1,5 @@
 {
-  "recorded_date": "2026-11-27",
+  "recorded_date": "2026-12-08",
   "files": {
     "correspondence/seeed-flex-reply-2026-11-27.txt": {
       "bytes": 2274,
@@ -320,6 +320,10 @@
     "datasheets/ws2812b-v5w.txt": {
       "bytes": 11074,
       "sha256": "100aa5ba7a5d025b315e443c11f2e7ba95c30fa3234e71c829a60da4579e39f0"
+    },
+    "firmware/reSpeaker-Flex/usb-c48k2ch-v1.0.4-source.json": {
+      "bytes": 969,
+      "sha256": "1544cf64ba27d64194e9914af6f93c100331800aabec4eeb5ba13e724ed5ac3c"
     },
     "reference-designs/cm4-step.zip": {
       "bytes": 8636084,
