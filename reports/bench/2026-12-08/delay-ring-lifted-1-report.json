@@ -1,0 +1,224 @@
+{
+ "date": "2026-12-08T15:56:11+0000",
+ "noise": "60 s white noise from 1 s; last 5 s measured",
+ "routing_during_sweep": {
+  "AEC_ASROUTONOFF": [
+   0
+  ],
+  "AUDIO_MGR_OP_L": [
+   3,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   0
+  ]
+ },
+ "settings_before": {
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ],
+  "AUDIO_MGR_SYS_DELAY": [
+   -32
+  ]
+ },
+ "settings_restored": {
+  "AEC_ASROUTONOFF": [
+   1
+  ],
+  "AUDIO_MGR_OP_L": [
+   8,
+   0
+  ],
+  "AUDIO_MGR_OP_R": [
+   7,
+   3
+  ],
+  "AUDIO_MGR_SYS_DELAY": [
+   -32
+  ]
+ },
+ "conditions": [
+  {
+   "condition": {
+    "AUDIO_MGR_SYS_DELAY": [
+     12
+    ]
+   },
+   "echo_reduction_db": 0.05,
+   "silence_offset_db": 2.53,
+   "mic_input": {
+    "rms_dbfs": -57.91,
+    "peak_dbfs": -39.99,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -57.96,
+    "peak_dbfs": -40.1,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -3.2,
+    -3.1,
+    -2.6,
+    -1.6,
+    -0.7,
+    -0.2,
+    0.1,
+    0.2,
+    0.3,
+    0.6,
+    0.5,
+    0.6,
+    0.6,
+    0.4,
+    0.6,
+    0.5,
+    0.5,
+    0.5,
+    0.4,
+    0.6,
+    0.4,
+    0.4,
+    0.3,
+    0.4,
+    0.5,
+    0.4,
+    0.3,
+    0.5,
+    0.3,
+    0.4,
+    0.2,
+    0.3,
+    0.1,
+    0.2,
+    0.2,
+    0.1,
+    0.4,
+    0.2,
+    0.1,
+    0.2,
+    0.2,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    0.2,
+    0.2,
+    0.3,
+    0.2,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.1,
+    0.0,
+    -0.0,
+    0.2,
+    -0.0,
+    0.0
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "cc41061336c44a5607bd3caab0210321bffaba8cf3b3ddcb2b5847006ce32a75"
+  },
+  {
+   "condition": {
+    "AUDIO_MGR_SYS_DELAY": [
+     -32
+    ]
+   },
+   "echo_reduction_db": 14.9,
+   "silence_offset_db": 1.59,
+   "mic_input": {
+    "rms_dbfs": -57.91,
+    "peak_dbfs": -39.81,
+    "near_full_scale_samples": 0
+   },
+   "aec_residual": {
+    "rms_dbfs": -72.81,
+    "peak_dbfs": -58.27,
+    "near_full_scale_samples": 0
+   },
+   "reduction_per_second_db": [
+    -0.3,
+    2.8,
+    4.3,
+    5.7,
+    6.6,
+    7.3,
+    8.1,
+    8.6,
+    9.2,
+    9.6,
+    9.7,
+    9.9,
+    10.8,
+    10.6,
+    11.1,
+    11.4,
+    11.4,
+    11.8,
+    12.0,
+    12.1,
+    11.7,
+    12.2,
+    12.3,
+    11.9,
+    12.4,
+    12.3,
+    12.6,
+    12.9,
+    12.6,
+    13.3,
+    13.4,
+    13.3,
+    13.4,
+    13.8,
+    13.7,
+    13.3,
+    13.7,
+    13.7,
+    14.1,
+    13.9,
+    14.0,
+    14.0,
+    14.2,
+    14.3,
+    14.0,
+    14.1,
+    13.9,
+    14.7,
+    14.6,
+    14.9,
+    14.8,
+    14.7,
+    14.9,
+    14.9,
+    14.9,
+    14.7,
+    14.8,
+    14.9,
+    15.0,
+    15.0
+   ],
+   "exit_status": {
+    "aplay": 0,
+    "arecord": 0
+   },
+   "capture_sha256": "276900bfa6d99c9b238c5119bbf7e58152708fab1d2ea0f520406b75a3d907e4"
+  }
+ ],
+ "noise_track_sha256": "90d8c7fff4b83d398258174fbed03746e4337598cd0554b27625a48c770e02ce"
+}
